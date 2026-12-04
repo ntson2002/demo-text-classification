@@ -1,3 +1,9 @@
 output/
 .idea/
 .env
+.ipynb_checkpoints/
+__pycache__/
+logs/
+trec_model/
+imdb_model/
+my_awesome_model/

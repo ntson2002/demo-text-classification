@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jev Playground</title>
+<style>
+  :root {
+    --bg: #f3f1ec; --panel: #ffffff; --ink: #1a1f2b; --muted: #6b7280; --line: #e2ded5;
+    --accent: #b85c38; --accent-soft: #f4e4dc; --ok: #2f7d4f; --bad: #b3261e;
+    --code-bg: #faf8f4; --bar-bg: #eeeae2;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181d; --panel: #1f2229; --ink: #e8e6e1; --muted: #9aa0aa; --line: #2f333c;
+      --accent: #e08a62; --accent-soft: #3a2a22; --ok: #6cc391; --bad: #f28b82;
+      --code-bg: #1a1c22; --bar-bg: #2c3038;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 20px 24px 12px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-family: var(--mono); color: var(--accent); letter-spacing: .18em;
+             font-size: 11px; text-transform: uppercase; }
+  h1 { margin: 4px 0 2px; font-size: 22px; }
+  header p { margin: 0; color: var(--muted); }
+  /* cột output rộng --out-w, kéo thanh #splitter để đổi */
+  main { display: grid; grid-template-columns: 260px minmax(0, 1fr) 12px minmax(0, var(--out-w, 440px));
+         gap: 16px 4px; padding: 16px 24px 24px; align-items: start; }
+  main > aside { margin-right: 12px; }
+  #splitter { align-self: stretch; cursor: col-resize; position: relative; touch-action: none; }
+  #splitter::before { content: ""; position: absolute; top: 0; bottom: 0; left: 5px; width: 2px;
+                      border-radius: 1px; background: var(--line); transition: background .15s; }
+  #splitter::after { content: "⋮"; position: absolute; top: 40px; left: 0; width: 12px; text-align: center;
+                     color: var(--muted); background: var(--bg); line-height: 1.2; }
+  #splitter:hover::before, body.dragging #splitter::before { background: var(--accent); }
+  body.dragging { cursor: col-resize; user-select: none; }
+  @media (max-width: 1100px) { main { grid-template-columns: 220px minmax(0, 1fr); }
+                               #splitter { display: none; }
+                               #out-col { grid-column: 1 / -1; } }
+  @media (max-width: 700px) { main { grid-template-columns: 1fr; padding: 12px 16px; }
+                              header { padding: 16px; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+  .panel-head { display: flex; align-items: center; gap: 8px; padding: 10px 14px;
+                border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .panel-head .eyebrow { margin-right: auto; }
+
+  /* thanh bên mẫu */
+  #samples { padding: 6px 0; }
+  .group { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase;
+           color: var(--muted); padding: 10px 14px 4px; }
+  .sample { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--ink);
+            padding: 6px 14px; font: inherit; cursor: pointer; border-left: 3px solid transparent; }
+  .sample:hover { background: var(--code-bg); }
+  .sample.active { border-left-color: var(--accent); background: var(--accent-soft); }
+
+  /* request */
+  #note { margin: 0; padding: 10px 14px; color: var(--muted); border-bottom: 1px solid var(--line); min-height: 20px; }
+  #note code, .card code { font-family: var(--mono); font-size: 12.5px; background: var(--code-bg);
+                           padding: 0 4px; border-radius: 3px; }
+  textarea { width: 100%; min-height: 520px; border: 0; resize: vertical; padding: 12px 14px;
+             font: 12.5px/1.55 var(--mono); background: var(--code-bg); color: var(--ink); outline: none;
+             tab-size: 2; display: block; }
+  #json-status { font-family: var(--mono); font-size: 12px; padding: 6px 14px; border-top: 1px solid var(--line); color: var(--muted); }
+  #json-status.err { color: var(--bad); }
+  button.btn, select { font: inherit; border-radius: 6px; padding: 5px 12px; border: 1px solid var(--line);
+                       background: var(--panel); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button.primary:disabled { opacity: .6; cursor: wait; }
+  .kbd { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+
+  /* response */
+  #meta { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .stat { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .stat b { color: var(--ink); font-weight: 600; }
+  .stat b.ok { color: var(--ok); } .stat b.bad { color: var(--bad); }
+  #answers { padding: 12px 14px; display: grid; gap: 12px; }
+  .empty { color: var(--muted); padding: 30px 0; text-align: center; }
+  .card { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+  .card-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .qname { font-family: var(--mono); font-weight: 600; }
+  .qtype { font-family: var(--mono); font-size: 11px; padding: 1px 6px; border-radius: 4px;
+           background: var(--accent-soft); color: var(--accent); }
+  .instr { color: var(--muted); font-size: 13px; margin: 2px 0 8px; }
+  .big { font-size: 26px; font-weight: 700; color: var(--accent); margin-right: 6px; }
+  .verdict { font-weight: 600; }
+  .row { display: grid; grid-template-columns: minmax(90px, 38%) 1fr 46px; gap: 8px; align-items: center;
+         font-size: 13px; padding: 2px 0; }
+  .row .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .lbl small { color: var(--muted); }
+  .row.win .lbl { font-weight: 600; }
+  .bar { height: 8px; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--muted); border-radius: 4px; }
+  .row.win .bar i, .bar.main i { background: var(--accent); }
+  .row .pct { font-family: var(--mono); font-size: 12px; text-align: right; }
+  .scale { position: relative; height: 22px; margin: 6px 0 10px; }
+  .scale .track { position: absolute; top: 10px; left: 0; right: 0; height: 2px; background: var(--line); }
+  .scale .tick { position: absolute; top: 4px; width: 2px; height: 14px; background: var(--line); }
+  .scale .mark { position: absolute; top: 2px; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%;
+                 background: var(--accent); border: 3px solid var(--panel); box-shadow: 0 0 0 1px var(--accent); }
+  .error-box { border: 1px solid var(--bad); border-radius: 6px; padding: 10px 12px; color: var(--bad); }
+  .error-box code { color: var(--ink); }
+  details { border-top: 1px solid var(--line); }
+  summary { padding: 8px 14px; cursor: pointer; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  pre { margin: 0; padding: 10px 14px 14px; font: 12px/1.5 var(--mono); overflow-x: auto; background: var(--code-bg);
+        white-space: pre-wrap; word-break: break-word; }
+  .toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg);
+           padding: 6px 14px; border-radius: 6px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">TypeSafe · System One · POST /v1/systemone</div>
+  <h1>Jev Playground</h1>
+  <p>Jev không có prompt dạng text: toàn bộ “prompt” là JSON <b>state</b> + <b>questions</b> bên dưới. Chọn một mẫu, sửa tuỳ ý, rồi gửi.</p>
+</header>
+
+<main>
+  <aside class="panel">
+    <div class="panel-head"><span class="eyebrow">Mẫu</span></div>
+    <div id="samples"></div>
+  </aside>
+
+  <section class="panel">
+    <div class="panel-head">
+      <span class="eyebrow">Request</span>
+      <select id="model" title="Đổi trường model trong JSON"></select>
+      <button class="btn" id="copy-curl" title="Chép lệnh curl tương ứng">curl</button>
+      <button class="btn primary" id="send">Gửi</button>
+    </div>
+    <p id="note"></p>
+    <textarea id="editor" spellcheck="false"></textarea>
+    <div id="json-status"></div>
+  </section>
+
+  <div id="splitter" title="Kéo để đổi độ rộng · nhấp đúp để về mặc định"></div>
+
+  <section class="panel" id="out-col">
+    <div class="panel-head"><span class="eyebrow">Output</span><span class="kbd">⌘/Ctrl + Enter để gửi</span></div>
+    <div id="meta"></div>
+    <div id="answers"><div class="empty">Chưa gửi request nào.</div></div>
+    <details id="raw-wrap"><summary>Response thô (JSON)</summary><pre id="raw"></pre></details>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script src="/static/samples.js"></script>
+<script>
+const PRICE_PER_INPUT_TOKEN = 0.042 / 1e6;  // USD, output miễn phí
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = (s) => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>");
+const pct = (p) => (p * 100).toFixed(p >= 0.995 || p <= 0.005 ? 0 : 1) + "%";
+
+let current = 0;
+
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 1400);
+}
+
+// ---------- thanh bên ----------
+function renderSamples() {
+  let html = "", lastGroup = null;
+  SAMPLES.forEach((s, i) => {
+    if (s.group !== lastGroup) { html += `<div class="group">${esc(s.group)}</div>`; lastGroup = s.group; }
+    html += `<button class="sample" data-i="${i}">${esc(s.title)}</button>`;
+  });
+  $("samples").innerHTML = html;
+  $("samples").onclick = (e) => { const b = e.target.closest(".sample"); if (b) loadSample(+b.dataset.i); };
+}
+
+function loadSample(i) {
+  current = i;
+  const s = SAMPLES[i];
+  document.querySelectorAll(".sample").forEach((b) => b.classList.toggle("active", +b.dataset.i === i));
+  $("note").innerHTML = md(s.note);
+  $("editor").value = JSON.stringify(s.body, null, 2);
+  syncFromEditor();
+  try { localStorage.setItem("jev-sample", i); } catch {}
+}
+
+// ---------- editor ----------
+function parseEditor() {
+  try { return { ok: true, value: JSON.parse($("editor").value) }; }
+  catch (e) { return { ok: false, error: e.message }; }
+}
+
+function syncFromEditor() {
+  const p = parseEditor(), st = $("json-status");
+  if (!p.ok) { st.textContent = "JSON lỗi: " + p.error; st.className = "err"; return; }
+  const q = p.value.questions || {};
+  const types = Object.values(q).map((x) => x && x.type).filter(Boolean);
+  const count = (t) => types.filter((x) => x === t).length;
+  const chars = JSON.stringify(p.value.state ?? "").length;
+  st.className = "";
+  st.textContent = `JSON hợp lệ · ${types.length} câu hỏi (noul ${count("noul")}, choice ${count("choice")}, score ${count("score")}) · state ${chars} ký tự`;
+  const m = p.value.model;
+  if (m && [...$("model").options].some((o) => o.value === m)) $("model").value = m;
+  else if (m) { $("model").add(new Option(m + " (?)", m)); $("model").value = m; }
+}
+
+$("editor").addEventListener("input", syncFromEditor);
+$("editor").addEventListener("keydown", (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") { e.preventDefault(); send(); }
+  if (e.key === "Tab") {  // Tab chèn 2 dấu cách thay vì nhảy focus
+    e.preventDefault();
+    const ta = e.target, s = ta.selectionStart;
+    ta.setRangeText("  ", s, ta.selectionEnd, "end");
+  }
+});
+
+$("model").onchange = () => {
+  const p = parseEditor();
+  if (!p.ok) return toast("Sửa JSON trước đã");
+  p.value.model = $("model").value;
+  $("editor").value = JSON.stringify(p.value, null, 2);
+  syncFromEditor();
+};
+
+$("copy-curl").onclick = async () => {
+  const p = parseEditor();
+  if (!p.ok) return toast("Sửa JSON trước đã");
+  const body = JSON.stringify(p.value).replace(/'/g, "'\\''");
+  const cmd = `curl -s https://api.typesafe.ai/v1/systemone \\\n  -H "Authorization: Bearer $TYPESAFE_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '${body}'`;
+  try { await navigator.clipboard.writeText(cmd); toast("Đã chép lệnh curl"); }
+  catch { toast("Không chép được vào clipboard"); }
+};
+
+async function loadModels() {
+  const sel = $("model");
+  try {
+    const r = await fetch("/api/models");
+    const d = await r.json();
+    (d.models || []).forEach((m) => sel.add(new Option(m.name, m.name)));
+  } catch {}
+  if (!sel.options.length) ["jev-latest", "jev-preview"].forEach((n) => sel.add(new Option(n, n)));
+}
+
+// ---------- gửi & hiển thị ----------
+async function send() {
+  const p = parseEditor();
+  if (!p.ok) return toast("JSON không hợp lệ");
+  const btn = $("send");
+  btn.disabled = true; btn.textContent = "Đang gửi…";
+  $("meta").innerHTML = `<span class="stat">Đang chờ Jev…</span>`;
+  try {
+    const r = await fetch("/api/systemone", { method: "POST", headers: { "Content-Type": "application/json" },
+                                              body: JSON.stringify(p.value) });
+    const d = await r.json();
+    renderResult(p.value, d);
+  } catch (e) {
+    renderResult(p.value, { status: 0, error: String(e) });
+  } finally {
+    btn.disabled = false; btn.textContent = "Gửi";
+  }
+}
+
+function renderResult(req, d) {
+  const okStatus = d.status >= 200 && d.status < 300;
+  const body = d.body || {};
+  const stats = [`HTTP <b class="${okStatus ? "ok" : "bad"}">${d.status || "lỗi mạng"}</b>`];
+  if (d.latency_ms != null) stats.push(`trễ <b>${d.latency_ms} ms</b>`);
+  if (body.model) stats.push(`model <b>${esc(body.model)}</b>`);
+  if (body.usage) {
+    const inTok = body.usage.input_tokens || 0;
+    stats.push(`token in/out <b>${inTok} / ${body.usage.output_tokens || 0}</b>`);
+    stats.push(`chi phí <b>$${(inTok * PRICE_PER_INPUT_TOKEN).toFixed(6)}</b>`);
+  }
+  if (d.request_id) stats.push(`<span title="x-typesafe-request-id">${esc(d.request_id)}</span>`);
+  $("meta").innerHTML = stats.map((s) => `<span class="stat">${s}</span>`).join("");
+  $("raw").textContent = JSON.stringify(d.body ?? d, null, 2);
+
+  if (!okStatus) { $("answers").innerHTML = renderError(d); $("raw-wrap").open = true; return; }
+  const qs = req.questions || {};
+  $("answers").innerHTML = Object.entries(body.answers || {})
+    .map(([name, a]) => renderAnswer(name, a, qs[name] || {})).join("") || `<div class="empty">Không có answers.</div>`;
+}
+
+function renderError(d) {
+  const detail = d.body && d.body.detail;
+  let html = `<div class="error-box"><b>Request bị từ chối.</b>`;
+  if (Array.isArray(detail)) {
+    html += "<ul>" + detail.map((x) =>
+      `<li><code>${esc((x.loc || []).join(" → "))}</code>: ${esc(x.msg)}</li>`).join("") + "</ul>";
+  } else if (detail && detail.message) {
+    html += `<p><code>${esc(detail.error_type || "error")}</code>: ${esc(detail.message)}</p>`;
+  } else if (detail) html += `<p>${esc(typeof detail === "string" ? detail : JSON.stringify(detail))}</p>`;
+  else html += `<p>${esc(d.error || JSON.stringify(d.body))}</p>`;
+  return html + "</div>";
+}
+
+function bars(rows, winner) {
+  return rows.map(([key, label, sub, p]) => `
+    <div class="row ${key === winner ? "win" : ""}">
+      <span class="lbl" title="${esc(sub || label)}">${esc(label)}${sub ? ` <small>${esc(sub)}</small>` : ""}</span>
+      <span class="bar"><i style="width:${(p * 100).toFixed(1)}%"></i></span>
+      <span class="pct">${pct(p)}</span>
+    </div>`).join("");
+}
+
+function renderAnswer(name, a, q) {
+  const head = `<div class="card-top"><span class="qname">${esc(name)}</span><span class="qtype">${esc(a.type)}</span></div>
+    ${q.instructions ? `<div class="instr">${esc(q.instructions)}</div>` : ""}`;
+  if (a.type === "noul") {
+    const yes = a.noul > 0.5;
+    return `<div class="card">${head}
+      <div><span class="big">${pct(a.noul)}</span>
+        <span class="verdict" style="color:var(${yes ? "--ok" : "--bad"})">${yes ? "CÓ / đúng" : "KHÔNG / sai"}</span>
+        <span class="stat"> (ngưỡng 0.5)</span></div>
+      <div class="bar main" style="margin-top:6px"><i style="width:${(a.noul * 100).toFixed(1)}%"></i></div></div>`;
+  }
+  if (a.type === "choice") {
+    const crit = q.criteria || {};
+    const rows = Object.entries(a.probabilities || {}).sort((x, y) => y[1] - x[1])
+      .map(([k, p]) => [k, k, typeof crit[k] === "string" ? crit[k] : "", p]);
+    return `<div class="card">${head}
+      <div><span class="big">${esc(a.choice)}</span><span class="stat">confidence ${pct(a.confidence)}</span></div>
+      <div style="margin-top:6px">${bars(rows, a.choice)}</div></div>`;
+  }
+  if (a.type === "score") {
+    const legend = a.legend || {};
+    const keys = Object.keys(legend).sort((x, y) => x - y);
+    const max = Math.max(1, keys.length - 1);
+    const probs = a.probabilities || {};
+    const top = keys.reduce((b, k) => ((probs[k] || 0) > (probs[b] || 0) ? k : b), keys[0]);
+    const ticks = keys.map((k) => `<span class="tick" style="left:calc(${(k / max) * 100}% - 1px)"></span>`).join("");
+    const rows = keys.map((k) => [k, k, legend[k], probs[k] || 0]);
+    return `<div class="card">${head}
+      <div><span class="big">${a.score.toFixed(2)}</span><span class="stat">/ ${max} · confidence ${pct(a.confidence)}</span></div>
+      <div class="scale"><span class="track"></span>${ticks}<span class="mark" style="left:${(a.score / max) * 100}%"></span></div>
+      ${bars(rows, top)}</div>`;
+  }
+  return `<div class="card">${head}<pre>${esc(JSON.stringify(a, null, 2))}</pre></div>`;
+}
+
+$("send").onclick = send;
+
+// ---------- kéo đổi độ rộng cột output ----------
+const OUT_W_DEFAULT = 440, OUT_W_MIN = 300;
+function setOutWidth(w, save) {
+  const main = document.querySelector("main");
+  const max = main.clientWidth - 260 - 340;  // chừa chỗ cho thanh mẫu + editor
+  w = Math.round(Math.max(OUT_W_MIN, Math.min(w, max)));
+  main.style.setProperty("--out-w", w + "px");
+  if (save) try { localStorage.setItem("jev-out-w", w); } catch {}
+}
+$("splitter").addEventListener("pointerdown", (e) => {
+  e.preventDefault();
+  const sp = e.currentTarget, main = document.querySelector("main");
+  const right = main.getBoundingClientRect().right - parseFloat(getComputedStyle(main).paddingRight);
+  sp.setPointerCapture(e.pointerId);
+  document.body.classList.add("dragging");
+  const move = (ev) => setOutWidth(right - ev.clientX - 6, false);
+  const up = (ev) => {
+    sp.releasePointerCapture(ev.pointerId);
+    document.body.classList.remove("dragging");
+    sp.removeEventListener("pointermove", move);
+    sp.removeEventListener("pointerup", up);
+    setOutWidth(parseFloat(main.style.getPropertyValue("--out-w")) || OUT_W_DEFAULT, true);
+  };
+  sp.addEventListener("pointermove", move);
+  sp.addEventListener("pointerup", up);
+});
+$("splitter").addEventListener("dblclick", () => setOutWidth(OUT_W_DEFAULT, true));
+try { const w = +localStorage.getItem("jev-out-w"); if (w) setOutWidth(w, false); } catch {}
+
+(async () => {
+  renderSamples();
+  await loadModels();
+  let i = 0;
+  try { i = Math.min(+localStorage.getItem("jev-sample") || 0, SAMPLES.length - 1); } catch {}
+  loadSample(i);
+})();
+</script>
+</body>
+</html>
