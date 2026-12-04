@@ -1,0 +1,38 @@
+Accuracy: 0.9720 (486/500)
+
+              precision    recall  f1-score   support
+
+        ABBR     0.9000    1.0000    0.9474         9
+        DESC     0.9786    0.9928    0.9856       138
+        ENTY     0.9770    0.9043    0.9392        94
+         HUM     0.9846    0.9846    0.9846        65
+         LOC     0.9634    0.9753    0.9693        81
+         NUM     0.9655    0.9912    0.9782       113
+
+    accuracy                         0.9720       500
+   macro avg     0.9615    0.9747    0.9674       500
+weighted avg     0.9722    0.9720    0.9718       500
+
+Confusion (rows=gold, cols=pred): ['ABBR', 'DESC', 'ENTY', 'HUM', 'LOC', 'NUM']
+ABBR  [9 0 0 0 0 0]
+DESC  [  1 137   0   0   0   0]
+ENTY  [ 0  3 85  1  2  3]
+HUM   [ 0  0  1 64  0  0]
+LOC   [ 0  0  1  0 79  1]
+NUM   [  0   0   0   0   1 112]
+
+Errors:
+ 55 gold=DESC pred=ABBR What does cc in engines mean ?
+ 99 gold=ENTY pred=NUM  What is the longest major league baseball-winning streak ?
+108 gold=NUM  pred=LOC  When were William Shakespeare 's twins born ?
+109 gold=LOC  pred=NUM  What is the highest dam in the U.S. ?
+135 gold=ENTY pred=LOC  What is the major fault line near Kentucky ?
+138 gold=HUM  pred=ENTY What position did Willie Davis play in baseball ?
+190 gold=ENTY pred=NUM  What is the sales tax in Minnesota ?
+223 gold=ENTY pred=NUM  What is the electrical output in Madrid , Spain ?
+234 gold=ENTY pred=HUM  What are the two houses of the Legislative branch ?
+249 gold=ENTY pred=DESC What is the criterion for being legally blind ?
+280 gold=LOC  pred=ENTY Where on the body is a mortarboard worn ?
+291 gold=ENTY pred=DESC What is foot and mouth disease ?
+425 gold=ENTY pred=LOC  What monastery was raided by Vikings in the late eighth century ?
+492 gold=ENTY pred=DESC What 's the easiest way to remove wallpaper ?

@@ -1,0 +1,3502 @@
+[
+  {
+    "id": 0,
+    "text": "How far is it from Denver to Aspen ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 1,
+    "text": "What county is Modesto , California in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 2,
+    "text": "Who was Galileo ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 3,
+    "text": "What is an atom ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 4,
+    "text": "When did Hawaii become a state ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 5,
+    "text": "How tall is the Sears Building ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 6,
+    "text": "George Bush purchased a small interest in which baseball team ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 7,
+    "text": "What is Australia 's national flower ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 8,
+    "text": "Why does the moon turn orange ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 9,
+    "text": "What is autism ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 10,
+    "text": "What city had a world fair in 1900 ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 11,
+    "text": "What person 's head is on a dime ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 12,
+    "text": "What is the average weight of a Yellow Labrador ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 13,
+    "text": "Who was the first man to fly across the Pacific Ocean ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 14,
+    "text": "When did Idaho become a state ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 15,
+    "text": "What is the life expectancy for crickets ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 16,
+    "text": "What metal has the highest melting point ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 17,
+    "text": "Who developed the vaccination against polio ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 18,
+    "text": "What is epilepsy ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 19,
+    "text": "What year did the Titanic sink ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 20,
+    "text": "Who was the first American to walk in space ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 21,
+    "text": "What is a biosphere ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 22,
+    "text": "What river in the US is known as the Big Muddy ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 23,
+    "text": "What is bipolar disorder ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 24,
+    "text": "What is cholesterol ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 25,
+    "text": "Who developed the Macintosh computer ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 26,
+    "text": "What is caffeine ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 27,
+    "text": "What imaginary line is halfway between the North and South Poles ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 28,
+    "text": "Where is John Wayne airport ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 29,
+    "text": "What hemisphere is the Philippines in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 30,
+    "text": "What is the average speed of the horses at the Kentucky Derby ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 31,
+    "text": "Where are the Rocky Mountains ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 32,
+    "text": "What are invertebrates ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 33,
+    "text": "What is the temperature at the center of the earth ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 34,
+    "text": "When did John F. Kennedy get elected as President ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 35,
+    "text": "How old was Elvis Presley when he died ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 36,
+    "text": "Where is the Orinoco River ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 37,
+    "text": "How far is the service line from the net in tennis ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 38,
+    "text": "How much fiber should you have per day ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 39,
+    "text": "How many Great Lakes are there ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 40,
+    "text": "Material called linen is made from what plant ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 41,
+    "text": "What is Teflon ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 42,
+    "text": "What is amitriptyline ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 43,
+    "text": "What is a shaman ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 44,
+    "text": "What is the proper name for a female walrus ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 45,
+    "text": "What is a group of turkeys called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 46,
+    "text": "How long did Rip Van Winkle sleep ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 47,
+    "text": "What are triglycerides ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 48,
+    "text": "How many liters in a gallon ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 49,
+    "text": "What is the name of the chocolate company in San Francisco ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 50,
+    "text": "What are amphibians ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 51,
+    "text": "Who discovered x-rays ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 52,
+    "text": "Which comedian 's signature line is `` Can we talk '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 53,
+    "text": "What is fibromyalgia ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 54,
+    "text": "What is done with worn or outdated flags ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 55,
+    "text": "What does cc in engines mean ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "DESC",
+    "correct": false
+  },
+  {
+    "id": 56,
+    "text": "When did Elvis Presley die ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 57,
+    "text": "What is the capital of Yugoslavia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 58,
+    "text": "Where is Milan ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 59,
+    "text": "What is the speed hummingbirds fly ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 60,
+    "text": "What is the oldest city in the United States ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 61,
+    "text": "What was W.C. Fields ' real name ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 62,
+    "text": "What river flows between Fargo , North Dakota and Moorhead , Minnesota ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 63,
+    "text": "What do bats eat ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 64,
+    "text": "What state did the Battle of Bighorn take place in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 65,
+    "text": "Who was Abraham Lincoln ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 66,
+    "text": "What do you call a newborn kangaroo ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 67,
+    "text": "What are spider veins ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 68,
+    "text": "What day and month did John Lennon die ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 69,
+    "text": "What strait separates North America from Asia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 70,
+    "text": "What is the population of Seattle ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 71,
+    "text": "How much was a ticket for the Titanic ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 72,
+    "text": "What is the largest city in the world ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 73,
+    "text": "What American composer wrote the music for `` West Side Story '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 74,
+    "text": "Where is the Mall of the America ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 75,
+    "text": "What is the pH scale ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 76,
+    "text": "What type of currency is used in Australia ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 77,
+    "text": "How tall is the Gateway Arch in St. Louis , MO ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 78,
+    "text": "How much does the human adult female brain weigh ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 79,
+    "text": "Who was the first governor of Alaska ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 80,
+    "text": "What is a prism ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 81,
+    "text": "When was the first liver transplant ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 82,
+    "text": "Who was elected president of South Africa in 1994 ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 83,
+    "text": "What is the population of China ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 84,
+    "text": "When was Rosa Parks born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 85,
+    "text": "Why is a ladybug helpful ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 86,
+    "text": "What is amoxicillin ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 87,
+    "text": "Who was the first female United States Representative ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 88,
+    "text": "What are xerophytes ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 89,
+    "text": "What country did Ponce de Leon come from ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 90,
+    "text": "The U.S. Department of Treasury first issued paper currency for the U.S. during which war ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 91,
+    "text": "What is desktop publishing ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 92,
+    "text": "What is the temperature of the sun 's surface ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 93,
+    "text": "What year did Canada join the United Nations ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 94,
+    "text": "What is the oldest university in the US ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 95,
+    "text": "Where is Prince Edward Island ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 96,
+    "text": "Mercury , what year was it discovered ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 97,
+    "text": "What is cryogenics ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 98,
+    "text": "What are coral reefs ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 99,
+    "text": "What is the longest major league baseball-winning streak ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 100,
+    "text": "What is neurology ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 101,
+    "text": "Who invented the calculator ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 102,
+    "text": "How do you measure earthquakes ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 103,
+    "text": "Who is Duke Ellington ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 104,
+    "text": "What county is Phoenix , AZ in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 105,
+    "text": "What is a micron ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 106,
+    "text": "The sun 's core , what is the temperature ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 107,
+    "text": "What is the Ohio state bird ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 108,
+    "text": "When were William Shakespeare 's twins born ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "NUM",
+    "correct": false
+  },
+  {
+    "id": 109,
+    "text": "What is the highest dam in the U.S. ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "LOC",
+    "correct": false
+  },
+  {
+    "id": 110,
+    "text": "What color is a poison arrow frog ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 111,
+    "text": "What is acupuncture ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 112,
+    "text": "What is the length of the coastline of the state of Alaska ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 113,
+    "text": "What is the name of Neil Armstrong 's wife ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 114,
+    "text": "What is Hawaii 's state flower ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 115,
+    "text": "Who won Ms. American in 1989 ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 116,
+    "text": "When did the Hindenberg crash ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 117,
+    "text": "What mineral helps prevent osteoporosis ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 118,
+    "text": "What was the last year that the Chicago Cubs won the World Series ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 119,
+    "text": "Where is Perth ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 120,
+    "text": "What year did WWII begin ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 121,
+    "text": "What is the diameter of a golf ball ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 122,
+    "text": "What is an eclipse ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 123,
+    "text": "Who discovered America ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 124,
+    "text": "What is the earth 's diameter ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 125,
+    "text": "Which president was unmarried ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 126,
+    "text": "How wide is the Milky Way galaxy ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 127,
+    "text": "During which season do most thunderstorms occur ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 128,
+    "text": "What is Wimbledon ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 129,
+    "text": "What is the gestation period for a cat ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 130,
+    "text": "How far is a nautical mile ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 131,
+    "text": "Who was the abolitionist who led the raid on Harper 's Ferry in 1859 ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 132,
+    "text": "What does target heart rate mean ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 133,
+    "text": "What was the first satellite to go into space ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 134,
+    "text": "What is foreclosure ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 135,
+    "text": "What is the major fault line near Kentucky ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 136,
+    "text": "Where is the Holland Tunnel ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 137,
+    "text": "Who wrote the hymn `` Amazing Grace '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 138,
+    "text": "What position did Willie Davis play in baseball ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "HUM",
+    "correct": false
+  },
+  {
+    "id": 139,
+    "text": "What are platelets ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 140,
+    "text": "What is severance pay ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 141,
+    "text": "What is the name of Roy Roger 's dog ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 142,
+    "text": "Where are the National Archives ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 143,
+    "text": "What is a baby turkey called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 144,
+    "text": "What is poliomyelitis ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 145,
+    "text": "What is the longest bone in the human body ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 146,
+    "text": "Who is a German philosopher ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 147,
+    "text": "What were Christopher Columbus ' three ships ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 148,
+    "text": "What does Phi Beta Kappa mean ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 149,
+    "text": "What is nicotine ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 150,
+    "text": "What is another name for vitamin B1 ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 151,
+    "text": "Who discovered radium ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 152,
+    "text": "What are sunspots ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 153,
+    "text": "When was Algeria colonized ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 154,
+    "text": "What baseball team was the first to make numbers part of their uniform ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 155,
+    "text": "What continent is Egypt on ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 156,
+    "text": "What is the capital of Mongolia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 157,
+    "text": "What is nanotechnology ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 158,
+    "text": "In the late 1700 's British convicts were used to populate which colony ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 159,
+    "text": "What state is the geographic center of the lower 48 states ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 160,
+    "text": "What is an obtuse angle ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 161,
+    "text": "What are polymers ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 162,
+    "text": "When is hurricane season in the Caribbean ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 163,
+    "text": "Where is the volcano Mauna Loa ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 164,
+    "text": "What is another astronomic term for the Northern Lights ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 165,
+    "text": "What peninsula is Spain part of ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 166,
+    "text": "When was Lyndon B. Johnson born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 167,
+    "text": "What is acetaminophen ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 168,
+    "text": "What state has the least amount of rain per year ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 169,
+    "text": "Who founded American Red Cross ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 170,
+    "text": "What year did the Milwaukee Braves become the Atlanta Braves ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 171,
+    "text": "How fast is alcohol absorbed ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 172,
+    "text": "When is the summer solstice ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 173,
+    "text": "What is supernova ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 174,
+    "text": "Where is the Shawnee National Forest ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 175,
+    "text": "What U.S. state 's motto is `` Live free or Die '' ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 176,
+    "text": "Where is the Lourve ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 177,
+    "text": "When was the first stamp issued ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 178,
+    "text": "What primary colors do you mix to make orange ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 179,
+    "text": "How far is Pluto from the sun ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 180,
+    "text": "What body of water are the Canary Islands in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 181,
+    "text": "What is neuropathy ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 182,
+    "text": "Where is the Euphrates River ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 183,
+    "text": "What is cryptography ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 184,
+    "text": "What is natural gas composed of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 185,
+    "text": "Who is the Prime Minister of Canada ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 186,
+    "text": "What French ruler was defeated at the battle of Waterloo ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 187,
+    "text": "What is leukemia ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 188,
+    "text": "Where did Howard Hughes die ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 189,
+    "text": "What is the birthstone for June ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 190,
+    "text": "What is the sales tax in Minnesota ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 191,
+    "text": "What is the distance in miles from the earth to the sun ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 192,
+    "text": "What is the average life span for a chicken ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 193,
+    "text": "When was the first Wal-Mart store opened ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 194,
+    "text": "What is relative humidity ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 195,
+    "text": "What city has the zip code of 35824 ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 196,
+    "text": "What currency is used in Algeria ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 197,
+    "text": "Who invented the hula hoop ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 198,
+    "text": "What was the most popular toy in 1957 ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 199,
+    "text": "What is pastrami made of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 200,
+    "text": "What is the name of the satellite that the Soviet Union sent into space in 1957 ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 201,
+    "text": "What city 's newspaper is called `` The Enquirer '' ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 202,
+    "text": "Who invented the slinky ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 203,
+    "text": "What are the animals that don 't have backbones called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 204,
+    "text": "What is the melting point of copper ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 205,
+    "text": "Where is the volcano Olympus Mons located ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 206,
+    "text": "Who was the 23rd president of the United States ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 207,
+    "text": "What is the average body temperature ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 208,
+    "text": "What does a defibrillator do ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 209,
+    "text": "What is the effect of acid rain ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 210,
+    "text": "What year did the United States abolish the draft ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 211,
+    "text": "How fast is the speed of light ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 212,
+    "text": "What province is Montreal in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 213,
+    "text": "What New York City structure is also known as the Twin Towers ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 214,
+    "text": "What is fungus ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 215,
+    "text": "What is the most frequently spoken language in the Netherlands ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 216,
+    "text": "What is sodium chloride ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 217,
+    "text": "What are the spots on dominoes called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 218,
+    "text": "How many pounds in a ton ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 219,
+    "text": "What is influenza ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 220,
+    "text": "What is ozone depletion ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 221,
+    "text": "What year was the Mona Lisa painted ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 222,
+    "text": "What does `` Sitting Shiva '' mean ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 223,
+    "text": "What is the electrical output in Madrid , Spain ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 224,
+    "text": "Which mountain range in North America stretches from Maine to Georgia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 225,
+    "text": "What is plastic made of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 226,
+    "text": "What is the population of Nigeria ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 227,
+    "text": "What does your spleen do ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 228,
+    "text": "Where is the Grand Canyon ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 229,
+    "text": "Who invented the telephone ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 230,
+    "text": "What year did the U.S. buy Alaska ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 231,
+    "text": "What is the name of the leader of Ireland ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 232,
+    "text": "What is phenylalanine ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 233,
+    "text": "How many gallons of water are there in a cubic foot ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 234,
+    "text": "What are the two houses of the Legislative branch ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 235,
+    "text": "What is sonar ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 236,
+    "text": "In Poland , where do most people live ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 237,
+    "text": "What is phosphorus ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 238,
+    "text": "What is the location of the Sea of Tranquility ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 239,
+    "text": "How fast is sound ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 240,
+    "text": "What French province is cognac produced in ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 241,
+    "text": "What is Valentine 's Day ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 242,
+    "text": "What causes gray hair ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 243,
+    "text": "What is hypertension ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 244,
+    "text": "What is bandwidth ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 245,
+    "text": "What is the longest suspension bridge in the U.S. ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 246,
+    "text": "What is a parasite ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 247,
+    "text": "What is home equity ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 248,
+    "text": "What do meteorologists do ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 249,
+    "text": "What is the criterion for being legally blind ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 250,
+    "text": "Who is the tallest man in the world ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 251,
+    "text": "What are the twin cities ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 252,
+    "text": "What did Edward Binney and Howard Smith invent in 1903 ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 253,
+    "text": "What is the statue of liberty made of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 254,
+    "text": "What is pilates ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 255,
+    "text": "What planet is known as the `` red '' planet ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 256,
+    "text": "What is the depth of the Nile river ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 257,
+    "text": "What is the colorful Korean traditional dress called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 258,
+    "text": "What is Mardi Gras ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 259,
+    "text": "Mexican pesos are worth what in U.S. dollars ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 260,
+    "text": "Who was the first African American to play for the Brooklyn Dodgers ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 261,
+    "text": "Who was the first Prime Minister of Canada ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 262,
+    "text": "How many Admirals are there in the U.S. Navy ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 263,
+    "text": "What instrument did Glenn Miller play ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 264,
+    "text": "How old was Joan of Arc when she died ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 265,
+    "text": "What does the word fortnight mean ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 266,
+    "text": "What is dianetics ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 267,
+    "text": "What is the capital of Ethiopia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 268,
+    "text": "For how long is an elephant pregnant ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 269,
+    "text": "How did Janice Joplin die ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 270,
+    "text": "What is the primary language in Iceland ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 271,
+    "text": "What is the difference between AM radio stations and FM radio stations ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 272,
+    "text": "What is osteoporosis ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 273,
+    "text": "Who was the first woman governor in the U.S. ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 274,
+    "text": "What is peyote ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 275,
+    "text": "What is the esophagus used for ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 276,
+    "text": "What is viscosity ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 277,
+    "text": "What year did Oklahoma become a state ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 278,
+    "text": "What is the abbreviation for Texas ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 279,
+    "text": "What is a mirror made out of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 280,
+    "text": "Where on the body is a mortarboard worn ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "LOC",
+    "correct": false
+  },
+  {
+    "id": 281,
+    "text": "What was J.F.K. 's wife 's name ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 282,
+    "text": "What does I.V. stand for ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 283,
+    "text": "What is the chunnel ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 284,
+    "text": "Where is Hitler buried ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 285,
+    "text": "What are antacids ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 286,
+    "text": "What is pulmonary fibrosis ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 287,
+    "text": "What are Quaaludes ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 288,
+    "text": "What is naproxen ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 289,
+    "text": "What is strep throat ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 290,
+    "text": "What is the largest city in the U.S. ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 291,
+    "text": "What is foot and mouth disease ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 292,
+    "text": "What is the life expectancy of a dollar bill ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 293,
+    "text": "What do you call a professional map drawer ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 294,
+    "text": "What are Aborigines ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 295,
+    "text": "What is hybridization ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 296,
+    "text": "What color is indigo ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 297,
+    "text": "How old do you have to be in order to rent a car in Italy ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 298,
+    "text": "What does a barometer measure ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 299,
+    "text": "What color is a giraffe 's tongue ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 300,
+    "text": "What does USPS stand for ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 301,
+    "text": "What year did the NFL go on strike ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 302,
+    "text": "What is solar wind ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 303,
+    "text": "What date did Neil Armstrong land on the moon ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 304,
+    "text": "When was Hiroshima bombed ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 305,
+    "text": "Where is the Savannah River ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 306,
+    "text": "Who was the first woman killed in the Vietnam War ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 307,
+    "text": "What planet has the strongest magnetic field of all the planets ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 308,
+    "text": "Who is the governor of Alaska ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 309,
+    "text": "What year did Mussolini seize power in Italy ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 310,
+    "text": "What is the capital of Persia ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 311,
+    "text": "Where is the Eiffel Tower ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 312,
+    "text": "How many hearts does an octopus have ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 313,
+    "text": "What is pneumonia ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 314,
+    "text": "What is the deepest lake in the US ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 315,
+    "text": "What is a fuel cell ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 316,
+    "text": "Who was the first U.S. president to appear on TV ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 317,
+    "text": "Where is the Little League Museum ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 318,
+    "text": "What are the two types of twins ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 319,
+    "text": "What is the brightest star ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 320,
+    "text": "What is diabetes ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 321,
+    "text": "When was President Kennedy shot ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 322,
+    "text": "What is TMJ ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 323,
+    "text": "What color is yak milk ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 324,
+    "text": "What date was Dwight D. Eisenhower born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 325,
+    "text": "What does the technical term ISDN mean ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 326,
+    "text": "Why is the sun yellow ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 327,
+    "text": "What is the conversion rate between dollars and pounds ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 328,
+    "text": "When was Abraham Lincoln born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 329,
+    "text": "What is the Milky Way ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 330,
+    "text": "What is mold ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 331,
+    "text": "What year was Mozart born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 332,
+    "text": "What is a group of frogs called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 333,
+    "text": "What is the name of William Penn 's ship ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 334,
+    "text": "What is the melting point of gold ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 335,
+    "text": "What is the street address of the White House ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 336,
+    "text": "What is semolina ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 337,
+    "text": "What fruit is Melba sauce made from ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 338,
+    "text": "What is Ursa Major ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 339,
+    "text": "What is the percentage of water content in the human body ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 340,
+    "text": "How much does water weigh ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 341,
+    "text": "What was President Lyndon Johnson 's reform program called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 342,
+    "text": "What is the murder rate in Windsor , Ontario ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 343,
+    "text": "Who is the only president to serve 2 non-consecutive terms ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 344,
+    "text": "What is the population of Australia ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 345,
+    "text": "Who painted the ceiling of the Sistine Chapel ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 346,
+    "text": "Name a stimulant .",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 347,
+    "text": "What is the effect of volcanoes on the climate ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 348,
+    "text": "What year did the Andy Griffith show begin ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 349,
+    "text": "What is acid rain ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 350,
+    "text": "What is the date of Mexico 's independence ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 351,
+    "text": "What is the location of Lake Champlain ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 352,
+    "text": "What is the Illinois state flower ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 353,
+    "text": "What is Maryland 's state bird ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 354,
+    "text": "What is quicksilver ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 355,
+    "text": "Who wrote `` The Divine Comedy '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 356,
+    "text": "What is the speed of light ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 357,
+    "text": "What is the width of a football field ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 358,
+    "text": "Why in tennis are zero points called love ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 359,
+    "text": "What kind of dog was Toto in the Wizard of Oz ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 360,
+    "text": "What is a thyroid ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 361,
+    "text": "What does ciao mean ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 362,
+    "text": "What is the only artery that carries blue blood from the heart to the lungs ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 363,
+    "text": "How often does Old Faithful erupt at Yellowstone National Park ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 364,
+    "text": "What is acetic acid ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 365,
+    "text": "What is the elevation of St. Louis , MO ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 366,
+    "text": "What color does litmus paper turn when it comes into contact with a strong acid ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 367,
+    "text": "What are the colors of the German flag ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 368,
+    "text": "What is the Moulin Rouge ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 369,
+    "text": "What soviet seaport is on the Black Sea ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 370,
+    "text": "What is the atomic weight of silver ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 371,
+    "text": "What currency do they use in Brazil ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 372,
+    "text": "What are pathogens ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 373,
+    "text": "What is mad cow disease ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 374,
+    "text": "Name a food high in zinc .",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 375,
+    "text": "When did North Carolina enter the union ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 376,
+    "text": "Where do apple snails live ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 377,
+    "text": "What are ethics ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 378,
+    "text": "What does CPR stand for ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 379,
+    "text": "What is an annuity ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 380,
+    "text": "Who killed John F. Kennedy ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 381,
+    "text": "Who was the first vice president of the U.S. ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 382,
+    "text": "What birthstone is turquoise ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 383,
+    "text": "Who was the first US President to ride in an automobile to his inauguration ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 384,
+    "text": "How old was the youngest president of the United States ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 385,
+    "text": "When was Ulysses S. Grant born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 386,
+    "text": "What is Muscular Dystrophy ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 387,
+    "text": "Who lived in the Neuschwanstein castle ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 388,
+    "text": "What is propylene glycol ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 389,
+    "text": "What is a panic disorder ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 390,
+    "text": "Who invented the instant Polaroid camera ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 391,
+    "text": "What is a carcinogen ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 392,
+    "text": "What is a baby lion called ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 393,
+    "text": "What is the world 's population ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 394,
+    "text": "What is nepotism ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 395,
+    "text": "What is die-casting ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 396,
+    "text": "What is myopia ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 397,
+    "text": "What is the sales tax rate in New York ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 398,
+    "text": "Developing nations comprise what percentage of the world 's population ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 399,
+    "text": "What is the fourth highest mountain in the world ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 400,
+    "text": "What is Shakespeare 's nickname ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 401,
+    "text": "What is the heaviest naturally occurring element ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 402,
+    "text": "When is Father 's Day ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 403,
+    "text": "What does the acronym NASA stand for ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 404,
+    "text": "How long is the Columbia River in miles ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 405,
+    "text": "What city 's newspaper is called `` The Star '' ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 406,
+    "text": "What is carbon dioxide ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 407,
+    "text": "Where is the Mason/Dixon line ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 408,
+    "text": "When was the Boston tea party ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 409,
+    "text": "What is metabolism ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 410,
+    "text": "Which U.S.A. president appeared on `` Laugh-In '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 411,
+    "text": "What are cigarettes made of ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 412,
+    "text": "What is the capital of Zimbabwe ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 413,
+    "text": "What does NASA stand for ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 414,
+    "text": "What is the state flower of Michigan ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 415,
+    "text": "What are semiconductors ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 416,
+    "text": "What is nuclear power ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 417,
+    "text": "What is a tsunami ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 418,
+    "text": "Who is the congressman from state of Texas on the armed forces committee ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 419,
+    "text": "Who was president in 1913 ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 420,
+    "text": "When was the first kidney transplant ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 421,
+    "text": "What are Canada 's two territories ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 422,
+    "text": "What was the name of the plane Lindbergh flew solo across the Atlantic ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 423,
+    "text": "What is genocide ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 424,
+    "text": "What continent is Argentina on ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 425,
+    "text": "What monastery was raided by Vikings in the late eighth century ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 426,
+    "text": "What is an earthquake ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 427,
+    "text": "Where is the tallest roller coaster located ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 428,
+    "text": "What are enzymes ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 429,
+    "text": "Who discovered oxygen ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 430,
+    "text": "What is bangers and mash ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 431,
+    "text": "What is the name given to the Tiger at Louisiana State University ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 432,
+    "text": "Where are the British crown jewels kept ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 433,
+    "text": "Who was the first person to reach the North Pole ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 434,
+    "text": "What is an ulcer ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 435,
+    "text": "What is vertigo ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 436,
+    "text": "What is the spirometer test ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 437,
+    "text": "When is the official first day of summer ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 438,
+    "text": "What does the abbreviation SOS mean ?",
+    "pred_coarse": "ABBR",
+    "gold_coarse": "ABBR",
+    "correct": true
+  },
+  {
+    "id": 439,
+    "text": "What is the smallest bird in Britain ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 440,
+    "text": "Who invented Trivial Pursuit ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 441,
+    "text": "What gasses are in the troposphere ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 442,
+    "text": "Which country has the most water pollution ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 443,
+    "text": "What is the scientific name for elephant ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 444,
+    "text": "Who is the actress known for her role in the movie `` Gypsy '' ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 445,
+    "text": "What breed of hunting dog did the Beverly Hillbillies own ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 446,
+    "text": "What is the rainiest place on Earth ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 447,
+    "text": "Who was the first African American to win the Nobel Prize in literature ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 448,
+    "text": "When is St. Patrick 's Day ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 449,
+    "text": "What was FDR 's dog 's name ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 450,
+    "text": "What colors need to be mixed to get the color pink ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 451,
+    "text": "What is the most popular sport in Japan ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 452,
+    "text": "What is the active ingredient in baking soda ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 453,
+    "text": "When was Thomas Jefferson born ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 454,
+    "text": "How cold should a refrigerator be ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 455,
+    "text": "When was the telephone invented ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 456,
+    "text": "What is the most common eye color ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 457,
+    "text": "Where was the first golf course in the United States ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 458,
+    "text": "What is schizophrenia ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 459,
+    "text": "What is angiotensin ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 460,
+    "text": "What did Jesse Jackson organize ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 461,
+    "text": "What is New York 's state bird ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 462,
+    "text": "What is the National Park in Utah ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 463,
+    "text": "What is Susan B. Anthony 's birthday ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 464,
+    "text": "In which state would you find the Catskill Mountains ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 465,
+    "text": "What do you call a word that is spelled the same backwards and forwards ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 466,
+    "text": "What are pediatricians ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 467,
+    "text": "What chain store is headquartered in Bentonville , Arkansas ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 468,
+    "text": "What are solar cells ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 469,
+    "text": "What is compounded interest ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 470,
+    "text": "What are capers ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 471,
+    "text": "What is an antigen ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 472,
+    "text": "What currency does Luxembourg use ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 473,
+    "text": "What is the population of Venezuela ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 474,
+    "text": "What type of polymer is used for bulletproof vests ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 475,
+    "text": "What currency does Argentina use ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 476,
+    "text": "What is a thermometer ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 477,
+    "text": "What Canadian city has the largest population ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 478,
+    "text": "What color are crickets ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 479,
+    "text": "Which country gave New York the Statue of Liberty ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 480,
+    "text": "What was the name of the first U.S. satellite sent into space ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 481,
+    "text": "What precious stone is a form of pure carbon ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 482,
+    "text": "What kind of gas is in a fluorescent bulb ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 483,
+    "text": "What is rheumatoid arthritis ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 484,
+    "text": "What river runs through Rowe , Italy ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 485,
+    "text": "What is cerebral palsy ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 486,
+    "text": "What city is also known as `` The Gateway to the West '' ?",
+    "pred_coarse": "LOC",
+    "gold_coarse": "LOC",
+    "correct": true
+  },
+  {
+    "id": 487,
+    "text": "How far away is the moon ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 488,
+    "text": "What is the source of natural gas ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 489,
+    "text": "In what spacecraft did U.S. astronaut Alan Shepard make his historic 1961 flight ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 490,
+    "text": "What is pectin ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 491,
+    "text": "What is bio-diversity ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  },
+  {
+    "id": 492,
+    "text": "What 's the easiest way to remove wallpaper ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "ENTY",
+    "correct": false
+  },
+  {
+    "id": 493,
+    "text": "What year did the Titanic start on its journey ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 494,
+    "text": "How much of an apple is water ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 495,
+    "text": "Who was the 22nd President of the US ?",
+    "pred_coarse": "HUM",
+    "gold_coarse": "HUM",
+    "correct": true
+  },
+  {
+    "id": 496,
+    "text": "What is the money they use in Zambia ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 497,
+    "text": "How many feet in a mile ?",
+    "pred_coarse": "NUM",
+    "gold_coarse": "NUM",
+    "correct": true
+  },
+  {
+    "id": 498,
+    "text": "What is the birthstone of October ?",
+    "pred_coarse": "ENTY",
+    "gold_coarse": "ENTY",
+    "correct": true
+  },
+  {
+    "id": 499,
+    "text": "What is e-coli ?",
+    "pred_coarse": "DESC",
+    "gold_coarse": "DESC",
+    "correct": true
+  }
+]
