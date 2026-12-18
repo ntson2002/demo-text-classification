@@ -274,6 +274,7 @@ def write_summary():
 
     lines = ["# TREC question classification — coarse level (6 classes), test = 500 questions (TREC_10)", "",
              f"Cập nhật: {datetime.now():%Y-%m-%d %H:%M}, chạy lại bằng `python scripts/eval_trec.py`.", "",
+             "Xem dự đoán từng câu và ma trận nhầm lẫn: [trec_viewer.html](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/trec_viewer.html) (xem trực tuyến).", "",
              "| # | Model | Type | Notebook | Accuracy | Macro F1 | Predictions |",
              "|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):

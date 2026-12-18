@@ -2,6 +2,8 @@
 
 Cập nhật: 2026-12-04 20:42, chạy lại bằng `python scripts/eval_trec.py`.
 
+Xem dự đoán từng câu và ma trận nhầm lẫn: [trec_viewer.html](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/trec_viewer.html) (xem trực tuyến).
+
 | # | Model | Type | Notebook | Accuracy | Macro F1 | Predictions |
 |---|---|---|---|---|---|---|
 | 1 | DistilBERT fine-tuned, best checkpoint (epoch 3, checkpoint-1023) | Fine-tuned Transformer | Lab1.4-Classification-TREC-BERT | **0.974** | 0.968 | [bert_distilbert_best.json](trec_predictions/bert_distilbert_best.json) |

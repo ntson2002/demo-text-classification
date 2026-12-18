@@ -2,6 +2,8 @@
 
 CoNLL-2003 `eng.testb`: 3453 câu, 5648 thực thể, chấm mức thực thể (seqeval).
 
+Xem và so sánh dự đoán từng câu: [ner_viewer.html](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/ner_viewer.html) (xem trực tuyến).
+
 | | CRF | DistilBERT | bert-base-NER | opus_claude | qwen_fit_zeroshot |
 |---|---|---|---|---|---|
 | Micro-F1 | 0.790 | 0.892 | 0.913 | 0.942 | 0.891 |

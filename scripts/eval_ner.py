@@ -219,7 +219,9 @@ def main():
 
     if args.save:
         out = ROOT / "results" / "summary_ner_conll2003.md"
-        out.write_text(f"# So sánh các mô hình NER\n\n{header}\n\n{table}\n\n"
+        out.write_text(f"# So sánh các mô hình NER\n\n{header}\n\n"
+                       "Xem và so sánh dự đoán từng câu: [ner_viewer.html](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/ner_viewer.html) (xem trực tuyến).\n\n"
+                       f"{table}\n\n"
                        "Tạo bởi `python scripts/eval_ner.py --save`.\n")
         print(f"\nĐã ghi {out.relative_to(ROOT)}")
 
