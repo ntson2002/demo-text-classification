@@ -4,9 +4,9 @@ và cập nhật bảng so sánh results/summary_trec_coarse.md.
 Mỗi model ghi dự đoán vào results/predictions/<tên>.json. Model nào đã có file
 dự đoán thì được bỏ qua, trừ khi truyền --force. Chạy từ thư mục gốc của repo:
 
-    python scripts/run_all_inference.py                 # chạy tất cả
-    python scripts/run_all_inference.py --only qwen jev # chỉ chạy một số model
-    python scripts/run_all_inference.py --summary-only  # chỉ tạo lại bảng
+    python scripts/eval_trec.py                 # chạy tất cả
+    python scripts/eval_trec.py --only qwen jev # chỉ chạy một số model
+    python scripts/eval_trec.py --summary-only  # chỉ tạo lại bảng
 
 Cấu hình của từng model giống notebook gốc:
     Lab1.1  CountVectorizer(1,3) + LinearSVC
@@ -267,7 +267,7 @@ def write_summary():
     best = rows[0]["acc"]
 
     lines = ["# TREC question classification — coarse level (6 classes), test = 500 questions (TREC_10)", "",
-             f"Cập nhật: {datetime.now():%Y-%m-%d %H:%M}, chạy lại bằng `python scripts/run_all_inference.py`.", "",
+             f"Cập nhật: {datetime.now():%Y-%m-%d %H:%M}, chạy lại bằng `python scripts/eval_trec.py`.", "",
              "| # | Model | Type | Notebook | Accuracy | Macro F1 | Predictions |",
              "|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):

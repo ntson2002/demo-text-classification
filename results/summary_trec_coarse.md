@@ -1,6 +1,6 @@
 # TREC question classification — coarse level (6 classes), test = 500 questions (TREC_10)
 
-Cập nhật: 2026-12-04 20:42, chạy lại bằng `python scripts/run_all_inference.py`.
+Cập nhật: 2026-12-04 20:42, chạy lại bằng `python scripts/eval_trec.py`.
 
 | # | Model | Type | Notebook | Accuracy | Macro F1 | Predictions |
 |---|---|---|---|---|---|---|
