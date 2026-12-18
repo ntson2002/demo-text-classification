@@ -44,9 +44,10 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 ├── Lab*.ipynb              # các bài lab (mở và chạy từ thư mục gốc)
 ├── data/                   # dữ liệu: trec/, imdb/, conll2003/
 ├── output/                 # mô hình và checkpoint sau khi huấn luyện (không commit)
-├── results/                # bảng so sánh các mô hình trên TREC + file dự đoán
+├── results/                # bảng so sánh các mô hình (TREC, NER) + file dự đoán
 ├── scripts/
 │   ├── run_all_inference.py    # chạy lại inference của mọi mô hình TREC, cập nhật results/
+│   ├── eval_ner.py             # so sánh các mô hình NER (CRF, DistilBERT, bert-base-NER) trên CoNLL-2003
 │   └── check_version.py        # ghi phiên bản thư viện đang cài vào requirements.txt
 ├── opus/                   # dự đoán zero-shot của Claude Opus trên TREC
 ├── jev-demo/               # trang web demo cho TypeSafe jev (Flask)
@@ -70,6 +71,7 @@ Cell đầu của mỗi notebook nạp cấu hình từ `.env` (proxy, khoá API
 ## Kết quả
 
 - So sánh các mô hình phân loại câu hỏi TREC: [`results/summary_trec_coarse.md`](results/summary_trec_coarse.md). Tạo lại bằng `python scripts/run_all_inference.py`.
+- So sánh các mô hình NER trên CoNLL-2003 (CRF, DistilBERT tự fine-tune, `dslim/bert-base-NER`): [`results/summary_ner_conll2003.md`](results/summary_ner_conll2003.md). Tạo lại bằng `python scripts/eval_ner.py --save`, sau khi đã chạy Lab 2.1 và Lab 2.2 để có mô hình trong `output/`.
 - Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`.
 
 ## Ghi chú
