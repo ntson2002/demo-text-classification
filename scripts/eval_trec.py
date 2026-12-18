@@ -2,10 +2,15 @@
 và cập nhật bảng so sánh results/summary_trec_coarse.md.
 
 Mỗi model ghi dự đoán vào results/predictions/<tên>.json. Model nào đã có file
-dự đoán thì được bỏ qua, trừ khi truyền --force. Chạy từ thư mục gốc của repo:
+dự đoán thì được bỏ qua, trừ khi truyền --force.
 
-    python scripts/eval_trec.py                 # chạy tất cả
-    python scripts/eval_trec.py --only qwen jev # chỉ chạy một số model
+Các model gọi API trả phí (openai, qwen, jev) không bao giờ được gọi lại nếu
+không có --call-api: mặc định script dùng lại dự đoán đã lưu, kể cả khi có --force.
+
+    python scripts/eval_trec.py                 # chạy model còn thiếu (không gọi API)
+    python scripts/eval_trec.py --force         # chạy lại model cục bộ (classical, bert)
+    python scripts/eval_trec.py --only qwen jev --call-api          # gọi API cho model còn thiếu
+    python scripts/eval_trec.py --only qwen jev --call-api --force  # gọi lại API dù đã có kết quả
     python scripts/eval_trec.py --summary-only  # chỉ tạo lại bảng
 
 Cấu hình của từng model giống notebook gốc:
@@ -249,6 +254,7 @@ OUTPUTS = {"classical": ["lab1_svm_count13", "lab2_svm_tfidf12", "lab3_svm_tfidf
            "openai": ["openai_gpt4omini_zeroshot", "openai_gpt4omini_fewshot"],
            "qwen": ["qwen_fit_zeroshot", "qwen_fit_fewshot"],
            "jev": ["typesafe_jev"], "opus": ["opus_claude"]}
+API_MODELS = {"openai", "qwen", "jev"}   # gọi API bên ngoài: chỉ chạy khi có --call-api
 
 
 # ----------------------------------------------------------------------------- bảng so sánh
@@ -295,12 +301,19 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="+", choices=list(RUNNERS))
     ap.add_argument("--force", action="store_true", help="chạy lại cả model đã có file dự đoán")
+    ap.add_argument("--call-api", action="store_true",
+                    help="cho phép gọi API của LLM / TypeSafe (openai, qwen, jev); mặc định dùng lại kết quả đã lưu")
     ap.add_argument("--summary-only", action="store_true")
     args = ap.parse_args()
 
     if not args.summary_only:
         for key in args.only or RUNNERS:
-            if not args.force and all((PRED_DIR / f"{n}.json").exists() for n in OUTPUTS[key]):
+            have = all((PRED_DIR / f"{n}.json").exists() for n in OUTPUTS[key])
+            if key in API_MODELS and not args.call_api:
+                print(f"[{key}] " + ("dùng lại kết quả đã lưu" if have else "CHƯA có kết quả")
+                      + ", không gọi API (thêm --call-api để gọi)")
+                continue
+            if not args.force and have:
                 print(f"[{key}] đã có, bỏ qua (dùng --force để chạy lại)")
                 continue
             print(f"[{key}] đang chạy...", flush=True)
