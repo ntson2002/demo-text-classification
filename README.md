@@ -44,7 +44,7 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 ├── Lab*.ipynb              # các bài lab (mở và chạy từ thư mục gốc)
 ├── data/                   # dữ liệu: trec/, imdb/, conll2003/
 ├── output/                 # mô hình và checkpoint sau khi huấn luyện (không commit)
-├── results/                # bảng so sánh các mô hình (TREC, NER) + file dự đoán
+├── results/                # bảng so sánh các mô hình (TREC, NER); trec_predictions/ = file dự đoán TREC
 ├── scripts/
 │   ├── eval_trec.py            # chạy lại inference của mọi mô hình TREC, cập nhật results/
 │   ├── eval_ner.py             # so sánh các mô hình NER (CRF, DistilBERT, bert-base-NER) trên CoNLL-2003

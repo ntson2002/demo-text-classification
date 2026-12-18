@@ -1,7 +1,7 @@
 """Chạy lại inference của tất cả các model trên TREC test (500 câu, nhãn coarse)
 và cập nhật bảng so sánh results/summary_trec_coarse.md.
 
-Mỗi model ghi dự đoán vào results/predictions/<tên>.json. Model nào đã có file
+Mỗi model ghi dự đoán vào results/trec_predictions/<tên>.json. Model nào đã có file
 dự đoán thì được bỏ qua, trừ khi truyền --force.
 
 Các model gọi API trả phí (openai, qwen, jev) không bao giờ được gọi lại nếu
@@ -36,7 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 os.chdir(ROOT)
-PRED_DIR = ROOT / "results" / "predictions"
+PRED_DIR = ROOT / "results" / "trec_predictions"
 PRED_DIR.mkdir(parents=True, exist_ok=True)
 
 from dotenv import load_dotenv
@@ -279,7 +279,7 @@ def write_summary():
     for i, r in enumerate(rows, 1):
         acc = f"**{r['acc']:.3f}**" if r["acc"] == best else f"{r['acc']:.3f}"
         lines.append(f"| {i} | {r['model']} | {r['type']} | {r['notebook']} | {acc} | {r['f1']:.3f} | "
-                     f"[{r['file']}](predictions/{r['file']}) |")
+                     f"[{r['file']}](trec_predictions/{r['file']}) |")
     lines += ["", "Notes:",
               "- Mọi model được chấm trên cùng 500 câu với cùng hàm metric (sklearn, macro F1 trên 6 nhãn).",
               "- Classical ML được train lại từ đầu (vài giây) vì notebook không lưu model; cấu hình giống Lab1.1/1.2/1.3.",
