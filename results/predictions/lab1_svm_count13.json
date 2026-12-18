@@ -2,7 +2,7 @@
  "name": "lab1_svm_count13",
  "model": "LinearSVC + Count 1-3gram",
  "type": "Classical ML",
- "notebook": "Lab1",
+ "notebook": "Lab1.1",
  "time": "2026-12-04T20:35:39",
  "predictions": [
   {

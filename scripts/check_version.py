@@ -1,19 +1,41 @@
 #!/usr/bin/env python3
 """
 Script to check installed package versions and update requirements.txt
+
+Chạy bằng đúng Python của kernel đang dùng cho các notebook:
+    python scripts/check_version.py
 """
 
 import subprocess
 import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 # List of packages to check
 packages = [
+    # Hugging Face / deep learning (Lab1.4, Lab1.5, Lab2.2–2.4)
     'transformers',
     'datasets',
     'accelerate',
     'torch',
     'evaluate',
-    'scikit-learn'
+    'seqeval',
+    # Classical ML (Lab1.1–1.3, Lab2.1)
+    'scikit-learn',
+    'sklearn-crfsuite',
+    'nltk',
+    'numpy',
+    'pandas',
+    'matplotlib',
+    # LLM qua API (Lab1.6–1.8, Lab2.5, Lab3.1)
+    'openai',
+    'pydantic',
+    'python-dotenv',
+    'requests',
+    'tqdm',
+    # jev-demo
+    'flask',
 ]
 
 def get_package_version(package_name):
@@ -45,10 +67,10 @@ def main():
             requirements.append(f"{package}=={version}")
         else:
             print(f"✗ {package}: Not installed")
-            requirements.append(f"# {package}==<NOT_INSTALLED>")
+            requirements.append(package)   # chưa cài: ghi tên, không ghim phiên bản
     
     # Write to requirements.txt
-    output_file = 'requirements.txt'
+    output_file = ROOT / 'requirements.txt'
     with open(output_file, 'w') as f:
         f.write('\n'.join(requirements))
         f.write('\n')

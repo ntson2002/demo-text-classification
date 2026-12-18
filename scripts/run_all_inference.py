@@ -4,17 +4,17 @@ và cập nhật bảng so sánh results/summary_trec_coarse.md.
 Mỗi model ghi dự đoán vào results/predictions/<tên>.json. Model nào đã có file
 dự đoán thì được bỏ qua, trừ khi truyền --force. Chạy từ thư mục gốc của repo:
 
-    python results/run_all_inference.py                 # chạy tất cả
-    python results/run_all_inference.py --only qwen jev # chỉ chạy một số model
-    python results/run_all_inference.py --summary-only  # chỉ tạo lại bảng
+    python scripts/run_all_inference.py                 # chạy tất cả
+    python scripts/run_all_inference.py --only qwen jev # chỉ chạy một số model
+    python scripts/run_all_inference.py --summary-only  # chỉ tạo lại bảng
 
 Cấu hình của từng model giống notebook gốc:
-    Lab1  CountVectorizer(1,3) + LinearSVC
-    Lab2  Pipeline Count(1,2) + TF-IDF + LinearSVC
-    Lab3  Pipeline Count(1,2) + TF-IDF + LinearSVC(C=3)
-    Lab4-BERT-TREC-clean  trec_model (best checkpoint) và trec_model/checkpoint-1364
-    Lab4-LLM-TREC-OpenAI / Qwen3.8  zero-shot và few-shot (3 ví dụ/nhãn, seed 42)
-    Lab4-DecisionModel-TREC  TypeSafe jev-latest, choice với 6 nhãn
+    Lab1.1  CountVectorizer(1,3) + LinearSVC
+    Lab1.2  Pipeline Count(1,2) + TF-IDF + LinearSVC
+    Lab1.3  Pipeline Count(1,2) + TF-IDF + LinearSVC(C=3)
+    Lab1.4-Classification-TREC-BERT  output/trec_model (best checkpoint) và output/trec_model/checkpoint-1364
+    Lab1.6-Classification-TREC-LLM-OpenAI / Lab1.7-Classification-TREC-LLM-Qwen  zero-shot và few-shot (3 ví dụ/nhãn, seed 42)
+    Lab1.8-Classification-TREC-DecisionModel  TypeSafe jev-latest, choice với 6 nhãn
     opus/  Claude Opus 5.5: không gọi lại được qua API, chỉ chấm lại từ file có sẵn
 """
 
@@ -78,14 +78,14 @@ def run_classical():
 
     X, y = [d["text"] for d in TRAIN], [d["label"] for d in TRAIN]
     configs = {
-        "lab1_svm_count13": ("LinearSVC + Count 1-3gram", "Lab1",
+        "lab1_svm_count13": ("LinearSVC + Count 1-3gram", "Lab1.1",
                              Pipeline([("vect", CountVectorizer(ngram_range=(1, 3))),
                                        ("clf", svm.LinearSVC())])),
-        "lab2_svm_tfidf12": ("LinearSVC + TF-IDF 1-2gram (Pipeline)", "Lab2",
+        "lab2_svm_tfidf12": ("LinearSVC + TF-IDF 1-2gram (Pipeline)", "Lab1.2",
                              Pipeline([("vect", CountVectorizer(ngram_range=(1, 2))),
                                        ("tfidf", TfidfTransformer(use_idf=True)),
                                        ("clf", svm.LinearSVC())])),
-        "lab3_svm_tfidf12_c3": ("LinearSVC(C=3) + TF-IDF 1-2gram (GridSearch)", "Lab3",
+        "lab3_svm_tfidf12_c3": ("LinearSVC(C=3) + TF-IDF 1-2gram (GridSearch)", "Lab1.3",
                                 Pipeline([("vect", CountVectorizer(ngram_range=(1, 2))),
                                           ("tfidf", TfidfTransformer(use_idf=True)),
                                           ("clf", svm.LinearSVC(C=3.0))])),
@@ -103,8 +103,8 @@ def run_bert():
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     for name, path, desc in [
-        ("bert_distilbert_best", "trec_model", "DistilBERT fine-tuned, best checkpoint (epoch 3, checkpoint-1023)"),
-        ("bert_distilbert_ckpt1364", "trec_model/checkpoint-1364", "DistilBERT fine-tuned, last checkpoint (epoch 4, checkpoint-1364)"),
+        ("bert_distilbert_best", "output/trec_model", "DistilBERT fine-tuned, best checkpoint (epoch 3, checkpoint-1023)"),
+        ("bert_distilbert_ckpt1364", "output/trec_model/checkpoint-1364", "DistilBERT fine-tuned, last checkpoint (epoch 4, checkpoint-1364)"),
     ]:
         tok = AutoTokenizer.from_pretrained(path)
         model = AutoModelForSequenceClassification.from_pretrained(path).to(device).eval()
@@ -115,7 +115,7 @@ def run_bert():
                 ids = model(**batch).logits.argmax(-1).tolist()
             preds += [model.config.id2label[j] for j in ids]
         save(name, preds, {"model": desc, "type": "Fine-tuned Transformer",
-                           "notebook": "Lab4-BERT-TREC-clean", "path": path})
+                           "notebook": "Lab1.4-Classification-TREC-BERT", "path": path})
 
 
 # ----------------------------------------------------------------------------- LLM (OpenAI / Qwen)
@@ -173,13 +173,13 @@ def run_chat_llm(prefix, client, model, notebook, workers=8):
 def run_openai():
     import openai
     run_chat_llm("openai_gpt4omini", openai.OpenAI(api_key=os.environ["OPENAI_API_KEY"]),
-                 "gpt-4o-mini", "Lab4-LLM-TREC-OpenAI")
+                 "gpt-4o-mini", "Lab1.6-Classification-TREC-LLM-OpenAI")
 
 
 def run_qwen():
     import openai
     client = openai.OpenAI(api_key=os.environ["FIT_API_TOKEN"], base_url=os.environ["FIT_BASE_URL"])
-    run_chat_llm("qwen_fit", client, os.environ["FIT_MODEL"], "Lab4-LLM-TREC-Qwen3.8")
+    run_chat_llm("qwen_fit", client, os.environ["FIT_MODEL"], "Lab1.7-Classification-TREC-LLM-Qwen")
 
 
 # ----------------------------------------------------------------------------- TypeSafe jev
@@ -232,7 +232,7 @@ def run_jev(workers=4):
         preds = list(ex.map(classify, TEST))
     print(f"  log: {log_file}", flush=True)
     save("typesafe_jev", preds, {"model": "jev-latest (TypeSafe decision model)", "type": "Decision model",
-                                 "notebook": "Lab4-DecisionModel-TREC", "log": str(log_file.relative_to(ROOT))})
+                                 "notebook": "Lab1.8-Classification-TREC-DecisionModel", "log": str(log_file.relative_to(ROOT))})
 
 
 # ----------------------------------------------------------------------------- Opus (không gọi lại được)
@@ -269,7 +269,7 @@ def write_summary():
     best = rows[0]["acc"]
 
     lines = ["# TREC question classification — coarse level (6 classes), test = 500 questions (TREC_10)", "",
-             f"Cập nhật: {datetime.now():%Y-%m-%d %H:%M}, chạy lại bằng `python results/run_all_inference.py`.", "",
+             f"Cập nhật: {datetime.now():%Y-%m-%d %H:%M}, chạy lại bằng `python scripts/run_all_inference.py`.", "",
              "| # | Model | Type | Notebook | Accuracy | Macro F1 | Predictions |",
              "|---|---|---|---|---|---|---|"]
     for i, r in enumerate(rows, 1):
@@ -278,10 +278,10 @@ def write_summary():
                      f"[{r['file']}](predictions/{r['file']}) |")
     lines += ["", "Notes:",
               "- Mọi model được chấm trên cùng 500 câu với cùng hàm metric (sklearn, macro F1 trên 6 nhãn).",
-              "- Classical ML được train lại từ đầu (vài giây) vì notebook không lưu model; cấu hình giống Lab1/2/3.",
-              "- DistilBERT: `trec_model` là best checkpoint của lần train gần nhất (Lab4-BERT-TREC-clean, "
+              "- Classical ML được train lại từ đầu (vài giây) vì notebook không lưu model; cấu hình giống Lab1.1/1.2/1.3.",
+              "- DistilBERT: `output/trec_model` là best checkpoint của lần train gần nhất (Lab1.4-Classification-TREC-BERT, "
               "checkpoint-1023 = epoch 3); `checkpoint-1364` là epoch 4. Cả notebook Final và notebook clean đều ghi "
-              "vào `trec_model`, nên đây là model của lần train sau cùng.",
+              "vào `output/trec_model`, nên đây là model của lần train sau cùng.",
               "- LLM gọi với temperature=0; kết quả vẫn có thể lệch nhẹ giữa các lần chạy.",
               "- Claude Opus 5.5 không chạy lại được (không có API key Anthropic): dùng lại dự đoán trong "
               "`opus/opus_trec_test_coarse_predictions.json` (0.972; có 2 nhãn bị gõ đổi chỗ ở id 108/109, "

@@ -2,8 +2,8 @@
  "name": "bert_distilbert_best",
  "model": "DistilBERT fine-tuned, best checkpoint (epoch 3, checkpoint-1023)",
  "type": "Fine-tuned Transformer",
- "notebook": "Lab4-BERT-TREC-clean",
- "path": "trec_model",
+ "notebook": "Lab1.4-Classification-TREC-BERT",
+ "path": "output/trec_model",
  "time": "2026-12-04T20:35:44",
  "predictions": [
   {

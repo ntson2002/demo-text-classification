@@ -2,7 +2,7 @@
  "name": "qwen_fit_zeroshot",
  "model": "Qwen-27B zero-shot",
  "type": "LLM",
- "notebook": "Lab4-LLM-TREC-Qwen3.8",
+ "notebook": "Lab1.7-Classification-TREC-LLM-Qwen",
  "time": "2026-12-04T20:37:48",
  "predictions": [
   {

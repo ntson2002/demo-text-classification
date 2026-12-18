@@ -2,7 +2,7 @@
  "name": "lab2_svm_tfidf12",
  "model": "LinearSVC + TF-IDF 1-2gram (Pipeline)",
  "type": "Classical ML",
- "notebook": "Lab2",
+ "notebook": "Lab1.2",
  "time": "2026-12-04T20:35:39",
  "predictions": [
   {

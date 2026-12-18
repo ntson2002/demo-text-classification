@@ -2,7 +2,7 @@
  "name": "lab3_svm_tfidf12_c3",
  "model": "LinearSVC(C=3) + TF-IDF 1-2gram (GridSearch)",
  "type": "Classical ML",
- "notebook": "Lab3",
+ "notebook": "Lab1.3",
  "time": "2026-12-04T20:35:39",
  "predictions": [
   {

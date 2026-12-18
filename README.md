@@ -1,16 +1,78 @@
-# text-classification-demo
-- `Lab1-text-classification-trec-new-Lab1.ipynb`
-- `Lab2-text-classification-pipeline-Lab2.ipynb`
-- `Lab3-text-classification-pipeline-gridsearch-Lab3-Copy1.ipynb`
-- `Lab4-Text classification BERT - Imdb.ipynb`
-- `Lab4-Text classification BERT - Question Classification Final.ipynb`
+# Text Mining – các bài lab
 
-# token-classification-demo 
+Notebook thực hành cho môn Text Mining: phân loại văn bản, hỏi đáp trích xuất, nhận dạng thực thể có tên (NER) và dùng LLM qua API.
 
-- `Lab5-question_answering.ipynb`
-- `Lab6-NER-CONLL2003_New.ipynb`
-- `Lab6-NER_Token_classification_CONLL2003_Inference.ipynb`
-- `Lab6-NER_Token_classification_CONLL2003_Training.ipynb`
+## Danh sách lab
+
+Các lab được đánh số theo chủ đề: `Lab<chủ đề>.<thứ tự>-<Chủ đề>-<Dữ liệu / bài toán>-<Phương pháp>.ipynb`.
+
+### 1. Classification – phân loại văn bản
+
+| Lab | Notebook | Nội dung | Dữ liệu |
+|---|---|---|---|
+| 1.1 | `Lab1.1-Classification-TREC-SVM.ipynb` | Phân loại câu hỏi với Bag-of-Words + LinearSVC | TREC |
+| 1.2 | `Lab1.2-Classification-TREC-Pipeline.ipynb` | Gộp các bước thành `Pipeline` (TF-IDF + LinearSVC) | TREC |
+| 1.3 | `Lab1.3-Classification-TREC-GridSearch.ipynb` | Dò siêu tham số bằng `GridSearchCV` | TREC |
+| 1.4 | `Lab1.4-Classification-TREC-BERT.ipynb` | Fine-tune DistilBERT để phân loại câu hỏi | TREC |
+| 1.5 | `Lab1.5-Classification-IMDb-BERT.ipynb` | Fine-tune DistilBERT để phân loại cảm xúc | IMDb |
+| 1.6 | `Lab1.6-Classification-TREC-LLM-OpenAI.ipynb` | Phân loại bằng LLM (zero-shot / few-shot) qua OpenAI API | TREC |
+| 1.7 | `Lab1.7-Classification-TREC-LLM-Qwen.ipynb` | Phân loại bằng LLM Qwen trên server của Khoa | TREC |
+| 1.8 | `Lab1.8-Classification-TREC-DecisionModel.ipynb` | Phân loại bằng decision model TypeSafe `jev` | TREC |
+
+### 2. Extraction – rút trích thông tin
+
+| Lab | Notebook | Nội dung | Dữ liệu |
+|---|---|---|---|
+| 2.1 | `Lab2.1-Extraction-NER-CoNLL2003-CRF.ipynb` | NER với CRF và đặc trưng thủ công | CoNLL-2003 |
+| 2.2 | `Lab2.2-Extraction-NER-CoNLL2003-BERT-Training.ipynb` | Fine-tune DistilBERT cho NER, so sánh với `dslim/bert-base-NER` | CoNLL-2003 |
+| 2.3 | `Lab2.3-Extraction-NER-CoNLL2003-BERT-Inference.ipynb` | Dùng mô hình NER đã huấn luyện để dự đoán | CoNLL-2003 |
+| 2.4 | `Lab2.4-Extraction-QA-SQuAD-BERT.ipynb` | Fine-tune DistilBERT cho hỏi đáp trích xuất | SQuAD |
+| 2.5 | `Lab2.5-Extraction-StructuredOutput-LLM.ipynb` | Rút trích thông tin với structured output của LLM | – |
+
+### 3. LLM – dùng LLM qua API
+
+| Lab | Notebook | Nội dung |
+|---|---|---|
+| 3.1 | `Lab3.1-LLM-UsingAPI.ipynb` | Cách gọi LLM qua API (nên xem trước Lab 1.6, 1.7 và 2.5) |
+
+Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình → Dữ liệu → Tokenize → Mô hình → Huấn luyện → Đánh giá → Dự đoán.
+
+## Cấu trúc thư mục
+
+```
+.
+├── Lab*.ipynb              # các bài lab (mở và chạy từ thư mục gốc)
+├── data/                   # dữ liệu: trec/, imdb/, conll2003/
+├── output/                 # mô hình và checkpoint sau khi huấn luyện (không commit)
+├── results/                # bảng so sánh các mô hình trên TREC + file dự đoán
+├── scripts/
+│   ├── run_all_inference.py    # chạy lại inference của mọi mô hình TREC, cập nhật results/
+│   └── check_version.py        # ghi phiên bản thư viện đang cài vào requirements.txt
+├── opus/                   # dự đoán zero-shot của Claude Opus trên TREC
+├── jev-demo/               # trang web demo cho TypeSafe jev (Flask)
+├── legacy/                 # bản notebook cũ, giữ lại để tham khảo
+├── logs/                   # log gọi API (không commit)
+├── requirements.txt
+└── .env.sample             # mẫu khai báo khoá API
+```
+
+## Cài đặt
+
+```bash
+pip install -r requirements.txt
+cp .env.sample .env        # rồi điền khoá API (chỉ cần cho các lab dùng LLM)
+```
+
+Các notebook dùng đường dẫn tương đối (`data/...`, `output/...`), nên hãy mở Jupyter tại thư mục gốc của repo.
+
+Cell đầu của mỗi notebook đặt proxy và chọn GPU (`CUDA_VISIBLE_DEVICES`). Khi chạy trên máy khác, sửa hoặc bỏ cell này.
+
+## Kết quả
+
+- So sánh các mô hình phân loại câu hỏi TREC: [`results/summary_trec_coarse.md`](results/summary_trec_coarse.md). Tạo lại bằng `python scripts/run_all_inference.py`.
+- Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`.
+
+## Ghi chú
 
 ```
 git config --global user.email "ntson2002@gmail.com"

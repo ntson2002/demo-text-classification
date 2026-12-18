@@ -2,8 +2,8 @@
  "name": "bert_distilbert_ckpt1364",
  "model": "DistilBERT fine-tuned, last checkpoint (epoch 4, checkpoint-1364)",
  "type": "Fine-tuned Transformer",
- "notebook": "Lab4-BERT-TREC-clean",
- "path": "trec_model/checkpoint-1364",
+ "notebook": "Lab1.4-Classification-TREC-BERT",
+ "path": "output/trec_model/checkpoint-1364",
  "time": "2026-12-04T20:35:45",
  "predictions": [
   {

@@ -2,7 +2,7 @@
  "name": "typesafe_jev",
  "model": "jev-latest (TypeSafe decision model)",
  "type": "Decision model",
- "notebook": "Lab4-DecisionModel-TREC",
+ "notebook": "Lab1.8-Classification-TREC-DecisionModel",
  "log": "logs/typesafe_trec_20261204_204027.jsonl",
  "time": "2026-12-04T20:41:05",
  "predictions": [

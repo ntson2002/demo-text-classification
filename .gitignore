@@ -1,9 +1,14 @@
+# Mô hình đã huấn luyện, checkpoint (rất nặng)
 output/
-.idea/
+
+# Log gọi API
+logs/
+
+# Khoá API
 .env
+
+# Rác của hệ điều hành / công cụ
+.DS_Store
+.idea/
 .ipynb_checkpoints/
 __pycache__/
-logs/
-trec_model/
-imdb_model/
-my_awesome_model/
