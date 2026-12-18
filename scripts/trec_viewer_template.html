@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết quả phân loại câu hỏi TREC</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1c2330; --muted: #5d6878; --line: #dfe3ea;
+    --accent: #2456c8; --wrong: #c62828; --row-alt: #fafbfc; --sel: #eaf0ff; --ok: #9aa5b5;
+    --ABBR-bg: #ffd9e2; --ABBR-fg: #8c1736;
+    --DESC-bg: #dbe8ff; --DESC-fg: #123f94;
+    --ENTY-bg: #ffe6c7; --ENTY-fg: #8a4a00;
+    --HUM-bg: #ecdcfb;  --HUM-fg: #5b2a95;
+    --LOC-bg: #d6f1df;  --LOC-fg: #14602f;
+    --NUM-bg: #d3f0f2;  --NUM-fg: #0b5a62;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --panel: #1b2029; --text: #e6e9ef; --muted: #9aa5b5; --line: #2f3643;
+      --accent: #7ea6ff; --wrong: #ff7b72; --row-alt: #1f2530; --sel: #26324d; --ok: #5d6878;
+      --ABBR-bg: #5e1d30; --ABBR-fg: #ffd3de;
+      --DESC-bg: #1f3a6e; --DESC-fg: #cfe0ff;
+      --ENTY-bg: #5a3a10; --ENTY-fg: #ffe2b8;
+      --HUM-bg: #44286b;  --HUM-fg: #e8d6ff;
+      --LOC-bg: #1d4a2e;  --LOC-fg: #c9f2d6;
+      --NUM-bg: #114a50;  --NUM-fg: #c8f1f4;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  .scroll { overflow-x: auto; }
+  .top { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px; }
+  @media (max-width: 900px) { .top { grid-template-columns: 1fr; } }
+  table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  #stats, #cm { width: 100%; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; text-align: left; }
+  .num { text-align: right; white-space: nowrap; }
+  #stats tbody tr { cursor: pointer; }
+  #stats tbody tr:hover { background: var(--row-alt); }
+  #stats tbody tr.sel { background: var(--sel); }
+  #stats td.best { font-weight: 700; }
+  #cm td, #cm th { text-align: center; padding: 5px 6px; }
+  #cm td.cell { cursor: pointer; }
+  #cm td.cell:hover { outline: 2px solid var(--accent); outline-offset: -2px; }
+  #cm td.zero { color: var(--ok); }
+  #cm td.diag { font-weight: 700; }
+  #cm td.off { color: var(--wrong); font-weight: 600; }
+  #cm td.picked { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--sel); }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+  .controls label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  select, input[type=text], button {
+    font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 7px; padding: 6px 9px; }
+  button { cursor: pointer; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .models { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; font-size: 14px; }
+  .models label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .info { color: var(--muted); font-size: 14px; margin: 10px 2px; }
+  .chip { display: inline-block; border-radius: 5px; padding: 1px 6px; font-size: 12px; font-weight: 700;
+          letter-spacing: .02em; border: 1.5px solid transparent; white-space: nowrap; }
+  .ABBR { background: var(--ABBR-bg); color: var(--ABBR-fg); }
+  .DESC { background: var(--DESC-bg); color: var(--DESC-fg); }
+  .ENTY { background: var(--ENTY-bg); color: var(--ENTY-fg); }
+  .HUM  { background: var(--HUM-bg);  color: var(--HUM-fg); }
+  .LOC  { background: var(--LOC-bg);  color: var(--LOC-fg); }
+  .NUM  { background: var(--NUM-bg);  color: var(--NUM-fg); }
+  .chip.wrong { border-color: var(--wrong); }
+  .chip.other { background: transparent; color: var(--wrong); border-color: var(--wrong); }
+  #list { width: 100%; }
+  #list th { position: sticky; top: 0; background: var(--panel); z-index: 1; vertical-align: bottom; }
+  #list th.m { writing-mode: vertical-rl; transform: rotate(180deg); text-align: left; padding: 8px 4px; white-space: nowrap; font-weight: 600; }
+  #list td { vertical-align: middle; }
+  #list td.m { text-align: center; padding: 6px 4px; }
+  #list td.id { color: var(--muted); font-size: 13px; }
+  #list td.q { min-width: 260px; }
+  #list td.n { text-align: center; color: var(--muted); }
+  #list td.n.bad { color: var(--wrong); font-weight: 700; }
+  .ok { color: var(--ok); }
+  .empty { color: var(--muted); padding: 30px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kết quả phân loại câu hỏi TREC</h1>
+  <p class="sub" id="sub"></p>
+
+  <div class="top">
+    <div class="panel scroll">
+      <h2>Các mô hình</h2>
+      <table id="stats"></table>
+      <p class="hint">Bấm vào một mô hình để xem ma trận nhầm lẫn của nó.</p>
+    </div>
+    <div class="panel scroll">
+      <h2 id="cmTitle"></h2>
+      <table id="cm"></table>
+      <p class="hint">Hàng = nhãn đúng, cột = nhãn dự đoán. Bấm vào một ô để lọc các câu tương ứng.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="controls">
+      <label>Hiển thị
+        <select id="mode"></select>
+      </label>
+      <label>Nhãn đúng
+        <select id="gold"><option value="">Tất cả</option></select>
+      </label>
+      <label>Sắp xếp
+        <select id="sort">
+          <option value="id">Theo thứ tự câu</option>
+          <option value="hard">Câu nhiều mô hình sai trước</option>
+        </select>
+      </label>
+      <label>Tìm trong câu hỏi
+        <input type="text" id="q" placeholder="vd. stand for" size="18">
+      </label>
+      <button id="clear">Bỏ lọc</button>
+    </div>
+    <div class="models" id="models"></div>
+  </div>
+
+  <div class="info" id="info"></div>
+  <div class="panel scroll" style="padding: 0 8px">
+    <table id="list"></table>
+    <div class="empty" id="empty" hidden>Không có câu nào khớp với bộ lọc.</div>
+  </div>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const LABELS = DATA.labels;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmt = x => x.toFixed(3);
+const N = DATA.text.length;
+
+// ---- điểm của từng mô hình
+for (const m of DATA.models) {
+  m.cm = {};
+  for (const g of LABELS) { m.cm[g] = {}; for (const p of LABELS) m.cm[g][p] = 0; m.cm[g].other = 0; }
+  m.nWrong = 0;
+  for (let i = 0; i < N; i++) {
+    const g = DATA.gold[i], p = m.pred[i];
+    if (p !== g) m.nWrong++;
+    m.cm[g][LABELS.includes(p) ? p : "other"]++;
+  }
+  m.acc = 1 - m.nWrong / N;
+  let sum = 0;
+  for (const l of LABELS) {                       // macro F1 trên các nhãn
+    const tp = m.cm[l][l];
+    const nPred = LABELS.reduce((a, g) => a + m.cm[g][l], 0);
+    const nGold = LABELS.reduce((a, p) => a + m.cm[l][p], 0) + m.cm[l].other;
+    const P = nPred ? tp / nPred : 0, R = nGold ? tp / nGold : 0;
+    sum += P + R ? 2 * P * R / (P + R) : 0;
+  }
+  m.f1 = sum / LABELS.length;
+}
+DATA.models.sort((a, b) => b.acc - a.acc || b.f1 - a.f1);
+const nWrongOf = i => DATA.models.reduce((a, m) => a + (m.pred[i] !== DATA.gold[i] ? 1 : 0), 0);
+
+const state = { shown: new Set(DATA.models.map((_, i) => i)), cmModel: 0, cell: null };
+
+function chip(label, wrong) {
+  const known = LABELS.includes(label);
+  return el("span", "chip " + (known ? label : "other") + (wrong ? " wrong" : ""), label);
+}
+
+// ---- bảng mô hình
+function stats() {
+  const t = $("stats");
+  t.textContent = "";
+  const head = el("tr");
+  for (const [h, cls] of [["#", ""], ["Mô hình", ""], ["Loại", ""], ["Accuracy", "num"], ["Macro F1", "num"], ["Câu sai", "num"]]) head.append(el("th", cls, h));
+  const thead = el("thead"); thead.append(head);
+  const body = el("tbody");
+  const bestAcc = Math.max(...DATA.models.map(m => m.acc)), bestF1 = Math.max(...DATA.models.map(m => m.f1));
+  DATA.models.forEach((m, k) => {
+    const tr = el("tr", k === state.cmModel ? "sel" : "");
+    tr.append(el("td", "", String(k + 1)), el("td", "", m.model), el("td", "", m.type),
+              el("td", "num" + (m.acc === bestAcc ? " best" : ""), fmt(m.acc)),
+              el("td", "num" + (m.f1 === bestF1 ? " best" : ""), fmt(m.f1)), el("td", "num", String(m.nWrong)));
+    tr.title = "File: " + m.file;
+    tr.onclick = () => { state.cmModel = k; state.cell = null; stats(); confusion(); refresh(); };
+    body.append(tr);
+  });
+  t.append(thead, body);
+}
+
+// ---- ma trận nhầm lẫn của mô hình đang chọn
+function confusion() {
+  const m = DATA.models[state.cmModel], t = $("cm");
+  $("cmTitle").textContent = "Ma trận nhầm lẫn: " + m.short;
+  t.textContent = "";
+  const hasOther = LABELS.some(g => m.cm[g].other);
+  const cols = hasOther ? [...LABELS, "other"] : LABELS;
+  const head = el("tr"); head.append(el("th", "", ""));
+  for (const p of cols) head.append(el("th", "", p === "other" ? "khác" : p));
+  t.append(head);
+  for (const g of LABELS) {
+    const tr = el("tr"); tr.append(el("th", "", g));
+    for (const p of cols) {
+      const v = m.cm[g][p];
+      const picked = state.cell && state.cell.gold === g && state.cell.pred === p;
+      const td = el("td", "cell " + (v === 0 ? "zero" : g === p ? "diag" : "off") + (picked ? " picked" : ""), String(v));
+      td.title = `Nhãn đúng ${g}, ${m.short} đoán ${p === "other" ? "nhãn khác" : p}: ${v} câu`;
+      td.onclick = () => { state.cell = picked ? null : { gold: g, pred: p }; confusion(); refresh(); };
+      tr.append(td);
+    }
+    t.append(tr);
+  }
+}
+
+// ---- điều khiển
+(function controls() {
+  const mode = $("mode");
+  mode.append(new Option("Tất cả các câu", "all"));
+  mode.append(new Option("Câu có ít nhất một mô hình sai", "anyerr"));
+  mode.append(new Option("Câu mọi mô hình đều sai", "allerr"));
+  mode.append(new Option("Câu các mô hình dự đoán khác nhau", "disagree"));
+  DATA.models.forEach((m, i) => mode.append(new Option(`Câu ${m.short} sai (${m.nWrong})`, "err:" + i)));
+  DATA.models.forEach((m, i) => mode.append(new Option(`Câu chỉ ${m.short} đúng`, "only:" + i)));
+  for (const l of LABELS) $("gold").append(new Option(l, l));
+  DATA.models.forEach((m, i) => {
+    const lab = el("label"), cb = el("input");
+    cb.type = "checkbox"; cb.checked = true;
+    cb.onchange = () => { cb.checked ? state.shown.add(i) : state.shown.delete(i); refresh(); };
+    lab.append(cb, document.createTextNode(m.short));
+    lab.title = m.model;
+    $("models").append(lab);
+  });
+  for (const id of ["mode", "gold", "sort"]) $(id).onchange = refresh;
+  $("q").oninput = refresh;
+  $("clear").onclick = () => {
+    $("mode").value = "all"; $("gold").value = ""; $("q").value = ""; state.cell = null;
+    confusion(); refresh();
+  };
+})();
+
+function matches(i) {
+  const mode = $("mode").value, gold = $("gold").value, q = $("q").value.trim().toLowerCase();
+  const g = DATA.gold[i];
+  const shown = DATA.models.filter((_, k) => state.shown.has(k));
+  if (mode === "anyerr" && !shown.some(m => m.pred[i] !== g)) return false;
+  if (mode === "allerr" && !(shown.length && shown.every(m => m.pred[i] !== g))) return false;
+  if (mode === "disagree" && new Set(shown.map(m => m.pred[i])).size < 2) return false;
+  if (mode.startsWith("err:") && DATA.models[+mode.slice(4)].pred[i] === g) return false;
+  if (mode.startsWith("only:")) {
+    const k = +mode.slice(5);
+    if (DATA.models[k].pred[i] !== g || !DATA.models.every((m, j) => j === k || m.pred[i] !== g)) return false;
+  }
+  if (gold && g !== gold) return false;
+  if (state.cell) {
+    const p = DATA.models[state.cmModel].pred[i];
+    if (g !== state.cell.gold || (LABELS.includes(p) ? p : "other") !== state.cell.pred) return false;
+  }
+  if (q && !DATA.text[i].toLowerCase().includes(q)) return false;
+  return true;
+}
+
+function refresh() {
+  const ids = [];
+  for (let i = 0; i < N; i++) if (matches(i)) ids.push(i);
+  if ($("sort").value === "hard") ids.sort((a, b) => nWrongOf(b) - nWrongOf(a) || a - b);
+  const t = $("list");
+  t.textContent = "";
+  const shown = DATA.models.map((m, k) => [m, k]).filter(([, k]) => state.shown.has(k));
+  const head = el("tr");
+  head.append(el("th", "", "#"), el("th", "", "Câu hỏi"), el("th", "", "Nhãn đúng"));
+  for (const [m] of shown) { const th = el("th", "m", m.short); th.title = m.model; head.append(th); }
+  head.append(el("th", "", "Số mô hình sai"));
+  const thead = el("thead"); thead.append(head);
+  const body = el("tbody");
+  for (const i of ids) {
+    const g = DATA.gold[i], tr = el("tr");
+    tr.append(el("td", "id", String(i)), el("td", "q", DATA.text[i]));
+    const tdg = el("td"); tdg.append(chip(g, false)); tr.append(tdg);
+    let wrong = 0;
+    for (const [m] of shown) {
+      const p = m.pred[i], td = el("td", "m");
+      if (p === g) td.append(el("span", "ok", "✓"));
+      else { td.append(chip(p, true)); wrong++; }
+      td.title = `${m.short}: ${p}`;
+      tr.append(td);
+    }
+    tr.append(el("td", "n" + (wrong ? " bad" : ""), `${wrong}/${shown.length}`));
+    body.append(tr);
+  }
+  t.append(thead, body);
+  $("empty").hidden = ids.length > 0;
+  const cell = state.cell ? ` · đang lọc theo ô ma trận: đúng ${state.cell.gold}, ${DATA.models[state.cmModel].short} đoán ${state.cell.pred === "other" ? "nhãn khác" : state.cell.pred}` : "";
+  $("info").textContent = `${ids.length}/${N} câu khớp${cell}`;
+}
+
+$("sub").textContent = `Tập test TREC: ${N} câu hỏi, ${LABELS.length} nhãn (${LABELS.join(", ")}), ${DATA.models.length} mô hình. ` +
+  `Dữ liệu lấy từ results/trec_predictions/, tạo lúc ${DATA.built}. Ô ✓ là đoán đúng; ô có nhãn viền đỏ là nhãn mô hình đoán sai.`;
+stats(); confusion(); refresh();
+</script>
+</body>
+</html>

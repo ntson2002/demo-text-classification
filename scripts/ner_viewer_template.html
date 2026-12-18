@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết quả NER – CoNLL-2003</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1c2330; --muted: #5d6878; --line: #dfe3ea;
+    --accent: #2456c8; --wrong: #c62828; --row-alt: #fafbfc;
+    --PER-bg: #dbe8ff; --PER-fg: #123f94;
+    --LOC-bg: #d6f1df; --LOC-fg: #14602f;
+    --ORG-bg: #ffe6c7; --ORG-fg: #8a4a00;
+    --MISC-bg: #ecdcfb; --MISC-fg: #5b2a95;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --panel: #1b2029; --text: #e6e9ef; --muted: #9aa5b5; --line: #2f3643;
+      --accent: #7ea6ff; --wrong: #ff7b72; --row-alt: #1f2530;
+      --PER-bg: #1f3a6e; --PER-fg: #cfe0ff;
+      --LOC-bg: #1d4a2e; --LOC-fg: #c9f2d6;
+      --ORG-bg: #5a3a10; --ORG-fg: #ffe2b8;
+      --MISC-bg: #44286b; --MISC-fg: #e8d6ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  tr:last-child td { border-bottom: 0; }
+  td.best { font-weight: 700; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+  .controls label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  select, input[type=text], input[type=number], button {
+    font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 7px; padding: 6px 9px; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .models { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; font-size: 14px; }
+  .models label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; font-size: 13px; color: var(--muted); align-items: center; }
+  .pager { display: flex; gap: 10px; align-items: center; margin: 10px 0; flex-wrap: wrap; }
+  .pager .info { color: var(--muted); font-size: 14px; }
+  .doc { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; margin: 18px 0 6px; }
+  .sent { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; overflow: hidden; }
+  .sent .head { font-size: 12px; color: var(--muted); padding: 6px 12px 0; }
+  .row { display: grid; grid-template-columns: 150px 1fr; gap: 10px; padding: 7px 12px; align-items: baseline; }
+  .row + .row { border-top: 1px dashed var(--line); }
+  .row.gold { background: var(--row-alt); }
+  .who { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+  .who .err { color: var(--wrong); font-weight: 600; }
+  .who .ok { color: var(--muted); }
+  .toks { line-height: 2.1; overflow-wrap: anywhere; }
+  .ent { border-radius: 5px; padding: 2px 5px; margin: 0 1px; white-space: nowrap; border: 1.5px solid transparent; }
+  .ent small { font-size: 10px; font-weight: 700; margin-left: 5px; letter-spacing: .03em; opacity: .85; }
+  .PER { background: var(--PER-bg); color: var(--PER-fg); }
+  .LOC { background: var(--LOC-bg); color: var(--LOC-fg); }
+  .ORG { background: var(--ORG-bg); color: var(--ORG-fg); }
+  .MISC { background: var(--MISC-bg); color: var(--MISC-fg); }
+  .ent.wrong { border-color: var(--wrong); }
+  .ent.missed { background: transparent; color: var(--text); border: 1.5px dashed var(--wrong); }
+  .ent.missed small { color: var(--wrong); }
+  .empty { color: var(--muted); padding: 30px; text-align: center; }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kết quả NER trên CoNLL-2003</h1>
+  <p class="sub" id="sub"></p>
+
+  <div class="panel scroll">
+    <table id="stats"></table>
+  </div>
+
+  <div class="panel">
+    <div class="controls">
+      <label>Hiển thị
+        <select id="mode"></select>
+      </label>
+      <label>Loại thực thể
+        <select id="type">
+          <option value="">Tất cả</option>
+          <option>PER</option><option>LOC</option><option>ORG</option><option>MISC</option>
+        </select>
+      </label>
+      <label>Tìm trong câu
+        <input type="text" id="q" placeholder="vd. Leicester" size="18">
+      </label>
+      <label>Tới câu số
+        <input type="number" id="goto" min="0" style="width: 110px">
+      </label>
+    </div>
+    <div class="models" id="models"></div>
+    <div class="legend">
+      <span><span class="ent PER">Tên người<small>PER</small></span></span>
+      <span><span class="ent LOC">Địa danh<small>LOC</small></span></span>
+      <span><span class="ent ORG">Tổ chức<small>ORG</small></span></span>
+      <span><span class="ent MISC">Khác<small>MISC</small></span></span>
+      <span><span class="ent ORG wrong">viền đỏ<small>ORG</small></span> = mô hình đoán sai</span>
+      <span><span class="ent missed">nét đứt<small>thiếu LOC</small></span> = mô hình bỏ sót</span>
+    </div>
+  </div>
+
+  <div class="pager">
+    <button id="prev">← Trước</button>
+    <button id="next">Sau →</button>
+    <span class="info" id="info"></span>
+  </div>
+  <div id="list"></div>
+  <div class="pager">
+    <button id="prev2">← Trước</button>
+    <button id="next2">Sau →</button>
+  </div>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const TYPES = ["PER", "LOC", "ORG", "MISC"];
+const PAGE = 25;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const key = s => s[0] + "-" + s[1] + "-" + s[2];
+const fmt = x => x.toFixed(3);
+
+const N = DATA.tokens.length;
+const goldKeys = DATA.gold.map(spans => new Set(spans.map(key)));
+
+// Điểm mức thực thể: một thực thể đúng khi trùng cả vị trí lẫn loại
+for (const m of DATA.models) {
+  m.predKeys = m.pred.map(spans => new Set(spans.map(key)));
+  m.wrong = new Uint8Array(N);
+  const c = { all: { tp: 0, p: 0, g: 0 } };
+  for (const t of TYPES) c[t] = { tp: 0, p: 0, g: 0 };
+  for (let i = 0; i < N; i++) {
+    for (const s of DATA.gold[i]) { c.all.g++; c[s[2]].g++; if (!m.predKeys[i].has(key(s))) m.wrong[i] = 1; }
+    for (const s of m.pred[i]) {
+      c.all.p++; c[s[2]].p++;
+      if (goldKeys[i].has(key(s))) { c.all.tp++; c[s[2]].tp++; } else m.wrong[i] = 1;
+    }
+  }
+  m.score = {};
+  for (const k in c) {
+    const P = c[k].p ? c[k].tp / c[k].p : 0, R = c[k].g ? c[k].tp / c[k].g : 0;
+    m.score[k] = { P, R, F: P + R ? 2 * P * R / (P + R) : 0 };
+  }
+  m.nWrong = m.wrong.reduce((a, b) => a + b, 0);
+}
+
+// ---- bảng điểm
+(function stats() {
+  const rows = [["Micro-F1", m => m.score.all.F], ["Precision", m => m.score.all.P], ["Recall", m => m.score.all.R],
+                ...TYPES.map(t => ["F1 " + t, m => m.score[t].F]), ["Số câu có lỗi", m => m.nWrong]];
+  const head = el("tr"); head.append(el("th", "", ""));
+  for (const m of DATA.models) head.append(el("th", "", m.name));
+  $("stats").append(head);
+  rows.forEach(([label, f], r) => {
+    const tr = el("tr"); tr.append(el("td", "", label));
+    const vals = DATA.models.map(f);
+    const best = r === rows.length - 1 ? Math.min(...vals) : Math.max(...vals);
+    vals.forEach(v => tr.append(el("td", v === best ? "best" : "", r === rows.length - 1 ? String(v) : fmt(v))));
+    $("stats").append(tr);
+  });
+  const nEnt = DATA.gold.reduce((a, s) => a + s.length, 0);
+  $("sub").textContent = `Tập ${DATA.split}: ${N} câu, ${nEnt} thực thể. Điểm tính ở mức thực thể (đúng cả vị trí lẫn loại). ` +
+    `Dữ liệu lấy từ results/ner_predictions/, tạo lúc ${DATA.built}.`;
+})();
+
+// ---- điều khiển
+const state = { page: 0, shown: new Set(DATA.models.map((_, i) => i)) };
+(function controls() {
+  const mode = $("mode");
+  mode.append(new Option("Tất cả các câu", "all"));
+  mode.append(new Option("Câu có ít nhất một mô hình sai", "anyerr"));
+  mode.append(new Option("Câu các mô hình dự đoán khác nhau", "disagree"));
+  DATA.models.forEach((m, i) => mode.append(new Option(`Câu ${m.name} sai (${m.nWrong})`, "err:" + i)));
+  DATA.models.forEach((m, i) => mode.append(new Option(`Câu chỉ ${m.name} đúng`, "only:" + i)));
+  DATA.models.forEach((m, i) => {
+    const lab = el("label"), cb = el("input");
+    cb.type = "checkbox"; cb.checked = true;
+    cb.onchange = () => { cb.checked ? state.shown.add(i) : state.shown.delete(i); refresh(false); };
+    lab.append(cb, document.createTextNode(m.name));
+    lab.title = m.model;
+    $("models").append(lab);
+  });
+  for (const id of ["mode", "type"]) $(id).onchange = () => refresh(true);
+  $("q").oninput = () => refresh(true);
+  $("goto").onchange = () => {
+    const id = parseInt($("goto").value, 10);
+    if (Number.isNaN(id)) return;
+    const pos = state.ids.findIndex(x => x >= id);
+    if (pos >= 0) { state.page = Math.floor(pos / PAGE); render(); }
+  };
+  const step = d => { state.page += d; render(); window.scrollTo({ top: $("list").offsetTop - 60 }); };
+  $("prev").onclick = $("prev2").onclick = () => step(-1);
+  $("next").onclick = $("next2").onclick = () => step(1);
+})();
+
+function matches(i) {
+  const mode = $("mode").value, type = $("type").value, q = $("q").value.trim().toLowerCase();
+  const shown = DATA.models.filter((_, k) => state.shown.has(k));
+  if (mode === "anyerr" && !shown.some(m => m.wrong[i])) return false;
+  if (mode === "disagree") {
+    const sigs = new Set(shown.map(m => [...m.predKeys[i]].sort().join("|")));
+    if (sigs.size < 2) return false;
+  }
+  if (mode.startsWith("err:") && !DATA.models[+mode.slice(4)].wrong[i]) return false;
+  if (mode.startsWith("only:")) {
+    const k = +mode.slice(5);
+    if (DATA.models[k].wrong[i] || !DATA.models.every((m, j) => j === k || m.wrong[i])) return false;
+  }
+  if (type) {
+    const has = spans => spans.some(s => s[2] === type);
+    if (!has(DATA.gold[i]) && !shown.some(m => has(m.pred[i]))) return false;
+  }
+  if (q && !DATA.tokens[i].join(" ").toLowerCase().includes(q)) return false;
+  return true;
+}
+
+function refresh(resetPage) {
+  state.ids = [];
+  for (let i = 0; i < N; i++) if (matches(i)) state.ids.push(i);
+  if (resetPage) state.page = 0;
+  render();
+}
+
+// Vẽ một dòng: các từ, với thực thể được tô màu. spans: [start, end, type, cls, nhãn]
+function line(tokens, spans) {
+  const box = el("div", "toks");
+  const at = new Map(spans.map(s => [s[0], s]));
+  for (let i = 0; i < tokens.length; i++) {
+    const s = at.get(i);
+    if (s) {
+      const e = el("span", "ent " + s[3], tokens.slice(s[0], s[1] + 1).join(" "));
+      e.append(el("small", "", s[4]));
+      box.append(e, " ");
+      i = s[1];
+    } else box.append(tokens[i] + " ");
+  }
+  return box;
+}
+
+function sentence(i) {
+  const tokens = DATA.tokens[i];
+  const card = el("div", "sent");
+  card.append(el("div", "head", "Câu " + i));
+  const row = (who, cls, body) => { const r = el("div", "row " + cls); r.append(who, body); card.append(r); };
+  row(el("div", "who", "Nhãn đúng"), "gold", line(tokens, DATA.gold[i].map(s => [s[0], s[1], s[2], s[2], s[2]])));
+  DATA.models.forEach((m, k) => {
+    if (!state.shown.has(k)) return;
+    const spans = m.pred[i].map(s => [s[0], s[1], s[2], s[2] + (goldKeys[i].has(key(s)) ? "" : " wrong"), s[2]]);
+    const taken = new Set();
+    for (const s of m.pred[i]) for (let t = s[0]; t <= s[1]; t++) taken.add(t);
+    for (const g of DATA.gold[i]) {               // thực thể bị bỏ sót hoàn toàn (không chồng lên dự đoán nào)
+      let free = true;
+      for (let t = g[0]; t <= g[1]; t++) if (taken.has(t)) free = false;
+      if (free) spans.push([g[0], g[1], g[2], "missed", "thiếu " + g[2]]);
+    }
+    const who = el("div", "who", m.name + " ");
+    who.append(m.wrong[i] ? el("span", "err", "✗ sai") : el("span", "ok", "✓"));
+    if (m.unparsed.has(i)) who.append(el("div", "err", "LLM chép sai câu"));
+    row(who, "", line(tokens, spans));
+  });
+  return card;
+}
+
+function render() {
+  const pages = Math.max(1, Math.ceil(state.ids.length / PAGE));
+  state.page = Math.min(Math.max(state.page, 0), pages - 1);
+  const list = $("list");
+  list.textContent = "";
+  const ids = state.ids.slice(state.page * PAGE, (state.page + 1) * PAGE);
+  if (!ids.length) list.append(el("div", "empty", "Không có câu nào khớp với bộ lọc."));
+  let doc = null;
+  for (const i of ids) {
+    if (DATA.doc[i] !== doc) { doc = DATA.doc[i]; list.append(el("div", "doc", "Văn bản " + doc)); }
+    list.append(sentence(i));
+  }
+  $("info").textContent = `${state.ids.length} câu khớp · trang ${state.page + 1}/${pages}`;
+  for (const id of ["prev", "prev2"]) $(id).disabled = state.page === 0;
+  for (const id of ["next", "next2"]) $(id).disabled = state.page >= pages - 1;
+}
+
+for (const m of DATA.models) m.unparsed = new Set(m.unparsed);
+refresh(true);
+</script>
+</body>
+</html>

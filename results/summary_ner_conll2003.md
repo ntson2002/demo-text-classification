@@ -12,7 +12,7 @@ CoNLL-2003 `eng.testb`: 3453 câu, 5648 thực thể, chấm mức thực thể 
 | F1 LOC (1668) | 0.826 | 0.906 | 0.931 | 0.939 | 0.891 |
 | F1 ORG (1661) | 0.718 | 0.856 | 0.899 | 0.935 | 0.882 |
 | F1 MISC (702) | 0.767 | 0.785 | 0.804 | 0.864 | 0.755 |
-| Thời gian (s) | 0.4 CPU | 2.5 GPU | 4.8 GPU | – | – |
+| Thời gian (s) | 0.4 CPU | 2.5 GPU | 4.7 GPU | – | – |
 | Kích thước (MB) | 1.6 | 265.5 | 430.9 | – | – |
 
 LLM (zero-shot, prompt trong `scripts/ner_prompt.txt`) được xem cả văn bản, còn CRF và BERT chỉ xem từng câu:

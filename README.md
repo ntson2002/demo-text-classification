@@ -51,6 +51,8 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 │   ├── eval_ner.py             # so sánh các mô hình NER (CRF, BERT, LLM) trên CoNLL-2003
 │   ├── predict_ner_llm.py      # NER zero-shot bằng LLM (Qwen qua FIT API), lưu vào results/ner_predictions/
 │   ├── ner_prompt.txt          # prompt NER dùng chung cho các LLM
+│   ├── build_ner_viewer.py     # tạo results/ner_viewer.html từ results/ner_predictions/ (dùng ner_viewer_template.html)
+│   ├── build_trec_viewer.py    # tạo results/trec_viewer.html từ results/trec_predictions/ (dùng trec_viewer_template.html)
 │   └── check_version.py        # ghi phiên bản thư viện đang cài vào requirements.txt
 ├── opus/                   # dự đoán zero-shot của Claude Opus trên TREC và NER (ner_testb/)
 ├── jev-demo/               # trang web demo cho TypeSafe jev (Flask)
@@ -74,7 +76,9 @@ Cell đầu của mỗi notebook nạp cấu hình từ `.env` (proxy, khoá API
 ## Kết quả
 
 - So sánh các mô hình phân loại câu hỏi TREC: [`results/summary_trec_coarse.md`](results/summary_trec_coarse.md). Tạo lại bằng `python scripts/eval_trec.py`.
+- Xem dự đoán của từng mô hình trên từng câu hỏi TREC, kèm ma trận nhầm lẫn: mở [`results/trec_viewer.html`](results/trec_viewer.html) bằng trình duyệt. Tạo lại bằng `python scripts/build_trec_viewer.py`.
 - So sánh các mô hình NER trên CoNLL-2003 (CRF, DistilBERT tự fine-tune, `dslim/bert-base-NER`, Claude Opus và Qwen zero-shot): [`results/summary_ner_conll2003.md`](results/summary_ner_conll2003.md). Tạo lại bằng `python scripts/eval_ner.py --save`, sau khi đã chạy Lab 2.1 và Lab 2.2 để có mô hình trong `output/`.
+- Xem và so sánh dự đoán NER của từng mô hình trên từng câu: mở [`results/ner_viewer.html`](results/ner_viewer.html) bằng trình duyệt (file tự chứa dữ liệu, không cần server). Tạo lại bằng `python scripts/build_ner_viewer.py`.
 - Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`.
 
 ## Ghi chú

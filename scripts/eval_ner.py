@@ -7,7 +7,8 @@ nên điểm của CRF ở đây thấp hơn điểm mức token in trong notebo
     python scripts/eval_ner.py --only crf           # chỉ một số mô hình (theo tên cột)
     python scripts/eval_ner.py --model my=path/or/hub-id   # thêm mô hình transformers khác
     python scripts/eval_ner.py --split testa        # chấm trên tập validation
-    python scripts/eval_ner.py --save               # ghi bảng ra results/summary_ner_conll2003.md
+    python scripts/eval_ner.py --save               # ghi bảng ra results/summary_ner_conll2003.md và
+                                                    # dự đoán của CRF/BERT vào results/ner_predictions/
 
 Mô hình cần có sẵn:
     output/crf_conll2003.pkl      tạo bởi Lab2.1-Extraction-NER-CoNLL2003-CRF.ipynb
@@ -177,9 +178,11 @@ def main():
     sents = read_conll(DATA_DIR / f"eng.{args.split}")
     y_true = [[label for _, _, label in s] for s in sents]
 
-    results = {}
+    results, local_preds = {}, {}
     def add(name, output):
         y_pred, seconds, size_mb, device = output
+        if seconds is not None:
+            local_preds[name] = y_pred
         results[name] = {"report": classification_report(y_true, y_pred, output_dict=True),
                          "seconds": seconds, "size_mb": size_mb, "device": device}
         print(f"{name}: micro-F1 = {results[name]['report']['micro avg']['f1-score']:.3f}", flush=True)
@@ -193,6 +196,8 @@ def main():
     for f in sorted(PRED_DIR.glob("*.json")):            # dự đoán LLM đã lưu
         saved = json.loads(f.read_text(encoding="utf-8"))
         name = saved["name"]
+        if saved.get("type") != "LLM":                   # file do chính script này ghi (CRF, BERT)
+            continue
         if saved.get("split") != args.split or (wanted is not None and name.lower() not in wanted):
             continue
         assert [s["gold"] for s in saved["sentences"]] == y_true, f"{f.name}: không khớp với eng.{args.split}"
@@ -217,6 +222,20 @@ def main():
         out.write_text(f"# So sánh các mô hình NER\n\n{header}\n\n{table}\n\n"
                        "Tạo bởi `python scripts/eval_ner.py --save`.\n")
         print(f"\nĐã ghi {out.relative_to(ROOT)}")
+
+        # Lưu dự đoán của CRF / BERT để xem trong results/ner_viewer.html
+        from datetime import datetime
+        PRED_DIR.mkdir(parents=True, exist_ok=True)
+        for name, y_pred in local_preds.items():
+            file_name = name.lower().replace("-", "_") + ".json"
+            (PRED_DIR / file_name).write_text(json.dumps({
+                "name": name, "model": name, "type": "local", "split": args.split,
+                "time": datetime.now().isoformat(timespec="seconds"), "n_sentences": len(sents),
+                "unparsed_sentence_ids": [],
+                "sentences": [{"id": i, "tokens": [w for w, _, _ in s], "gold": g, "pred": p}
+                              for i, (s, g, p) in enumerate(zip(sents, y_true, y_pred))]},
+                ensure_ascii=False), encoding="utf-8")
+            print(f"Đã ghi results/ner_predictions/{file_name}")
 
 
 if __name__ == "__main__":
