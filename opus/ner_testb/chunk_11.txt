@@ -1,0 +1,253 @@
+3200	SOCCER - <MISC>ISRAELI</MISC> FIRST DIVISION RESULTS / STANDINGS .
+3201	<LOC>JERUSALEM</LOC> 1996-12-07
+3202	Results of first division soccer
+3203	matches played over the weekend :
+3204	<ORG>Zafririm Holon</ORG> 1 <ORG>Hapoel Petah Tikva</ORG> 1
+3205	<ORG>Maccabi Haifa</ORG> 1 <ORG>Hapoel Taibe</ORG> 1
+3206	<ORG>Hapoel Kfar Sava</ORG> 1 <ORG>Bnei Yehuda</ORG> 0
+3207	<ORG>Hapoel Tel Aviv</ORG> 1 <ORG>Betar Jerusalem</ORG> 4
+3208	<ORG>Hapoel Jerusalem</ORG> 0 <ORG>Maccabi Tel Aviv</ORG> 4
+3209	<ORG>Ironi Rishon Lezion</ORG> 1 <ORG>Maccabi Herzliya</ORG> 0
+3210	<ORG>Hapoel Beit She'an</ORG> 2 <ORG>Hapoel Beersheba</ORG> 1
+3211	<ORG>Maccabi Petah Tikva</ORG> 0 <ORG>Hapoel Haifa</ORG> 2
+3212	Standings ( tabulate under played , won , drawn , lost , goals
+3213	for , against , points ) :
+3214	<ORG>Betar Jerusalem</ORG> 12 10 2 0 28 7 32
+3215	<ORG>Hapoel Petah Tikva</ORG> 12 9 2 1 27 13 29
+3216	<ORG>Hapoel Beersheba</ORG> 12 8 0 4 18 9 24
+3217	<ORG>Maccabi Tel Aviv</ORG> 12 6 4 2 21 14 22
+3218	<ORG>Maccabi Petah Tikva</ORG> 12 6 2 4 14 12 20
+3219	<ORG>Bnei Yehuda</ORG> 12 6 2 4 15 15 20
+3220	<ORG>Hapoel Haifa</ORG> 12 6 1 5 21 16 19
+3221	<ORG>Maccabi Haifa</ORG> 12 4 4 4 14 15 16
+3222	<ORG>Hapoel Kfar Sava</ORG> 12 5 1 6 10 11 16
+3223	<ORG>Hapoel Jerusalem</ORG> 12 4 1 7 10 18 13
+3224	<ORG>Ironi Rishon Lezion</ORG> 12 4 1 7 13 24 13
+3225	<ORG>Zafririm Holon</ORG> 12 2 4 6 8 14 10
+3226	<ORG>Maccabi Herzliya</ORG> 12 3 1 8 5 12 10
+3227	<ORG>Hapoel Taiba</ORG> 12 3 1 8 10 21 10
+3228	<ORG>Hapoel Beit She'an</ORG> 12 2 3 7 9 13 9
+3229	<ORG>Hapoel Tel Aviv</ORG> 12 2 3 7 7 16 9
+3230	SOCCER - <MISC>ASIAN CUP</MISC> RESULTS .
+3231	<LOC>ABU DHABI</LOC> 1996-12-07
+3232	Results of <MISC>Asian Cup</MISC> group A matches on Saturday :
+3233	<LOC>United Arab Emirates</LOC> 3 <LOC>Kuwait</LOC> 2 ( halftime 0-2 )
+3234	Scorers :
+3235	<LOC>UAE</LOC> - <PER>Hassan Ahmed</PER> 53 , <PER>Adnan Al Talyani</PER> 55 , <PER>Bakhit Saad</PER> 80
+3236	<LOC>Kuwait</LOC> - <PER>Jassem Al-Huwaidi</PER> 9 , 44
+3237	Attendance : 15,000
+3238	<LOC>South Korea</LOC> 4 <LOC>Indonesia</LOC> 2 ( 3-0 )
+3239	Scorers :
+3240	<LOC>South Korea</LOC> - <PER>Kim Do Hoon</PER> 5 , <PER>Hwang Sun Hong</PER> 7 and 15 , <PER>Koo</PER>
+3241	<PER>Jeon Woon</PER> 55
+3242	<LOC>Indonesia</LOC> - <PER>Ronny Wabia</PER> 58 , <PER>Widodo Putra</PER> 65
+3243	Attendance : 2,000
+3244	Group A standings ( tabulate under : played , won , drawn , lost ,
+3245	goals for , against , points ) :
+3246	<LOC>South Korea</LOC> 2 1 1 0 5 3 4
+3247	<LOC>UAE</LOC> 2 1 1 0 4 3 4
+3248	<LOC>Kuwait</LOC> 2 0 1 1 4 5 1
+3249	<LOC>Indonesia</LOC> 2 0 1 1 4 6 1
+3250	<ORG>NBA</ORG> BASKETBALL - STANDINGS AFTER FRIDAY 'S GAMES .
+3251	<LOC>NEW YORK</LOC> 1996-12-07
+3252	Standings of <ORG>National</ORG>
+3253	<ORG>Basketball Association</ORG> teams after games played on Friday
+3254	( tabulate under won , lost , percentage , games behind ) :
+3255	<MISC>EASTERN CONFERENCE</MISC>
+3256	<MISC>ATLANTIC DIVISION</MISC>
+3257	W L PCT GB
+3258	<ORG>MIAMI</ORG> 14 5 .737 -
+3259	<ORG>NEW YORK</ORG> 11 6 .647 2
+3260	<ORG>ORLANDO</ORG> 8 7 .533 4
+3261	<ORG>WASHINGTON</ORG> 7 9 .438 5 1/2
+3262	<ORG>PHILADELPHIA</ORG> 7 10 .412 6
+3263	<ORG>NEW JERSEY</ORG> 4 10 .286 7 1/2
+3264	<ORG>BOSTON</ORG> 4 13 .235 9
+3265	<MISC>CENTRAL DIVISION</MISC>
+3266	W L PCT GB
+3267	<ORG>CHICAGO</ORG> 17 1 .944 -
+3268	<ORG>DETROIT</ORG> 14 3 .824 2 1/2
+3269	<ORG>CLEVELAND</ORG> 11 6 .647 5 1/2
+3270	<ORG>ATLANTA</ORG> 10 8 .556 7
+3271	<ORG>MILWAUKEE</ORG> 8 8 .500 8
+3272	<ORG>INDIANA</ORG> 8 8 .500 8
+3273	<ORG>CHARLOTTE</ORG> 8 9 .471 8 1/2
+3274	<ORG>TORONTO</ORG> 6 11 .353 10 1/2
+3275	<MISC>WESTERN CONFERENCE</MISC>
+3276	<MISC>MIDWEST DIVISION</MISC>
+3277	W L PCT GB
+3278	<ORG>HOUSTON</ORG> 16 2 .889 -
+3279	<ORG>UTAH</ORG> 15 2 .882 1/2
+3280	<ORG>MINNESOTA</ORG> 7 11 .389 9
+3281	<ORG>DALLAS</ORG> 6 11 .353 9 1/2
+3282	<ORG>DENVER</ORG> 5 14 .263 11 1/2
+3283	<ORG>SAN ANTONIO</ORG> 3 14 .176 12 1/2
+3284	<ORG>VANCOUVER</ORG> 3 16 .158 13 1/2
+3285	<MISC>PACIFIC DIVISION</MISC>
+3286	W L PCT GB
+3287	<ORG>SEATTLE</ORG> 15 5 .750 -
+3288	<ORG>LA LAKERS</ORG> 14 7 .667 1 1/2
+3289	<ORG>PORTLAND</ORG> 12 8 .600 3
+3290	<ORG>LA CLIPPERS</ORG> 7 11 .389 7
+3291	<ORG>GOLDEN STATE</ORG> 6 13 .316 8 1/2
+3292	<ORG>SACRAMENTO</ORG> 6 13 .316 8 1/2
+3293	<ORG>PHOENIX</ORG> 3 14 .176 10 1/2
+3294	SATURDAY , DECEMBER 7 SCHEDULE
+3295	<ORG>TORONTO</ORG> AT <ORG>ATLANTA</ORG>
+3296	<ORG>LA CLIPPERS</ORG> AT <ORG>NEW YORK</ORG>
+3297	<ORG>MILWAUKEE</ORG> AT <ORG>WASHINGTON</ORG>
+3298	<ORG>DETROIT</ORG> AT <ORG>NEW JERSEY</ORG>
+3299	<ORG>MIAMI</ORG> AT <ORG>CHICAGO</ORG>
+3300	<ORG>VANCOUVER</ORG> AT <ORG>DALLAS</ORG>
+3301	<ORG>PHILADELPHIA</ORG> AT <ORG>HOUSTON</ORG>
+3302	<ORG>UTAH</ORG> AT <ORG>DENVER</ORG>
+3303	<ORG>CHARLOTTE</ORG> AT <ORG>SEATTLE</ORG>
+3304	<ORG>NBA</ORG> BASKETBALL - FRIDAY 'S RESULTS .
+3305	<LOC>NEW YORK</LOC> 1996-12-07
+3306	Results of <ORG>National Basketball</ORG>
+3307	<ORG>Association</ORG> games on Friday ( home team in CAPS ) :
+3308	<ORG>New Jersey</ORG> 110 <ORG>BOSTON</ORG> 108 ( OT )
+3309	<ORG>DETROIT</ORG> 93 <ORG>Cleveland</ORG> 81
+3310	<ORG>New York</ORG> 103 <ORG>MIAMI</ORG> 85
+3311	<ORG>Phoenix</ORG> 101 <ORG>SACRAMENTO</ORG> 95
+3312	<ORG>Vancouver</ORG> 105 <ORG>SAN ANTONIO</ORG> 89
+3313	<ORG>UTAH</ORG> 106 <ORG>Minnesota</ORG> 95
+3314	<ORG>PORTLAND</ORG> 97 <ORG>Charlotte</ORG> 93
+3315	<ORG>Indiana</ORG> 86 <ORG>GOLDEN STATE</ORG> 71
+3316	<ORG>LA LAKERS</ORG> 92 <ORG>Orlando</ORG> 81
+3317	<ORG>NHL</ORG> ICE HOCKEY - STANDINGS AFTER FRIDAY 'S GAMES .
+3318	<LOC>NEW YORK</LOC> 1996-12-07
+3319	Standings of <ORG>National Hockey</ORG>
+3320	<ORG>League</ORG> teams after games played on Friday ( tabulate under won ,
+3321	lost , tied , goals for , goals against , points ) :
+3322	<MISC>EASTERN CONFERENCE</MISC>
+3323	<MISC>NORTHEAST DIVISION</MISC>
+3324	W L T GF GA PTS
+3325	<ORG>HARTFORD</ORG> 12 7 6 77 76 30
+3326	<ORG>BUFFALO</ORG> 13 12 2 78 77 28
+3327	<ORG>MONTREAL</ORG> 11 14 4 99 104 26
+3328	<ORG>BOSTON</ORG> 10 11 4 74 84 24
+3329	<ORG>PITTSBURGH</ORG> 10 13 3 86 94 23
+3330	<ORG>OTTAWA</ORG> 7 12 6 64 77 20
+3331	<MISC>ATLANTIC DIVISION</MISC>
+3332	W L T GF GA PTS
+3333	<ORG>FLORIDA</ORG> 17 4 6 83 53 40
+3334	<ORG>PHILADELPHIA</ORG> 15 12 2 81 78 32
+3335	<ORG>NEW JERSEY</ORG> 14 10 1 61 61 29
+3336	<ORG>WASHINGTON</ORG> 13 13 1 72 71 27
+3337	<ORG>NY RANGERS</ORG> 11 13 5 97 86 27
+3338	<ORG>NY ISLANDERS</ORG> 7 11 8 65 72 22
+3339	<ORG>TAMPA BAY</ORG> 8 15 2 69 81 18
+3340	<MISC>WESTERN CONFERENCE</MISC>
+3341	<MISC>CENTRAL DIVISION</MISC>
+3342	W L T GF GA PTS
+3343	<ORG>DETROIT</ORG> 15 9 4 81 53 34
+3344	<ORG>DALLAS</ORG> 16 10 1 77 66 33
+3345	<ORG>ST LOUIS</ORG> 14 14 0 82 84 28
+3346	<ORG>CHICAGO</ORG> 12 13 3 72 70 27
+3347	<ORG>TORONTO</ORG> 11 16 0 81 95 22
+3348	<ORG>PHOENIX</ORG> 9 13 4 61 74 22
+3349	<MISC>PACIFIC DIVISION</MISC>
+3350	W L T GF GA PTS
+3351	<ORG>COLORADO</ORG> 17 7 4 100 60 38
+3352	<ORG>VANCOUVER</ORG> 14 11 1 84 83 29
+3353	<ORG>EDMONTON</ORG> 14 14 1 99 90 29
+3354	<ORG>LOS ANGELES</ORG> 11 13 3 72 83 25
+3355	<ORG>SAN JOSE</ORG> 10 13 4 69 87 24
+3356	<ORG>ANAHEIM</ORG> 9 14 5 74 87 23
+3357	<ORG>CALGARY</ORG> 10 16 2 65 77 22
+3358	SATURDAY , DECEMBER 7 SCHEDULE
+3359	<ORG>PHOENIX</ORG> AT <ORG>NEW JERSEY</ORG>
+3360	<ORG>CALGARY</ORG> AT <ORG>BOSTON</ORG>
+3361	<ORG>BUFFALO</ORG> AT <ORG>HARTFORD</ORG>
+3362	<ORG>WASHINGTON</ORG> AT <ORG>NY ISLANDERS</ORG>
+3363	<ORG>CHICAGO</ORG> AT <ORG>MONTREAL</ORG>
+3364	<ORG>NY RANGERS</ORG> AT <ORG>TORONTO</ORG>
+3365	<ORG>ANAHEIM</ORG> AT <ORG>PITTSBURGH</ORG>
+3366	<ORG>COLORADO</ORG> AT <ORG>LOS ANGELES</ORG>
+3367	<ORG>TAMPA BAY</ORG> AT <ORG>SAN JOSE</ORG>
+3368	<ORG>OTTAWA</ORG> AT <ORG>VANCOUVER</ORG>
+3369	<ORG>NHL</ORG> ICE HOCKEY - FRIDAY 'S RESULTS .
+3370	<LOC>NEW YORK</LOC> 1996-12-07
+3371	Results of <ORG>National Hockey</ORG>
+3372	<ORG>League</ORG> games on Friday ( home team in CAPS ) :
+3373	<ORG>NY RANGERS</ORG> 6 <ORG>Toronto</ORG> 5
+3374	<ORG>BUFFALO</ORG> 1 <ORG>Anaheim</ORG> 1 ( OT )
+3375	<ORG>Pittsburgh</ORG> 5 <ORG>WASHINGTON</ORG> 3
+3376	<ORG>Montreal</ORG> 3 <ORG>CHICAGO</ORG> 1
+3377	<ORG>Philadelphia</ORG> 6 <ORG>DALLAS</ORG> 3
+3378	<ORG>St Louis</ORG> 4 <ORG>COLORADO</ORG> 3
+3379	<ORG>EDMONTON</ORG> 5 <ORG>Ottawa</ORG> 2
+3380	<ORG>NHL</ORG> ICE HOCKEY - <ORG>CANUCKS</ORG> RW <PER>BURE</PER> SUSPENDED FOR ONE GAME .
+3381	<LOC>NEW YORK</LOC> 1996-12-06
+3382	<ORG>Vancouver Canucks</ORG> star right wing <PER>Pavel Bure</PER> was suspended for one game by the <ORG>National Hockey League</ORG> and fined $ 1,000 Friday for his hit on <ORG>Buffalo Sabres</ORG> defenceman <PER>Garry Galley</PER> on Wednesday .
+3383	<PER>Bure</PER> received a double-minor penalty for high-sticking with 2:22 left in the first period of Wednesday 's 7-6 overtime win by <ORG>Vancouver</ORG> after colliding with <PER>Galley</PER> in <ORG>Buffalo</ORG> zone .
+3384	<PER>Galley</PER> suffered a concussion and did not return to the game .
+3385	" Mr <PER>Bure</PER> left his feet to deliver a forearm blow to Mr <PER>Galley</PER> as he was about to be checked legally by his opponent , " said <ORG>NHL</ORG> discipline chief <PER>Brian Burke</PER> in handing out the suspension .
+3386	" Although it is clear from the videotape that Mr <PER>Bure</PER> 's actions were a reaction to the impending hit and there was no intent to injure his opponent , there can be no excuse for this type of conduct , " <PER>Burke</PER> said .
+3387	<PER>Bure</PER> , who is struggling with only nine goals and 12 assists in 26 games , will miss Saturday 's home game against <ORG>Ottawa</ORG> .
+3388	BOXING - <PER>SCHULZ</PER> DEFEATS <PER>RIBALTA</PER> IN <ORG>IBF</ORG> HEAVYWEIGHT FIGHT .
+3389	<LOC>VIENNA</LOC> 1996-12-07
+3390	<MISC>German</MISC> <PER>Axel Schulz</PER> outpointed <LOC>Cuba</LOC> 's <PER>Jose Ribalta</PER> in their <ORG>International Boxing Federation</ORG> non-title 10-round heavyweight fight on Saturday .
+3391	SOCCER - <MISC>SPANISH</MISC> FIRST DIVISION SUMMARY .
+3392	<LOC>MADRID</LOC> 1996-12-07
+3393	Summary of Saturday 's <MISC>Spanish</MISC> first division match :
+3394	<ORG>Real Madrid</ORG> 2 ( <PER>Davor Suker</PER> 24 , <PER>Predrag Mijatovic</PER> 48 ) <ORG>Barcelona</ORG> 0 .
+3395	Halftime 1-0 .
+3396	Attendance 106,000 .
+3397	SOCCER - <MISC>BALKAN</MISC> STRIKE FORCE WIN OLD FIRM GAME FOR <ORG>REAL</ORG> .
+3398	<LOC>MADRID</LOC> 1996-12-07
+3399	<ORG>Real Madrid</ORG> 's <MISC>Balkan</MISC> strike force of <PER>Davor Suker</PER> and <PER>Predrag Mijatovic</PER> shot their side to a 2-0 win over <ORG>Barcelona</ORG> in <LOC>Spain</LOC> 's old firm game on Saturday .
+3400	The result leaves <ORG>Real</ORG> on 38 points after 16 games , four ahead of <ORG>Barcelona</ORG> .
+3401	With just one league match scheduled before the <MISC>New Year</MISC> break , <ORG>Real</ORG> are also assured of spending <MISC>Christmas</MISC> ahead of their arch-rivals .
+3402	A mix-up in the <ORG>Barcelona</ORG> defence let <MISC>Croatian</MISC> international <PER>Suker</PER> in midway through the first half , and <MISC>Montenegrin</MISC> striker <PER>Mijatovic</PER> made it 2-0 after fine work by <PER>Clarence Seedorf</PER> just after the break .
+3403	<ORG>Barcelona</ORG> fought back strongly but were twice denied by the woodwork on an unusually quiet night for <MISC>Brazilian</MISC> striker <PER>Ronaldo</PER> .
+3404	SOCCER - <ORG>PSV</ORG> HIT <ORG>VOLENDAM</ORG> FOR SIX .
+3405	<LOC>AMSTERDAM</LOC> 1996-12-07
+3406	<MISC>Brazilian</MISC> striker <PER>Marcelo</PER> and <MISC>Yugoslav</MISC> midfielder <PER>Zeljko Petrovic</PER> each scored twice as <MISC>Dutch</MISC> first division leaders <ORG>PSV Eindhoven</ORG> romped to a 6-0 win over <ORG>Volendam</ORG> on Saturday .
+3407	Their other marksmen were <MISC>Brazilian</MISC> defender <PER>Vampeta</PER> and <MISC>Belgian</MISC> striker <PER>Luc Nilis</PER> , his 14th of the season .
+3408	<ORG>PSV</ORG> , well on the way to their 14th league title , outgunned <ORG>Volendam</ORG> in every department of the game .
+3409	They boast a nine-point lead over <ORG>Feyenoord</ORG> , who have two games in hand , and are 16 points clear of champions <ORG>Ajax Amsterdam</ORG> , who have played 18 matches compared to <ORG>PSV</ORG> 's 19 .
+3410	<ORG>Ajax</ORG> face <ORG>AZ Alkmaar</ORG> away on Sunday and <ORG>Feyenoord</ORG> , eliminated from the <MISC>UEFA Cup</MISC> after losing 4-2 on aggregate to <ORG>Tenerife</ORG> on Tuesday , travel to <ORG>De Graafschap Doetinchem</ORG> .
+3411	The <ORG>Doetinchem</ORG> side , dubbed " The <ORG>Super Peasants</ORG> " , are one of the surprise packages of the season .
+3412	They are fourth in the table .
+3413	SOCCER - <MISC>SPANISH</MISC> FIRST DIVISION RESULT / STANDINGS .
+3414	<LOC>MADRID</LOC> 1996-12-07
+3415	Result of Saturday 's only <MISC>Spanish</MISC>
+3416	first division match :
+3417	<ORG>Real Madrid</ORG> 2 <ORG>Barcelona</ORG> 0
+3418	Standings ( tabulate under games played , won , drawn , lost ,
+3419	goals for , against , points ) :
+3420	<ORG>Real Madrid</ORG> 16 11 5 0 32 12 38
+3421	<ORG>Barcelona</ORG> 16 10 4 2 46 21 34
+3422	<ORG>Deportivo Coruna</ORG> 15 9 6 0 23 7 33
+3423	<ORG>Real Betis</ORG> 15 8 5 2 28 13 29
+3424	<ORG>Atletico Madrid</ORG> 15 8 3 4 26 17 27
+3425	<ORG>Athletic Bilbao</ORG> 15 7 4 4 28 22 25
+3426	<ORG>Real Sociedad</ORG> 15 7 3 5 20 18 24
+3427	<ORG>Valladolid</ORG> 15 7 3 5 19 18 24
+3428	<ORG>Racing Santander</ORG> 15 5 7 3 15 15 22
+3429	<ORG>Rayo Vallecano</ORG> 15 5 5 5 21 19 20
+3430	<ORG>Valencia</ORG> 15 6 2 7 23 22 20
+3431	<ORG>Celta Vigo</ORG> 15 5 5 5 17 17 20
+3432	<ORG>Tenerife</ORG> 15 5 4 6 23 17 19
+3433	<ORG>Espanyol</ORG> 15 4 4 7 17 20 16
+3434	<ORG>Oviedo</ORG> 15 4 4 7 17 21 16
+3435	<ORG>Sporting Gijon</ORG> 15 4 4 7 15 22 16
+3436	<ORG>Logrones</ORG> 15 4 3 8 11 33 15
+3437	<ORG>Zaragoza</ORG> 15 2 8 5 18 23 14
+3438	<ORG>Sevilla</ORG> 15 4 2 9 13 20 14
+3439	<ORG>Compostela</ORG> 15 3 4 8 13 28 13
+3440	<ORG>Hercules</ORG> 15 2 2 11 11 29 8
+3441	<ORG>Extremadura</ORG> 15 1 3 11 8 30 6
+3442	SOCCER - <MISC>ENGLISHMAN</MISC> <PER>CHARLTON</PER> IS MADE AN HONORARY <MISC>IRISHMAN</MISC> .
+3443	<LOC>DUBLIN</LOC> 1996-12-07
+3444	<PER>Jack Charlton</PER> 's relationship with the people of <LOC>Ireland</LOC> was cemented on Saturday when the <MISC>Englishman</MISC> was officially declared one of their own .
+3445	<PER>Charlton</PER> , 61 , and his wife , <PER>Peggy</PER> , became citizens of <LOC>Ireland</LOC> when they formally received <MISC>Irish</MISC> passports from deputy Prime Minister <PER>Dick Spring</PER> who said the honour had been made in recognition of <PER>Charlton</PER> 's achievements as the national soccer manager .
+3446	" The years I spent as manager of the <LOC>Republic of Ireland</LOC> were the best years of my life .
+3447	It all culminated in the fact that I now have lots of great , great friends in <LOC>Ireland</LOC> .
+3448	That is why this is so emotional a night for me , " <PER>Charlton</PER> said .
+3449	" It was the joy that we all had over the period , that I shared with people that I grew to love , that I treasure most , " he added .
+3450	<PER>Charlton</PER> managed <LOC>Ireland</LOC> for 93 matches , during which time they lost only 17 times in almost 10 years until he resigned in December 1995 .
+3451	He guided <LOC>Ireland</LOC> to two successive <MISC>World Cup</MISC> finals tournaments and to the 1988 <MISC>European championship</MISC> finals in <LOC>Germany</LOC> , after the <MISC>Irish</MISC> beat a well-fancied <LOC>England</LOC> team 1-0 in their group qualifier .
+3452	The lanky former <ORG>Leeds United</ORG> defender did not make his <LOC>England</LOC> debut until the age of 30 but eventually won 35 caps and was a key member of the 1966 <MISC>World Cup</MISC> winning team with his younger brother , <PER>Bobby</PER> .

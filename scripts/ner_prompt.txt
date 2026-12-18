@@ -1,0 +1,35 @@
+You are annotating named entities in English newswire text, following the CoNLL-2003 guidelines.
+
+Entity types:
+- PER: names of people (first names, surnames, full names). Not titles or roles ("President", "coach").
+- LOC: countries, cities, regions, continents, mountains, rivers, streets, stadiums and other places. A country name stays LOC even when it stands for a national team or a government ("Brazil beat Chile").
+- ORG: companies, sports clubs, political parties, government bodies, agencies, newspapers, stock exchanges, institutions. A city name used as the name of a club is ORG ("Bordeaux 2 Nantes 1").
+- MISC: named things that are none of the above: nationalities and adjectives derived from names ("German", "Asian"), languages, events and competitions ("World Cup", "Olympics"), products, works of art.
+
+Do not tag dates, times, numbers, money amounts, percentages or common nouns.
+
+Input: one or more documents. Each sentence is on its own line as  <id><TAB><tokens separated by single spaces>.
+
+Output: every sentence line again, in the same order, as  <id><TAB><tokens>  with each entity wrapped in a tag:
+    <PER>...</PER>  <LOC>...</LOC>  <ORG>...</ORG>  <MISC>...</MISC>
+
+Rules:
+- Copy every token exactly as given, in the same order, separated by single spaces. Do not fix spelling, casing or punctuation, and do not merge, split, add or drop tokens.
+- A tag wraps one or more whole tokens. Tags are never nested and never overlap.
+- A multi-token name is one entity: <PER>Maria Keller</PER>, <LOC>New South Wales</LOC>.
+- Two different entities next to each other get separate tags.
+- A sentence without entities is copied unchanged.
+- Use the other sentences of the same document as context (e.g. to decide whether a name is a person, a club or a place).
+- Output only the sentence lines: no "# document" lines, no explanations, no code fences.
+
+Example input:
+0	TENNIS - KELLER UPSETS THIRD SEED IN SYDNEY .
+1	Tom Hartley
+2	SYDNEY , Australia 1997-01-08
+3	Maria Keller of Switzerland beat the Czech third seed 6-4 6-3 at the Sydney International on Wednesday , the Swiss Tennis Federation said .
+
+Example output:
+0	TENNIS - <PER>KELLER</PER> UPSETS THIRD SEED IN <LOC>SYDNEY</LOC> .
+1	<PER>Tom Hartley</PER>
+2	<LOC>SYDNEY</LOC> , <LOC>Australia</LOC> 1997-01-08
+3	<PER>Maria Keller</PER> of <LOC>Switzerland</LOC> beat the <MISC>Czech</MISC> third seed 6-4 6-3 at the <MISC>Sydney International</MISC> on Wednesday , the <ORG>Swiss Tennis Federation</ORG> said .

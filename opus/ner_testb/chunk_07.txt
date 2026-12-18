@@ -1,0 +1,234 @@
+1901	<LOC>LUXEMBOURG</LOC> CHRISTMAS MARKET GOES ON WORLD WIDE WEB .
+1902	<LOC>BRUSSELS</LOC> 1996-12-06
+1903	<LOC>Luxembourg</LOC> 's traditional Christmas market , which starts on Saturday and runs to December 24 , has taken to the world wide web as a way of publicising its activities .
+1904	The web site ( http://www.pt.lu/infoweb/kreschtmaart ) gives details of the market 's concert programme as well as its various retailers .
+1905	-- <ORG>Brussels Newsroom</ORG> +32 2 287 6810 , Fax +32 2 230 7710
+1906	<LOC>London</LOC> coal / ore fixtures .
+1907	<LOC>LONDON</LOC> 1996-12-06
+1908	COAL - <MISC>Lantau Peak</MISC> - 120,000 tones coal <LOC>Hay Point</LOC> or <LOC>Newcastle</LOC> / <LOC>Kaohsiung</LOC> 20-30/1 $ 5.25 and $ 5.85 fio respectively 40,000-35,000 / 28,000 shinc <ORG>China Steel</ORG> .
+1909	<MISC>Royal Clipper</MISC> - 77,000 tonnes coal <LOC>Maracaibo</LOC> / <LOC>Fos</LOC> 19/12-2/1 $ 9.90 fio 20,000 shinc / 25,000 shinc <ORG>Coe and Clerici</ORG> .
+1910	ORE - <ORG>IMC</ORG> TBN - 70,000 tonnes <LOC>Dampier</LOC> / <LOC>Kaohsiung</LOC> 20-30/12 $ 5.25 fio 35,000 shinc / 30,000 shinc <ORG>China Steel</ORG> .
+1911	<LOC>UK</LOC> bookmakers lengthen <ORG>Conservative</ORG> victory odds .
+1912	<LOC>LONDON</LOC> 1996-12-06
+1913	<LOC>UK</LOC> bookmakers <ORG>William Hill</ORG> said on Friday they have lengthened the odds of a <ORG>Conservative</ORG> victory in the next general election from 9-4 to 5-2 .
+1914	<ORG>William Hill</ORG> said the odds were the longest they had been for six months .
+1915	The <ORG>Labour</ORG> opposition are now 1-4 favourites , it said .
+1916	The election must be held by May .
+1917	-- <ORG>London Newsroom</ORG> +44 171 542-7768
+1918	<LOC>Italy</LOC> tops week of meagre bond returns - <ORG>Salomon</ORG> .
+1919	<LOC>LONDON</LOC> 1996-12-06
+1920	High-flying <LOC>Italy</LOC> topped the league in a week of meagre returns on government bonds , <ORG>Salomon Brothers</ORG> said on Friday .
+1921	In local currency terms , <MISC>Italian</MISC> BTPs offered returns of 0.85 percent in the week ended on Thursday , with fellow high-yielder <LOC>Sweden</LOC> close behind on 0.80 percent .
+1922	The weekly government bond index rose 0.07 percent in local currency terms .
+1923	<LOC>France</LOC> managed third place with 0.68 percent in the 16-nation world government bond index .
+1924	<LOC>Canada</LOC> 's were the worst performing bonds .
+1925	They lost 2.21 percent , depressed by a wave of new <MISC>Canadian</MISC> supply .
+1926	Returns on Treasuries were also in negative territory at minus 0.24 percent , the poorest result after <LOC>Canada</LOC> and <MISC>British</MISC> gilts which lost 0.28 percent .
+1927	<LOC>Australia</LOC> was the only dollar-bloc country in the table to eke out a positive return , albeit a paltry 0.02 percent .
+1928	<MISC>German</MISC> Bunds were not much better , offering returns of 0.05 percent , while <MISC>Japanese</MISC> government bonds managed a 0.38 percent gain .
+1929	<MISC>Spanish</MISC> bonds , which had been top performers in <ORG>Salomon Brothers</ORG> ' league table for November as a whole , turned in a more subdued weekly performance with a return of only 0.27 percent .
+1930	In <LOC>U.S.</LOC> dollar terms , <LOC>Japan</LOC> was the only country to give positive returns at 1.35 percent .
+1931	<LOC>France</LOC> lost 0.37 percent , followed by <LOC>Italy</LOC> on minus 0.59 percent .
+1932	The biggest losers in dollar terms were <MISC>British</MISC> gilts , which shed 3.41 percent , <LOC>Canada</LOC> with minus 3.03 percent and <LOC>Australia</LOC> at minus 1.54 percent .
+1933	<ORG>Salomon</ORG> 's bond index is calculated using all government bonds with over one year to maturity , weighted for market capitalisation .
+1934	Only bonds freely available to institutional investors and with a certain minimum amount outstanding are included .
+1935	Returns take account of price moves and accrued interest .
+1936	-- <PER>Stephen Nisbet</PER> , <ORG>International Bonds</ORG> +44 171 6320
+1937	<ORG>OPEC</ORG> basket price $ 24.20 on Thursday .
+1938	<LOC>LONDON</LOC> 1996-12-06
+1939	The price of the <ORG>OPEC</ORG> basket of seven crudes stood at $ 24.20 a barrel on Thursday , against $ 23.47 on Wednesday , the <ORG>OPECNA</ORG> news agency said , quoting the <ORG>OPEC</ORG> secretariat .
+1940	The basket comprises <LOC>Algeria</LOC> 's <MISC>Saharan Blend</MISC> , <LOC>Indonesia</LOC> 's <MISC>Minas</MISC> , <LOC>Nigeria</LOC> 's <MISC>Bonny Light</MISC> , <LOC>Saudi Arabia</LOC> 's <MISC>Arabian Light</MISC> , <MISC>Dubai</MISC> of the <LOC>UAE</LOC> , <LOC>Venezuela</LOC> 's <MISC>Tia Juana</MISC> and <LOC>Mexico</LOC> 's <MISC>Isthmus</MISC> .
+1941	-- <ORG>London Newsroom</ORG> +44 171 542 7630
+1942	Relations between <PER>Clarke</PER> , <PER>Major</PER> good - spokesman .
+1943	<LOC>LONDON</LOC> 1996-12-06
+1944	Relations between Chancellor of the Exchequer <PER>Kenneth Clarke</PER> and Prime Minister <PER>John Major</PER> are good despite media reports of a rift over <MISC>European</MISC> policy , a spokesman for <PER>Major</PER> 's office said on Friday .
+1945	Asked about the reports , the spokesman said : " Relations are good . "
+1946	Asked about <PER>Major</PER> 's mood after a day of media speculation about his political fortunes , the spokesman said : " He is resolute .
+1947	He is getting on with the job . "
+1948	The spokesman said he was not aware of any meetings overnight between <PER>Clarke</PER> and <PER>Major</PER> , nor of any talks between the prime minister and parliamentary business managers .
+1949	Both <PER>Major</PER> and <PER>Clarke</PER> were in their constituencies on Friday .
+1950	Two dead after executive jet crashes in <LOC>Newfoundland</LOC> .
+1951	<LOC>STEPHENVILLE</LOC> , <LOC>Newfoundland</LOC> 1996-12-06
+1952	Two people were killed when an executive jet en route to <LOC>Ireland</LOC> from <LOC>Michigan</LOC> crashed on approach to an airport in <LOC>Stephenville</LOC> , <LOC>Newfoundland</LOC> , on Friday , authorities said .
+1953	The pilot and co-pilot , the only two aboard , were killed in the crash of the <MISC>Learjet 36</MISC> , airport manager <PER>David Snow</PER> said in a telephone interview .
+1954	<PER>Snow</PER> said the plane last reported to air traffic control at about 3 A.M. local time / 1:30 A.M. EST ( 0630 GMT ) when it began its final approach about 10 miles ( 16 km ) from the airport in this east coast <MISC>Canadian</MISC> province .
+1955	That was the last communication the aircraft made with the airport , he added .
+1956	" We considered it as being missing until about 0600 ( 4:30 A.M. EST ) ( 0930 GMT ) .
+1957	That 's when the wreckage was discovered , " <PER>Snow</PER> said .
+1958	He said the cargo flight originated in <LOC>Grand Rapids</LOC> , <LOC>Michigan</LOC> , and was due to stop at <LOC>Stephenville</LOC> for refueling before going to <LOC>Shannon</LOC> , <LOC>Ireland</LOC> .
+1959	The cause of the crash was not yet known .
+1960	Investigators were due to fly to <LOC>Stephenville</LOC> later on Friday .
+1961	<ORG>PLO</ORG> says <PER>Arafat</PER> , <PER>Netanyahu</PER> could meet Saturday .
+1962	<LOC>JERUSALEM</LOC> 1996-12-06
+1963	<ORG>PLO</ORG> negotiators said on Friday <MISC>Palestinian</MISC> President <PER>Yasser Arafat</PER> , <MISC>Israeli</MISC> Prime Minister <PER>Benjamin Netanyahu</PER> and <MISC>Egyptian</MISC> President <PER>Hosni Mubarak</PER> might all meet on Saturday to try to clinch a deal on <LOC>Israel</LOC> 's handover of <LOC>Hebron</LOC> to the <ORG>PLO</ORG> .
+1964	" It is very possible that <PER>Arafat</PER> and <PER>Netanyahu</PER> will meet in <LOC>Cairo</LOC> on Saturday .
+1965	There is work on arranging such a meeting hosted by President <PER>Mubarak</PER> , " one <ORG>PLO</ORG> official , who requested anonymity , told <ORG>Reuters</ORG> .
+1966	<MISC>Israeli</MISC> officials said no meeting had yet been set .
+1967	<PER>Arafat</PER> 's adviser <PER>Nabil Abu Rdainah</PER> said :
+1968	" President <PER>Arafat</PER> is ready to meet Prime Minister <PER>Netanyahu</PER> but no time or date has been set for such a meeting yet .
+1969	" President <PER>Arafat</PER> 's position is clear that such a meeting should come after successful negotiations so that the meeting would have positive results .
+1970	Especially since the <LOC>Hebron</LOC> issue has not been agreed yet and the crucial disputed issues have not been resolved . "
+1971	But <PER>Rdainah</PER> said <PER>Arafat</PER> would go to <LOC>Cairo</LOC> on Saturday for talks with <PER>Mubarak</PER> .
+1972	Both <PER>Arafat</PER> and <PER>Netanyahu</PER> have expressed willingness to meet .
+1973	They last met in <LOC>Washington</LOC> after clashes in September that killed 60 <MISC>Palestinians</MISC> and 15 <MISC>Israelis</MISC> .
+1974	The violence was spurred by <LOC>Israel</LOC> 's opening an entrance to a tunnel near <MISC>Moslem</MISC> sites in <LOC>Jerusalem</LOC> .
+1975	The <ORG>Palestine Liberation Organisation</ORG> ( <ORG>PLO</ORG> ) negotiators said the last two weeks of talks with <LOC>Israel</LOC> on implementing the long-delayed handover of most of <LOC>Hebron</LOC> to <ORG>PLO</ORG> rule had been " meaningless " , necessitating an <MISC>Arafat-Netanyahu</MISC> meeting .
+1976	<PER>Mubarak</PER> 's adviser <PER>Osama el-Baz</PER> said on Thursday there were efforts to arrange a meeting between the <MISC>Israeli</MISC> and <MISC>Palestinian</MISC> leaders .
+1977	<ORG>Palestinian Authority</ORG> Secretary General <PER>Ahmed Abdel-Rahman</PER> said on Thursday he understood it could be held in <LOC>Cairo</LOC> either on Friday or Sunday .
+1978	<PER>Abdel-Rahman</PER> had said on Thursday he did not think Saturday would be the date because it is the <MISC>Jewish</MISC> sabbath .
+1979	But the <MISC>Jewish</MISC> sabbath ends at sundown , so a night meeting would not interfere with the religious observance .
+1980	<LOC>Turkey</LOC> hindered by own landmines on <MISC>Syrian</MISC> border .
+1981	<LOC>ANKARA</LOC> 1996-12-06
+1982	<LOC>Turkey</LOC> 's efforts to prevent <MISC>Kurdish</MISC> rebels and smugglers infiltrating from <LOC>Syria</LOC> are being badly hindered because the military does not have a map of its own minefields on the border , a commission of parliamentarians said .
+1983	" It is not known exactly where the mines have been sown because a minefield chart cannot be found , " the commission said in a report on border protection .
+1984	The report , to be debated in parliament in coming weeks , was seen by <ORG>Reuters</ORG> on Friday . "
+1985	Officials say the minefields present an obstacle to the security forces , " it said .
+1986	It said <ORG>Kurdistan Workers Party</ORG> ( <ORG>PKK</ORG> ) guerrillas sometimes know the layout of mined areas along the border better than the security forces .
+1987	" Terrorists and smugglers have dug up the mines , defused them and opened up wide paths in some areas .
+1988	They can come in and out easily as the minefields are not an obstacle , " it said .
+1989	An armed forces spokesman was not available for comment .
+1990	<LOC>Turkey</LOC> says <LOC>Syria</LOC> sponsors the <ORG>PKK</ORG> , fighting for <MISC>Kurdish</MISC> self-rule in southeast <LOC>Turkey</LOC> .
+1991	<LOC>Damascus</LOC> denies aiding the rebels .
+1992	The <ORG>PKK</ORG> also crosses into <LOC>Turkey</LOC> from bases in the mountains of northern <LOC>Iraq</LOC> .
+1993	More than 21,000 people have died in the 12-year-old conflict .
+1994	Three dead in <MISC>Kurd</MISC> militia blood feud in <LOC>Turkey</LOC> .
+1995	<LOC>DIYARBAKIR</LOC> , <LOC>Turkey</LOC> 1996-12-06
+1996	Three people were killed on Friday in a gun battle between rival groups of anti-guerrilla militiamen on the streets of this southeastern <MISC>Turkish</MISC> city , police said .
+1997	Four others were wounded in the clash , caused by a blood feud between two families , the <PER>Kesers</PER> and <PER>Karabuluts</PER> , serving as state-paid village guards against <MISC>Kurdish</MISC> rebels .
+1998	Police said the guards fired automatic weapons at each other .
+1999	One of the dead was a civilian passer-by .
+2000	The role of the 70,000 mainly <MISC>Kurdish</MISC> village guards who fight <ORG>Kurdistan Workers Party</ORG> ( <ORG>PKK</ORG> ) guerrillas in the southeast has been questioned recently after media allegations that many of them are involved in common crime .
+2001	The head of the region 's main pro-state militia is at the centre of a security scandal that has shaken the government .
+2002	More than 21,000 people have been killed in the 12-year-old conflict between <MISC>Turkish</MISC> security forces and the <ORG>PKK</ORG> , fighting for <MISC>Kurdish</MISC> autonomy or independence .
+2003	<LOC>Texas</LOC> / w <LOC>Okla</LOC> fed cattle roundup - <ORG>USDA</ORG> .
+2004	<LOC>AMARILLO</LOC> 1996-12-06
+2005	Trade very slow in the <LOC>Panhandle</LOC> area Thursday .
+2006	Slaughter steers and heifers not well tested .
+2007	Feedlots reporting light inquiry from buyers .
+2008	- <ORG>USDA</ORG>
+2009	Thursday 200 Week Ago Holiday Year Ago 10,900
+2010	Wk to Date 69,100 Week Ago 58,100 Year Ago 30,800
+2011	Sales reported on 200 head steers ; 69,100 head confirmed for week to date which includes 14,000 formulated and 3,400 contracted cattle to be shipped this week .
+2012	Slaughter Steers : Pen Select and Choice 2-3 , 1150 lbs 67.00 .
+2013	Pen Select , few choice 2-3 1150 lbs 66.00 .
+2014	<LOC>Kansas</LOC> feedlot cattle roundup - <ORG>USDA</ORG> .
+2015	<LOC>DODGE CITY</LOC> 1996-12-06
+2016	Trade slow .
+2017	Not enough slaughter steer or heifer sales confirmed for an adequate market test .
+2018	- <ORG>USDA</ORG>
+2019	Thursday 600 week ago holiday year ago 14,200
+2020	week to date 89,300 week ago 71,000 year ago 47,200
+2021	Inquiry good , demand light .
+2022	Sales confirmed on 500 slaughter steers and 100 slaughter heifers Thursday .
+2023	For the week to date 89,300 head confirmed including 30,600 head of contracted or formulated cattle .
+2024	Steers : Select and Choice 2-3 , 1200 lbs 67.00 .
+2025	Heifers : Select and Choice 2-3 , 1150 lbs 67.00 .
+2026	<ORG>Delphis Hanover</ORG> weekly municipal bond yields .
+2027	<ORG>Delphis Hanover</ORG> weekly muni bond yields calculated Dec 5
+2028	Aaa Aa A Baa
+2029	1997 3.50 3.60* 3.70 3.75 4.00 4.00 4.30 4.35
+2030	2001 4.20 4.20 4.35 4.40 4.65 4.65 5.00 5.00
+2031	2006 4.70 4.70 4.85 4.85 5.15 5.15 5.50 5.50
+2032	2011 5.15 5.15 5.30 5.30 5.60 5.60 5.90 5.90
+2033	2016 5.35 5.30 5.50 5.45 5.80 5.75 6.10 6.05
+2034	2021 5.45 5.40 5.60 5.55 5.90 5.85 6.20 6.15
+2035	2026 5.50 5.45 5.65 5.60 5.95 5.90 6.25 6.20
+2036	*from previous calculation on Nov 27
+2037	-- <ORG>U.S. Municipal Desk</ORG> , 212-859-1650
+2038	<MISC>ACCESS</MISC> energy futures prices add to daytime gains .
+2039	<LOC>LOS ANGELES</LOC> 1996-12-05
+2040	<LOC>U.S.</LOC> energy futures added to floor session gains in light <ORG>NYMEX</ORG> <MISC>ACCESS</MISC> trade Thursday , as forecasts for colder temperatures in distillate-hungry <MISC>Northeastern</MISC> markets raised supply concerns .
+2041	" The cold weather forecasts are helping right now , " a trader said .
+2042	Earlier , <ORG>NYMEX</ORG> crude ended daytime trade 78 cents higher at $ 25.58 a barrel , following breakthroughs of key technical levels and reports of tighter supplies .
+2043	Front-month heating oil firmed 0.09 cents a gallon to 75.20 cents as roughly 100 lots changed hands within the first few hours of <MISC>ACCESS</MISC> .
+2044	About 112 lots were exchanged overall , traders said .
+2045	<ORG>NYMEX</ORG> gasoline for January delivery climbed 0.12 cents a gallon to 69.80 cents as a light 33 lots traded in the nearby month and 35 moved overall .
+2046	January crude was barely changed from its settlement , edging up one cent to $ 25.66 a barrel .
+2047	About 350 lots were traded for January and 870 in all months .
+2048	-- <PER>David Brinkerhoff</PER> , <LOC>Los Angeles</LOC> bureau +1 213 380 2014
+2049	<LOC>U.S.</LOC> blasts release of convicted bomber .
+2050	<LOC>WASHINGTON</LOC> 1996-12-05
+2051	The <LOC>United States</LOC> Thursday blasted the release from a <MISC>Greek</MISC> prison of a <MISC>Palestinian</MISC> guerrilla convicted of bombing an airliner and killing a teenager in 1982 , saying the move " does not make sense . "
+2052	" All of us who have been victimised by terrorists ... need to stand together against terrorists .
+2053	We ca n't let terrorists out of jail when they are a danger to civilians all around the world , " <ORG>State Department</ORG> spokesman <PER>Nicholas Burns</PER> said . '
+2054	<PER>Mohammed Rashid</PER> " is a terrorist who deserves to be behind bars .
+2055	It is inexplicable to us why he would have been allowed to leave <LOC>Greece</LOC> before serving his just sentence ... This is an incomprehensible move .
+2056	It does not make sense , " <PER>Burns</PER> told a news briefing .
+2057	He spoke after <PER>Rashid</PER> left <LOC>Greece</LOC> Thursday on being freed from prison early for good behaviour after serving 8-1/2 years .
+2058	The <PER>Clinton</PER> administration 's strong views on this subject have been conveyed to the <MISC>Greek</MISC> government , <PER>Burns</PER> said .
+2059	<PER>Mahammad Rashid</PER> was whisked from <LOC>Korydallos</LOC> maximum security prison just outside <LOC>Athens</LOC> to the airport where he boarded a regular <ORG>Olympic Airways</ORG> flight to <LOC>Cairo</LOC> where he would transit to <LOC>Tunis</LOC> and the former <ORG>Palestine Liberation Organisation</ORG> headquarters .
+2060	<PER>Rashid</PER> , 46 , was sentenced to 18 years in prison by a <MISC>Greek</MISC> court in 1992 after being convicted of premeditated murder in the mid-air bombing of a <ORG>Pan American</ORG> airliner in 1982 .
+2061	His sentence had been reduced to 15 years in 1993 .
+2062	A parole court ruled recently that <PER>Rashid</PER> could be freed after serving 8-1/2 years , with time in pre-trial detention counted towards his term , but said he must be expelled immediately from <LOC>Greece</LOC> .
+2063	The <LOC>United States</LOC> accuses <PER>Rashid</PER> of belonging to the <ORG>May 15</ORG> <MISC>Palestinian</MISC> guerrilla group and being an accomplished student of master <MISC>Palestinian</MISC> bombmaker <PER>Abu Ibrahim</PER> .
+2064	Three <ORG>FBI</ORG> agents who testified against <PER>Rashid</PER> during the trial , held at <LOC>Korydallos</LOC> prison , said they had ample evidence against <PER>Rashid</PER> for a bomb planted on a <ORG>Pan American</ORG> plane in <LOC>Brazil</LOC> in 1982 and a mid-air bomb blast on a <ORG>TWA</ORG> airliner approaching <LOC>Athens</LOC> in 1986 which killed four <LOC>U.S.</LOC> citizens .
+2065	School football player banned for slashing opponents .
+2066	<LOC>ALBUQUERQUE</LOC> , <LOC>N.M.</LOC> 1996-12-05
+2067	A <LOC>New Mexico</LOC> high school football player who used razor-sharp helmet buckles to slash opponents and a referee was expelled from high school banned Thursday from competition for one year .
+2068	<PER>Mike Cito</PER> , 17 , was expelled from <ORG>St Pius X High School</ORG> in <LOC>Albuquerque</LOC> after an October game in which he used the sharpened chin strap buckles to injure two opposing players and the referee .
+2069	One of the players need 10 stitches to a cut on his forearm .
+2070	Officials said the <ORG>New Mexico Activities Association</ORG> decided to bar <PER>Cito</PER> from any inter-scholastic competition until next October , regardless of the school he attends .
+2071	<PER>Cito</PER> 's father , <PER>Stephen Cito</PER> , had admitted filing the metal buckles to a fine edge , saying he did it to get even with the referee and with players who had roughed up his son in a previous game .
+2072	Cyberspace squabbles overshadow copyright talks .
+2073	<PER>Elif Kaban</PER>
+2074	<LOC>GENEVA</LOC> 1996-12-06
+2075	In a gloomy <LOC>Geneva</LOC> conference centre built before the dawn of the <MISC>Internet</MISC> , groups of staid officials made a first stab on Friday at rewriting copyright laws for the digital age .
+2076	But critics at the first government-level meeting to revise copyright laws in 25 years said the officials and legislators might as well be trying to police the ether .
+2077	After four days of diplomatic wrangling over procedures , some 600 delegates from nations small and large got down to the nitty-gritty of setting the digital agenda for the first time .
+2078	Cyberspace squabbles overshadowed the debate on a stack of proposals covering literary and artistic works , the rights of performers and producers of music and producers of databases .
+2079	" If it goes on like this , we wo n't have enough time to finish all the discussions , " a frustrated <MISC>Western</MISC> delegate said . "
+2080	They announced they will start evening sessions next week . "
+2081	Attempts by copyright-based industries to ensure they get a cut from online works led to a storm of protests by <MISC>Internet</MISC> companies and critics who say the pacts would curb public access to online information from soccer results to stock prices .
+2082	" It 's not illegal to make photocopies of newspaper articles .
+2083	It 's fair use .
+2084	We can read sports statistics or stock prices .
+2085	But with the treaty , this kind of fact will be owned and subject to licensing , " said <PER>James Love</PER> , a consumer lobbyist heading the <MISC>Washington-based</MISC> <ORG>Consumer Project on Technology</ORG> .
+2086	" None of the treaties are ready to move .
+2087	These people do n't understand what they 're doing . "
+2088	At stake are billions of dollars and the future of the electronic information industry -- the coming medium for the distribution of music , films , literature , software and commerce .
+2089	Supporters of the three pacts say they are only an extension of existing intellectual property rights , covered by the century-old <MISC>Berne Convention</MISC> .
+2090	But an array of opponents from the network industry to consumer , scientific and academic groups say the pacts will give sweeping powers to entertainment and copyright-based industries .
+2091	A quick survey at the conference centre found few officials who had actually surfed the <MISC>Internet</MISC> .
+2092	<LOC>Mongolia</LOC> 's state copyright official , <PER>Gundegma Jargalshaihan</PER> , said apologetically that he had just arrived from <LOC>Ulan Bator</LOC> and was not aware of the details of the digital agenda .
+2093	" We do n't have money for <MISC>Internet</MISC> in <LOC>Mongolia</LOC> , " he added .
+2094	<PER>Alexander Bavykin</PER> , deputy legal chief at <LOC>Russia</LOC> 's foreign ministry , said <LOC>Moscow</LOC> had yet to formulate a policy on copyright in cybersppace .
+2095	He too had never browsed the <MISC>Net</MISC> .
+2096	" I 've never tried it and why should I ?
+2097	There are lots of other things in this life I have n't tried either , " he said .
+2098	A visit to the computer centre offering <MISC>Internet</MISC> services found a lone <MISC>European</MISC> official clicking away on his mouse .
+2099	" <MISC>Internet</MISC> is a potential cash cow for copyright-based industries and we need roadmaps on the information superhighway , " said <PER>Marc Pearl</PER> , vice-president of the <ORG>Information Technology Association of America</ORG> , a trade association of <LOC>U.S.</LOC> network companies opposing the treaties .
+2100	" But there are a lot of dinosaurs here .
+2101	People here do n't understand <MISC>Internet</MISC> technology .
+2102	Because they do n't understand technology , they fear the unknown . "
+2103	Before the <MISC>Internet</MISC> , those whose business was to protect copyrights knew where they stood .
+2104	Their enemies were tangible if elusive , such as the people who pirated music cassettes .
+2105	But the <MISC>Internet</MISC> , a global computer network where anything from music to software can be duplicated and distributed at the click of a computer mouse , has ripped up the rulebooks .
+2106	Network operators said the draft laws would hold them responsible for copyright infringements in the system and expose them to multi-billion-dollar liabilities .
+2107	" There are 500 million messages transmitted through the <MISC>Internet</MISC> everyday , " said <PER>Tim Casey</PER> of the <MISC>U.S.-based</MISC> <ORG>MCI Communications Corporation</ORG> . "
+2108	How can we control them all ? "
+2109	<LOC>Italy</LOC> evacuates 17 nuns and priests from <LOC>Zaire</LOC> .
+2110	<LOC>ROME</LOC> 1996-12-06
+2111	<LOC>Italy</LOC> said on Friday it had evacuated 17 <MISC>Roman Catholic</MISC> nuns and priests from <LOC>Zaire</LOC> where they had been at risk from fighting between government troops and ethnic <MISC>Tutsi</MISC> rebels .
+2112	The <ORG>Foreign Ministry</ORG> said the 10 <MISC>Europeans</MISC> and seven <MISC>Africans</MISC> took a special flight from the <LOC>Garamba</LOC> national park in northern <LOC>Zaire</LOC> to the <MISC>Ugandan</MISC> capital <LOC>Kampala</LOC> where they were being looked after at the <MISC>Italian</MISC> embassy .
+2113	The group had travelled from their mission on the edge of the park to a landing strip to make the rendezvous , a ministry official said .
+2114	The ministry said the group consisted of 13 nuns , seven <MISC>Italians</MISC> and six <MISC>Zaireans</MISC> , and four priests , two from <LOC>Belgium</LOC> , one from <LOC>Spain</LOC> and one from <LOC>Zambia</LOC> .
+2115	Third <LOC>Paris</LOC> blast victim was <MISC>Moroccan</MISC> student .
+2116	<LOC>PARIS</LOC> 1996-12-06
+2117	<MISC>Moroccan</MISC> <PER>Mohamed Benchaou</PER> , the third person to die after a bombing on a <LOC>Paris</LOC> train , was a 25-year-old student about to submit a mathematics doctorate , the <MISC>Moroccan</MISC> embassy said on Friday .
+2118	<PER>Benchaou</PER> died of his injuries on Thursday night , two days after the blast .
+2119	A newly-married <MISC>Canadian</MISC> woman and a man from <LOC>New Caledonia</LOC> died instantly in the bomb that injured 90 others in the rush-hour train .
+2120	An embassy spokesman said <PER>Benchaou</PER> , the son of a <MISC>Moroccan</MISC> army colonel , had been due to take his doctorate in March and hoped to become a teacher .
+2121	Investigators have said the explosion bore the hallmarks of <MISC>Algerian</MISC> <MISC>Moslem</MISC> fundamentalists who staged a series of bombings last year which killed eight people and injured more than 160 .
+2122	<MISC>Italian</MISC> President urges separatists to turn back .
+2123	<LOC>MANTUA</LOC> , <LOC>Italy</LOC> 1996-12-06
+2124	<MISC>Italian</MISC> President <PER>Oscar Luigi Scalfaro</PER> visited the symbolic heartland of the separatist <ORG>Northern League</ORG> on Friday and appealed to its supporters to drop their campaign for a breakaway state .
+2125	Addressing a convention on <MISC>Italian</MISC> unity in <LOC>Mantua</LOC> , where the party has set up its own " parliament of the north " , <PER>Scalfaro</PER> made a direct appeal to what he called " my friends from the <ORG>League</ORG> " to work instead for federal reform .
+2126	" It is an invitation , a commitment , a promise .
+2127	Let 's march together , " <PER>Scalfaro</PER> , a northerner himself , said .
+2128	" Help <LOC>Italy</LOC> to teach , to propose a capacity for strong local autonomy , for the federalism which can give new vigour to our blood .
+2129	But turn back from the line you are taking now , " he said .
+2130	<PER>Scalfaro</PER> was in <LOC>Mantua</LOC> to attend a ceremony commemorating the executions there by <MISC>Austrian</MISC> rulers in 1852 and 1853 of a group of <MISC>Italians</MISC> who had campaigned for national unity .
+2131	He was jeered and whistled at by a small group of <ORG>League</ORG> supporters when he arrived for a visit marked by heavy security .
+2132	Witnesses said the protesters were outnumbered by other <MISC>Italians</MISC> who waved tricolour flags in the national red , white and green or shouted " <MISC>Viva Italia</MISC> " .
+2133	The <ORG>League</ORG> won more than eight percent of votes at the last general election in April on a federalist platform but its leader <PER>Umberto Bossi</PER> later switched to a separatist agenda .
+2134	A three-day " independence " march along the <LOC>Po River</LOC> in September , culminating in a declaration in <LOC>Venice</LOC> of a self-styled " <LOC>Republic of Padania</LOC> " , flopped badly .

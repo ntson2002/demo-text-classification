@@ -13,9 +13,13 @@ Mô hình cần có sẵn:
     output/crf_conll2003.pkl      tạo bởi Lab2.1-Extraction-NER-CoNLL2003-CRF.ipynb
     output/ner_conll2003_model    tạo bởi Lab2.2-Extraction-NER-CoNLL2003-BERT-Training.ipynb
     dslim/bert-base-NER           tải từ Hugging Face (cần proxy trong .env)
+
+Dự đoán của LLM lưu sẵn trong results/ner_predictions/*.json (tạo bởi
+scripts/predict_ner_llm.py) cũng được chấm và thêm vào bảng; script này không gọi API.
 """
 
 import argparse
+import json
 import os
 import pickle
 import time
@@ -32,6 +36,7 @@ from seqeval.metrics import classification_report
 
 DATA_DIR = ROOT / "data" / "conll2003"
 CRF_PATH = ROOT / "output" / "crf_conll2003.pkl"
+PRED_DIR = ROOT / "results" / "ner_predictions"     # dự đoán của LLM đã lưu sẵn
 TRANSFORMER_MODELS = {
     "DistilBERT": "output/ner_conll2003_model",
     "bert-base-NER": "dslim/bert-base-NER",
@@ -139,8 +144,10 @@ def build_table(results, support):
             ("Recall", [f"{results[n]['report']['micro avg']['recall']:.3f}" for n in names])]
     for t in ENTITY_TYPES:
         rows.append((f"F1 {t} ({support[t]})", [f"{results[n]['report'][t]['f1-score']:.3f}" for n in names]))
-    rows.append(("Thời gian (s)", [f"{results[n]['seconds']:.1f} {results[n]['device']}" for n in names]))
-    rows.append(("Kích thước (MB)", [f"{results[n]['size_mb']:.1f}" for n in names]))
+    rows.append(("Thời gian (s)", [f"{results[n]['seconds']:.1f} {results[n]['device']}"
+                                   if results[n]["seconds"] is not None else "–" for n in names]))
+    rows.append(("Kích thước (MB)", [f"{results[n]['size_mb']:.1f}"
+                                     if results[n]["size_mb"] is not None else "–" for n in names]))
 
     lines = ["| | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
     lines += [f"| {label} | " + " | ".join(vals) + " |" for label, vals in rows]
@@ -182,6 +189,16 @@ def main():
     for name, path in models.items():
         if wanted is None or name.lower() in wanted:
             add(name, predict_transformer(path, sents))
+    notes = []
+    for f in sorted(PRED_DIR.glob("*.json")):            # dự đoán LLM đã lưu
+        saved = json.loads(f.read_text(encoding="utf-8"))
+        name = saved["name"]
+        if saved.get("split") != args.split or (wanted is not None and name.lower() not in wanted):
+            continue
+        assert [s["gold"] for s in saved["sentences"]] == y_true, f"{f.name}: không khớp với eng.{args.split}"
+        add(name, ([s["pred"] for s in saved["sentences"]], None, None, None))
+        notes.append(f"- `{name}`: {saved['model']}; dự đoán lưu trong "
+                     f"[{f.name}](ner_predictions/{f.name}), {len(saved['unparsed_sentence_ids'])} câu không đọc được.")
     if not results:
         ap.error("không có mô hình nào khớp với --only")
 
@@ -190,6 +207,9 @@ def main():
     header = (f"CoNLL-2003 `eng.{args.split}`: {len(sents)} câu, "
               f"{int(report['micro avg']['support'])} thực thể, chấm mức thực thể (seqeval).")
     table = build_table(results, support)
+    if notes:
+        table += ("\n\nLLM (zero-shot, prompt trong `scripts/ner_prompt.txt`) được xem cả văn bản, "
+                  "còn CRF và BERT chỉ xem từng câu:\n" + "\n".join(notes))
     print(f"\n{header}\n\n{table}")
 
     if args.save:

@@ -1,0 +1,187 @@
+1427	Daily <MISC>Argentine</MISC> grain fixings - <ORG>Camaras Arbitrales</ORG> .
+1428	<LOC>BUENOS AIRES</LOC> 1996-12-06
+1429	Avg December 5 price fix :
+1430	<LOC>Buenos Aires</LOC> <LOC>Quequen</LOC> <LOC>Rosario</LOC> <LOC>Bahia Blanca</LOC>
+1431	Oats unq unq unq unq
+1432	Wheat 121 130 121.3 121
+1433	Maize ( Flint ) 113 114 113.7 112
+1434	Maize ( Dent ) 113 114 113.7 112
+1435	Sorghum unq unq unq unq
+1436	Millet unq unq 90 unq
+1437	Soybeans 283 unq 283 unq
+1438	Sunseeds 219 216 220 216
+1439	-- <LOC>Buenos Aires</LOC> Newsroom +541 318-0655
+1440	<MISC>Mexican</MISC> daily port , shipping update for Dec 6 .
+1441	<LOC>MEXICO CITY</LOC> 1996-12-06
+1442	All major ports were open as of 1000 local / 1600 GMT , the <ORG>Communications and Transportation Ministry</ORG> said in a daily update .
+1443	<LOC>Tampico</LOC> port authorities said fishing restrictions were in place in an area adjacent to the port because of a geophysical study being carried out in deep waters of the region from the ship <MISC>Kenda</MISC> .
+1444	The ministry updated port conditions and shipping warnings for the <LOC>Gulf of Mexico</LOC> , <LOC>Caribbean</LOC> and <LOC>Pacific Coast</LOC> .
+1445	- <LOC>Pacific Coast</LOC> :
+1446	Light rains along the coast of southern <LOC>Baja California</LOC> and <LOC>Sinaloa</LOC> , with the rest of the coast seeing clear skies .
+1447	Winds from the northeast of 10 to 15 knots ( 19 to 28 kilometers / 11 to 17 miles per hour ) .
+1448	A new front is seen emerging during the course of Friday , affecting the north of the <LOC>Baja California</LOC> peninsula and <LOC>Sonora</LOC> state , bringing lower temperatures , light rains and waves up to six feet .
+1449	- <LOC>Gulf of Mexico</LOC> :
+1450	Cold front bringing light rains to the coast of <LOC>Tamaulipas</LOC> , but with the rest of the <LOC>Gulf</LOC> in clear skies .
+1451	Winds from the northeast at 10 to 15 knots ( 19 to 28 kilometers / 11 to 17 miles per hour ) .
+1452	- <LOC>Caribbean</LOC> :
+1453	Tropical air carrying sporadic light rains over the coast of <LOC>Quintana Roo</LOC> state .
+1454	Winds from the northeast at 10 to 15 knots with waves three to five feet high .
+1455	-- <PER>Chris Aspin</PER> , <LOC>Mexico City</LOC> newsroom +525 728-7903
+1456	<LOC>Brazil</LOC> exam cheats caught using " pager " watches .
+1457	<LOC>RIO DE JANEIRO</LOC> 1996-12-06
+1458	<MISC>Brazilian</MISC> students have been caught cheating in university entrance exams by using digital watches which gave the correct answers to test questions , a newspaper said on Friday .
+1459	<LOC>Rio de Janeiro</LOC> state university officials discovered students were paying 15,000 reais ( $ 14,563 ) for the special watches , which operated like a telephone pager to receive correct answers , <ORG>O Globo</ORG> said .
+1460	Seventy-seven students were found with the watches and disqualified , <ORG>O Globo</ORG> said .
+1461	<LOC>Chile</LOC> , <LOC>Mexico</LOC> to seek to broaden trade deal .
+1462	<LOC>SANTIAGO</LOC> 1996-12-05
+1463	<LOC>Chile</LOC> and <LOC>Mexico</LOC> will start negotiations next year to broaden their free trade agreement to include services and investments , Finance Minister <PER>Eduardo Aninat</PER> said .
+1464	<LOC>Chile</LOC> hopes to broaden the treaty signed in 1994 beyond reduction of tariffs on imports and exports and add provisions covering services and investment codes , said <PER>Aninat</PER> .
+1465	Both areas tend to more laden with friction in free trade negotiations than tariff reduction .
+1466	' ' In January or February , we 'll have some very close contacts with <LOC>Mexico</LOC> to add the issue of services and advance on the issue of investments , ' ' <PER>Aninat</PER> told reporters after signing a free trade deal with <LOC>Canada</LOC> .
+1467	' ' We want to give the treaty between <LOC>Mexico</LOC> and <LOC>Chile</LOC> greater depth and coverage than it has now .
+1468	It 's very good now , but it practically only covers trade in goods , ' ' he said .
+1469	<PER>Aninat</PER> also said he was confident the <MISC>Chilean</MISC> <ORG>Congress</ORG> would ratify the treaty with <ORG>Congress</ORG> quickly .
+1470	' ' The reactions from business and unions which I have seen have been almost unanimously positive , so I do n't see any problem , ' ' he said .
+1471	-- <PER>Roger Atwood</PER> , <LOC>Santiago</LOC> newsroom +56-2-699-5595 x211
+1472	<LOC>Indonesia</LOC> 's <PER>Belo</PER> leaves for <MISC>Nobel</MISC> award ceremony .
+1473	<LOC>DILI</LOC> , <LOC>East Timor</LOC> 1996-12-06
+1474	<MISC>East Timorese</MISC> <MISC>Roman Catholic</MISC> Bishop <PER>Carlos Belo</PER> left <LOC>Dili</LOC> on Friday on his way to <LOC>Norway</LOC> for the awards ceremony as co-recipient of the 1996 <MISC>Nobel Peace Prize</MISC> .
+1475	Witnesses said <PER>Belo</PER> left the territory for the <MISC>Indonesian</MISC> capital <LOC>Jakarta</LOC> accompanied by five other people .
+1476	It was not immediately known when he would arrive in <LOC>Oslo</LOC> .
+1477	The bishop will jointly receive the <MISC>Nobel</MISC> award next Tuesday with <MISC>East Timorese-born</MISC> activist <PER>Jose Ramos Horta</PER> , who lives in self-exile in <LOC>Australia</LOC> .
+1478	The <MISC>Indonesian</MISC> government has condemned the inclusion of <PER>Ramos Horta</PER> in the award , and Foreign Minister <PER>Ali Alatas</PER> said on Friday that <LOC>Indonesia</LOC> would not be represented officially at the ceremony in the <MISC>Norwegian</MISC> capital .
+1479	" I sincerely believe that this unfortunate choice in giving the honour to such a controversial figure as <PER>Ramos Horta</PER> ...
+1480	will exacerbate the problem in finding a solution ( to <LOC>East Timor</LOC> ) , " <PER>Alatas</PER> said on Friday .
+1481	He was responding to questions at a news conference called to discuss next week 's ministerial meeting of the <ORG>Organisation of the Islamic Conference</ORG> ( <ORG>OIC</ORG> ) in <LOC>Jakarta</LOC> .
+1482	<PER>Ramos Horta</PER> has been a vocal leader of the opposition to <LOC>Jakarta</LOC> 's rule in the territory .
+1483	<PER>Belo</PER> and <PER>Ramos Horta</PER> were awared the prize for their efforts to secure a peaceful solution to the issue of <LOC>East Timor</LOC> , a former <MISC>Portuguese</MISC> colony which <LOC>Indonesia</LOC> invaded in 1975 and annexed the following year .
+1484	The <ORG>United Nations</ORG> has never recognised <LOC>Jakarta</LOC> 's move .
+1485	<PER>Alatas</PER> said the government 's position on the <MISC>Nobel Peace Prize</MISC> would have been different if it had been awarded solely to <PER>Belo</PER> .
+1486	Asked if the <MISC>Indonesian</MISC> ambassador to <LOC>Norway</LOC> would have attended the ceremony if only <PER>Belo</PER> had been involved , <PER>Alatas</PER> replied : " Probably , yes , but that is a hypothetical question . "
+1487	<PER>Alatas</PER> said on Tuesday that on his way back from <LOC>Oslo</LOC> , <PER>Belo</PER> would visit the <LOC>Vatican</LOC> to see the Pope , and would also meet <MISC>German</MISC> Chancellor <PER>Helmut Kohl</PER> in <LOC>Bonn</LOC> .
+1488	<PER>Kohl</PER> had wanted to meet <PER>Belo</PER> during the chancellor 's official visit to <LOC>Indonesia</LOC> last month , but the bishop was too busy in <LOC>East Timor</LOC> to come to <LOC>Jakarta</LOC> .
+1489	<LOC>China</LOC> to open port in <LOC>Hainan</LOC> to foreign ships .
+1490	<LOC>BEIJING</LOC> 1996-12-06
+1491	<LOC>China</LOC> 's <ORG>State Council</ORG> , or cabinet , has given a port in the southern province of <LOC>Hainan</LOC> permission to open to foreign vessels , the <ORG>Xinhua</ORG> news agency said on Friday .
+1492	<ORG>Xinhua</ORG> did not say when <LOC>Qinglan</LOC> port in <LOC>Wenchang</LOC> city would be opened to foreign vessels .
+1493	<LOC>Wenchang</LOC> has built a berth for 5,000 deadweight-tonne container ships at the port and invested 34 million yuan ( $ 4.1 million ) to dredge the harbour , <ORG>Xinhua</ORG> said .
+1494	It gave no further details .
+1495	( $ 1 = 8.3 yuan )
+1496	Government disperses protest with water cannons .
+1497	<LOC>RANGOON</LOC> 1996-12-07
+1498	<MISC>Burmese</MISC> troops and riot police moved in to disperse a student street protest at a suburban road junction near the <ORG>Ranyon ( Rangoon ) University</ORG> early on Saturday , witnesses said .
+1499	They said police and troops used water cannons from fire engines to subdue about 120 university students sitting in at the centre of the junction at about 3 a.m. before they moved in to round them up .
+1500	The students , who had staged an 11-hour protest at the junction in northern <LOC>Rangoon</LOC> , were taken away in three vehicles .
+1501	The witnesses said some of the students were hit with batons while they were herded onto the vehicles and it was believed they were taken to the <LOC>Insein</LOC> prison in suburban <LOC>Rangoon</LOC> .
+1502	The protesting students , mostly from <ORG>Rangoon University</ORG> , were demanding the right to organise independent unions on campuses and the release of about 80 student leaders currently in jail .
+1503	They were among 500 students who started demonstrating at the intersection on late Friday afternoon .
+1504	The protest was the second major one in five days in the capital .
+1505	<MISC>Burmese</MISC> students march briefly out of campus .
+1506	<PER>Vithoon Amorn</PER>
+1507	<LOC>RANGOON</LOC> 1996-12-06
+1508	About 200 <MISC>Burmese</MISC> students marched briefly from troubled <ORG>Yangon Institute of Technology</ORG> in northern <LOC>Rangoon</LOC> on Friday towards the <ORG>University of Yangon</ORG> six km ( four miles ) away , and returned to their campus , witnesses said .
+1509	Seven truckloads of armed riot police and three fire engines were on standby at one of the junctions near the institute .
+1510	There were no clashes .
+1511	" They are now back in the <ORG>YIT</ORG> campus , " an institute official who declined to be identified told <ORG>Reuters</ORG> by telephone .
+1512	One of two roads leading to the <ORG>University of Yangon</ORG> from the institute had been closed by authorities .
+1513	But about 300 university students were still gathered outside the gates of their campus , witnesses said .
+1514	They were singing peacefully .
+1515	On Monday and Tuesday , students from the institute and the university launched protests against what they said was unfair handling by police of a brawl between some of their colleagues and restaurant owners in October .
+1516	On Tuesday and Wednesday , opposition leader <PER>Aung San Suu Kyi</PER> was restricted to her home by the military government to prevent her from being drawn into the protests .
+1517	She was allowed to move freely on Thursday .
+1518	The protest culminated at dawn on Tuesday with several hundred students being detained briefly by police in central <LOC>Rangoon</LOC> .
+1519	The street protests were the biggest seen in the capital since the student-led pro-democracry demonstrations of September 1988 when the junta crushed the uprising .
+1520	Thousands were killed or imprisoned .
+1521	Earlier on Friday some of the students , who were held briefly by police during the protests earlier this week , said they were still dissatisfied with the military government .
+1522	They told <ORG>Reuters</ORG> they were unhappy that the ruling <ORG>State Law and Order Restoration Council</ORG> ( <ORG>SLORC</ORG> ) had not heeded their calls for the right to organise independent unions on campus .
+1523	" We still want government answers to our demands .
+1524	We want police punishment to be published in newspapers , " one student said .
+1525	But the students stressed their protests were non-political and they had no contact with <PER>Suu Kyi</PER> 's <ORG>National League for Democracy</ORG> ( <ORG>NLD</ORG> ) .
+1526	<PER>Suu Kyi</PER> , a <MISC>Nobel</MISC> laureate and daughter of independence hero <PER>Aung San</PER> , and key <ORG>NLD</ORG> officials have also denied any link with the students .
+1527	But they have said both parties had a " moral link " in that they were against police brutality and injustice .
+1528	The students also demanded the government announce punishments meted out to policemen who they said had manhandled students involved in a brawl with some restaurant owners near the <LOC>Yangon</LOC> institute in October .
+1529	The students appealed to the government not to close the institute because of their latest demonstration .
+1530	The institute was shut for nearly two years after the 1988 uprising .
+1531	On Friday , the road leading to <PER>Suu Kyi</PER> 's lakeside residence in central <LOC>Rangoon</LOC> remained closed by police .
+1532	Union leaders outraged by <ORG>WTO</ORG> snub to <ORG>ILO</ORG> head .
+1533	<LOC>SINGAPORE</LOC> 1996-12-06
+1534	International trade union leaders on Friday expressed outrage that the head of the <ORG>International Labour Organisation</ORG> ( <ORG>ILO</ORG> ) had been barred from speaking at next week 's <ORG>WTO</ORG> meeting in <LOC>Singapore</LOC> .
+1535	<PER>Bill Jordan</PER> , general secretary of the <ORG>International Confederation of Free Trade Unions</ORG> ( <ORG>ICFTU</ORG> ) , told a news conference the withdrawal of a <ORG>WTO</ORG> invitation to <ORG>ILO</ORG> director general <PER>Michel Hansenne</PER> was " outrageous behaviour on the part of an organisation that wants to command respect in the world " .
+1536	<PER>Jordan</PER> said a small group of developing nations that oppose linking trade talks and labour conditions had pressured <ORG>World Trade Organisation</ORG> ( <ORG>WTO</ORG> ) officials to prevent <PER>Hansenne</PER> from taking the platform to urge such links .
+1537	" It is to their shame that those who are responsible for encouraging this meeting responded ( to the pressure ) in silencing him , " <PER>Jordan</PER> said after the opening of an <ORG>ICFTU</ORG> conference on international labour standards and trade .
+1538	The three-day trade union conference in <LOC>Singapore</LOC> hopes to push labour issues onto the <ORG>WTO</ORG> agenda .
+1539	<PER>Jordan</PER> said the <ORG>WTO</ORG> 's credibility was at stake over the issue of trade and labour .
+1540	The <ORG>ICFTU</ORG> said it wanted the <ORG>WTO</ORG> conference beginning on Monday to outlaw forced and child labour , end discrimination in hiring , and guarantee the right to join a union .
+1541	<PER>Bill Brett</PER> , chairman of the <ORG>ILO Workers Group</ORG> , told <ORG>Reuters</ORG> before the news conference he was " not too surprised , but very disappointed " that the speaking invitation had been withdrawn .
+1542	" Some governments are very determined to stop the issue ( of trade and labour rights ) being discussed , " he said , adding that the <ORG>Association of Southeast Asian Nations</ORG> ( <ORG>ASEAN</ORG> ) seemed particularly hostile to the <ORG>ILO</ORG> agenda .
+1543	<ORG>ASEAN</ORG> groups <LOC>Brunei</LOC> , <LOC>Indonesia</LOC> , <LOC>Malaysia</LOC> , the <LOC>Philippines</LOC> , <LOC>Singapore</LOC> , <LOC>Thailand</LOC> and <LOC>Vietnam</LOC> .
+1544	The <ORG>ILO</ORG> wants a trade and labour rights " social clause " included in the final ministerial statement issued by <ORG>WTO</ORG> leaders at the end of the meeting , the organization 's first ministerial-level gathering .
+1545	Speaking to <ORG>ICFTU</ORG> delegates , <PER>Richard Eglin</PER> , director of the <ORG>WTO</ORG> secretariat , said the <ORG>WTO</ORG> was capable of making a significant contribution to governmental efforts to solve social problems .
+1546	But he said the <ORG>WTO</ORG> 's organisational structure made it difficult to impose on its members a social clause such as that called for by the <ORG>ILO</ORG> .
+1547	<MISC>Indian</MISC> rubber demand seen outstripping production .
+1548	<LOC>SINGAPORE</LOC> 1996-12-06
+1549	<MISC>Indian</MISC> rubber demand is seen outpacing local production in the 1996/97 April / March season and the trend will persist way into the next century , the chairman of the <ORG>Rubber Board of India</ORG> said on Friday .
+1550	<PER>K.J. Matthew</PER> said at the <MISC>Asia Rubber Markets</MISC> meeting here <MISC>Indian</MISC> production of natural rubber in 1996/97 will reach 547,000 tonnes against projected demand of 578,000 tonnes , a gap of 31,000 tonnes .
+1551	For synthetic rubber , production reached 68,200 tonnes in 1995/96 while consumption in the same season hit 134,085 tonnes , <PER>Matthew</PER> added .
+1552	" Though schemes designed to realise further increases in the production of natural rubber are being operated successfully , the demand-supply gap is expected to widen , " he said .
+1553	<MISC>Indian</MISC> synthetic rubber output is not expected to rise significantly in the next season but demand will rise to 145,000 tonnes .
+1554	<PER>Matthew</PER> estimates that by the 2000/01 season , the gap between natural rubber output and consumption will rise to 51,000 tonnes and 319,000 tonnes in 2010/11 .
+1555	Natural rubber production will go up to 695,000 tonnes in 2000/01 against consumption of 746,000 tonnes .
+1556	In 2010/11 , domestic demand should rise further to 1.233 million tonnes while production will only reach about 914,000 tonnes .
+1557	One way to bridge the widening gap is to put more land under cultivation which the <ORG>Rubber Board</ORG> official estimates will reach 220,000 hectares between now and the year 2003 although <PER>Matthew</PER> said this may not be possible at this time in <LOC>India</LOC> .
+1558	" The development objective for the rubber plantation industry will be to increase production to the best extent possibly with a view to minimising imports of natural rubber , " he said .
+1559	-- <LOC>Singapore</LOC> Newsroom ( 65-8703305 )
+1560	<LOC>Japan</LOC> 's authorities seen seeking to rein in dollar .
+1561	<PER>George Nishiyama</PER>
+1562	<LOC>TOKYO</LOC> 1996-12-06
+1563	Comments by <LOC>Japan</LOC> 's tight-lipped central bank chief and an influential top bureaucrat are further signs that the nation 's authorities want to keep the dollar at current levels , market sources said on Friday .
+1564	In a rare expression of a view on currencies by the <ORG>Bank of Japan</ORG> ( <ORG>BOJ</ORG> ) governor , <PER>Yasuo Matsushita</PER> was quoted in <LOC>Japan</LOC> 's leading economic daily on Friday as saying that he sees no further , immediate fall in the yen .
+1565	This followed a widely watched television appearance late on Thursday by <PER>Eisuke Sakakibara</PER> , a high-ranking <ORG>Finance Ministry</ORG> official , who denied he had said he wants to guide the dollar lower to between 108 and 110 yen .
+1566	But many in the market thought <PER>Sakakibara</PER> 's real intentions lay elsewhere , and took more notice of his comments about the <LOC>U.S.</LOC> government 's stance on the dollar , dealers said .
+1567	" I think his views on ( <ORG>U.S. Treasury</ORG> Secretary <PER>Robert</PER> ) <PER>Rubin</PER> 's comments were indeed what he himself thinks about the dollar , " said <PER>Hank Note</PER> , chief dealer at <ORG>Sumitomo Bank</ORG> .
+1568	Asked about <PER>Rubin</PER> 's comment that a strong dollar was in <LOC>U.S.</LOC> interests , <PER>Sakakibara</PER> said the remark does not necessarily mean the <LOC>United States</LOC> supports a stronger dollar .
+1569	" It 's a strong dollar , not stronger .
+1570	In that sense , the comments are not pointing to a certain direction , " he said .
+1571	" It shows that <PER>Sakakibara</PER> is not for a stronger dollar either , " said <ORG>Sumitomo</ORG> 's <PER>Note</PER> .
+1572	<PER>Takao Sakoh</PER> , first vice president at <ORG>Union Bank of Switzerland</ORG> in <LOC>Tokyo</LOC> , said : " Maybe a dollar at 104.50 yen is not acceptable ( to <PER>Sakakibara</PER> ) , but it may be okay at the current level , at the lower end of 112 yen . "
+1573	Market participants have kept a close eye on <PER>Sakakibara</PER> , chief of the ministry 's <ORG>International Finance Bureau</ORG> , as a comment he made in November after the dollar hit this year 's high of 114.92 yen pushed the currency down sharply .
+1574	He had said then that the market 's view on <LOC>Japan</LOC> 's economy was too pessimistic and that he believed it was stronger than the market thought .
+1575	Dealers have come to refer to 115 yen as the " <PER>Sakakibara</PER> ceiling " for the dollar following the remark .
+1576	Adding to the comments by " Mr <PER>Yen</PER> " , as <PER>Sakakibara</PER> is known for his prominence in the currency market , was <ORG>BOJ</ORG> governor <PER>Matsushita</PER> 's remark .
+1577	" The recent level of the yen exchange rate has been stable , and it does not appear to be moving towards a further depreciation of the yen immediately , so import prices are likely to stabilise at current levels , " <PER>Matsushita</PER> said in an interview with the <ORG>Nihon Keizai Shimbun</ORG> .
+1578	" The fact that he touched on the issue of inflation triggered by import prices shows that the <ORG>BOJ</ORG> does not want a further depreciation of the yen , past 115 yen , " said <PER>Yasuhito Kawashima</PER> , chief forex manager at <ORG>Toyo Trust & Banking Co</ORG> .
+1579	Some said the central bank may have been concerned a weaker yen would lead to unfounded pessimism about <LOC>Japan</LOC> 's economy .
+1580	" There was concern that foreign investors may sell <MISC>Japanese</MISC> stocks if the dollar goes above 115 yen .
+1581	The <ORG>BOJ</ORG> does not want the yen 's weakness to lead to pessimism over the economy , " said <PER>Taisuke Tanaka</PER> , market strategist with <ORG>Credit Suisse</ORG> in <LOC>Tokyo</LOC> .
+1582	Senior <ORG>BOJ</ORG> officials have separately said financial markets ' views on the economy have been too negative .
+1583	" I realise there are negative views in the markets about the impact of the consumption tax hike and drop in public spending , but the markets appear to be exaggerating the magnitude of the negative impact , " a senior <ORG>BOJ</ORG> official told <ORG>Reuters</ORG> on Friday .
+1584	The consumption tax is due to raised in April from three to five percent .
+1585	<LOC>Lebanon</LOC> sentences <MISC>pro-Israeli</MISC> warlord to death .
+1586	<PER>Haitham Haddadin</PER>
+1587	<LOC>BEIRUT</LOC> 1996-12-06
+1588	A <MISC>Lebanese</MISC> military court on Friday sentenced to death in absentia the commander of <LOC>Israel</LOC> 's surrogate militia in south <LOC>Lebanon</LOC> on treason charges .
+1589	The court convicted General <PER>Antoine Lahd</PER> , head of the <ORG>South Lebanon Army</ORG> ( <ORG>SLA</ORG> ) , of collaborating with <LOC>Israel</LOC> with which <LOC>Lebanon</LOC> is officially at war .
+1590	<PER>Lahd</PER> , a 69-year-old former <MISC>Lebanese</MISC> army major-general , heads the 3,000-strong <ORG>SLA</ORG> militia which helps <LOC>Israel</LOC> hold a border zone in south <LOC>Lebanon</LOC> to ward off cross-frontier guerrilla raids on northern <LOC>Israel</LOC> .
+1591	<PER>Lahd</PER> said a few days after the trial began on February 16 that <MISC>Lebanese</MISC> authorities must drop the charges or risk blocking any peace deal with the <MISC>Jewish</MISC> state .
+1592	He said <LOC>Israel</LOC> was capable of pressuring <LOC>Lebanon</LOC> 's <MISC>Syrian-backed</MISC> government to stop the legal pursuit .
+1593	The charges against <PER>Lahd</PER> were : forming a hostile army , carrying weapons on <LOC>Israel</LOC> 's side , helping <LOC>Israel</LOC> strip off a part of <MISC>Lebanese</MISC> territory by violence , forming an armed gang , killing or trying to kill <MISC>Lebanese</MISC> civilians by artillery shelling and kidnapping <MISC>Lebanese</MISC> citizens for long periods .
+1594	Shortly before <PER>Lahd</PER> 's trial began , a <LOC>Beirut</LOC> military prosecutor charged another 89 former <MISC>Lebanese</MISC> army soldiers with collaborating with <LOC>Israel</LOC> .
+1595	No date has been set for the trial of the men , all members of the <ORG>SLA</ORG> living in the <MISC>Israeli-held</MISC> zone in south <LOC>Lebanon</LOC> .
+1596	<LOC>Israel</LOC> and <PER>Lahd</PER> have repeatedly demanded safety guarantees for the <ORG>SLA</ORG> -- a mixed <MISC>Christian-Shi'ite</MISC> <MISC>Moslem</MISC> force -- which the <MISC>Jewish</MISC> states regards as loyal allies .
+1597	<LOC>Israel</LOC> has said the <MISC>Lebanese</MISC> army must incorporate the <ORG>SLA</ORG> fighters into its ranks as an army brigade as a condition for peace .
+1598	But <MISC>Lebanese</MISC> political analysts have said that would be out of the question and <MISC>Lebanese</MISC> authorities pre-empted the issue by taking legal action against <PER>Lahd</PER> .
+1599	Former <MISC>Israeli</MISC> Prime Minister <PER>Shimon Peres</PER> , calling <PER>Lahd</PER> " a great <MISC>Lebanese</MISC> patriot " , said earlier this year <LOC>Lebanon</LOC> had insulted the <ORG>SLA</ORG> commander by ordering his arrest on the treason charges .
+1600	<PER>Peres</PER> , who was ousted in May by rightwing <MISC>Israeli</MISC> leader <PER>Benjamin Netanyahu</PER> , said there could not be real negotiations with <LOC>Lebanon</LOC> " unless it will stop the maltreatment of the <ORG>SLA</ORG> and its commanders . "
+1601	The <LOC>Beirut</LOC> military court also sentenced to life in jail in absentia <PER>Etian Saqr</PER> , former head of the <MISC>pro-Israeli</MISC> <ORG>Guardians of the Cedars</ORG> , a small rightwing <MISC>Christian</MISC> civil war militia .
+1602	<PER>Saqr</PER> , whose trial was concurrent with <PER>Lahd</PER> 's , was convicted of " contacting the <MISC>Israeli</MISC> enemy , passing information to <LOC>Israel</LOC> and undertaking hostile acts against <LOC>Lebanon</LOC> " .
+1603	<LOC>Texas</LOC> / w <LOC>Okla</LOC> fed cattle market thin at $ 67 - <ORG>USDA</ORG> .
+1604	<LOC>AMARILLO</LOC> 1996-12-06
+1605	Trade was slow in the <LOC>Panhandle</LOC> area Friday , <ORG>USDA</ORG> said .
+1606	Slaughter steers and heifers were $ 1.00 per cwt lower .
+1607	Feedlots reporting moderate inquiry .
+1608	Sales reported on 8,200 head slaughter steers and 1,000 heifers ; following weekly movement of 71,200 head .
+1609	Note - all cattle prices based on net weights FOB the feedlot after a 4 percent shrink .
+1610	Slaughter Steers - Select and Choice 2-3 1150-1200 lbs 67.00 .
+1611	Slaughter Heifers - Select and Choice 2-3 1050-1100 lbs 67.00 .
+1612	Confirmed - 9,300 Week Ago - None Year Ago - None
+1613	( ( <LOC>Chicago</LOC> newsdesk 312 408 8720 ) )

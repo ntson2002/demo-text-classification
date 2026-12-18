@@ -1,0 +1,291 @@
+0	SOCCER - <LOC>JAPAN</LOC> GET LUCKY WIN , <LOC>CHINA</LOC> IN SURPRISE DEFEAT .
+1	<PER>Nadim Ladki</PER>
+2	<LOC>AL-AIN</LOC> , <LOC>United Arab Emirates</LOC> 1996-12-06
+3	<LOC>Japan</LOC> began the defence of their <MISC>Asian Cup</MISC> title with a lucky 2-1 win against <LOC>Syria</LOC> in a Group C championship match on Friday .
+4	But <LOC>China</LOC> saw their luck desert them in the second match of the group , crashing to a surprise 2-0 defeat to newcomers <LOC>Uzbekistan</LOC> .
+5	<LOC>China</LOC> controlled most of the match and saw several chances missed until the 78th minute when <MISC>Uzbek</MISC> striker <PER>Igor Shkvyrin</PER> took advantage of a misdirected defensive header to lob the ball over the advancing <MISC>Chinese</MISC> keeper and into an empty net .
+6	<PER>Oleg Shatskiku</PER> made sure of the win in injury time , hitting an unstoppable left foot shot from just outside the area .
+7	The former <MISC>Soviet</MISC> republic was playing in an <MISC>Asian Cup</MISC> finals tie for the first time .
+8	Despite winning the <MISC>Asian Games</MISC> title two years ago , <LOC>Uzbekistan</LOC> are in the finals as outsiders .
+9	Two goals from defensive errors in the last six minutes allowed <LOC>Japan</LOC> to come from behind and collect all three points from their opening meeting against <LOC>Syria</LOC> .
+10	<PER>Takuya Takagi</PER> scored the winner in the 88th minute , rising to head a <PER>Hiroshige Yanagimoto</PER> cross towards the <MISC>Syrian</MISC> goal which goalkeeper <PER>Salem Bitar</PER> appeared to have covered but then allowed to slip into the net .
+11	It was the second costly blunder by <LOC>Syria</LOC> in four minutes .
+12	Defender <PER>Hassan Abbas</PER> rose to intercept a long ball into the area in the 84th minute but only managed to divert it into the top corner of <PER>Bitar</PER> 's goal .
+13	<PER>Nader Jokhadar</PER> had given <LOC>Syria</LOC> the lead with a well-struck header in the seventh minute .
+14	<LOC>Japan</LOC> then laid siege to the <MISC>Syrian</MISC> penalty area for most of the game but rarely breached the <MISC>Syrian</MISC> defence .
+15	<PER>Bitar</PER> pulled off fine saves whenever they did .
+16	<LOC>Japan</LOC> coach <PER>Shu Kamo</PER> said : ' ' The <MISC>Syrian</MISC> own goal proved lucky for us .
+17	The <MISC>Syrians</MISC> scored early and then played defensively and adopted long balls which made it hard for us . '
+18	'
+19	<LOC>Japan</LOC> , co-hosts of the <MISC>World Cup</MISC> in 2002 and ranked 20th in the world by <ORG>FIFA</ORG> , are favourites to regain their title here .
+20	Hosts <LOC>UAE</LOC> play <LOC>Kuwait</LOC> and <LOC>South Korea</LOC> take on <LOC>Indonesia</LOC> on Saturday in Group A matches .
+21	All four teams are level with one point each from one game .
+22	RUGBY UNION - <PER>CUTTITTA</PER> BACK FOR <LOC>ITALY</LOC> AFTER A YEAR .
+23	<LOC>ROME</LOC> 1996-12-06
+24	<LOC>Italy</LOC> recalled <PER>Marcello Cuttitta</PER>
+25	on Friday for their friendly against <LOC>Scotland</LOC> at <LOC>Murrayfield</LOC> more than a year after the 30-year-old wing announced he was retiring following differences over selection .
+26	<PER>Cuttitta</PER> , who trainer <PER>George Coste</PER> said was certain to play on Saturday week , was named in a 21-man squad lacking only two of the team beaten 54-21 by <LOC>England</LOC> at <LOC>Twickenham</LOC> last month .
+27	<PER>Stefano Bordon</PER> is out through illness and <PER>Coste</PER> said he had dropped back row <PER>Corrado Covi</PER> , who had been recalled for the <LOC>England</LOC> game after five years out of the national team .
+28	<PER>Cuttitta</PER> announced his retirement after the 1995 <MISC>World Cup</MISC> , where he took issue with being dropped from the <LOC>Italy</LOC> side that faced <LOC>England</LOC> in the pool stages .
+29	<PER>Coste</PER> said he had approached the player two months ago about a comeback .
+30	" He ended the <MISC>World Cup</MISC> on the wrong note , " <PER>Coste</PER> said .
+31	" I thought it would be useful to have him back and he said he would be available .
+32	I think now is the right time for him to return . "
+33	Squad : <PER>Javier Pertile</PER> , <PER>Paolo Vaccari</PER> , <PER>Marcello Cuttitta</PER> , <PER>Ivan Francescato</PER> , <PER>Leandro Manteri</PER> , <PER>Diego Dominguez</PER> , <PER>Francesco Mazzariol</PER> , <PER>Alessandro Troncon</PER> , <PER>Orazio Arancio</PER> , <PER>Andrea Sgorlon</PER> , <PER>Massimo Giovanelli</PER> , <PER>Carlo Checchinato</PER> , <PER>Walter Cristofoletto</PER> , <PER>Franco Properzi Curti</PER> , <PER>Carlo Orlandi</PER> , <PER>Massimo Cuttitta</PER> , <PER>Giambatista Croci</PER> , <PER>Gianluca Guidi</PER> , <PER>Nicola Mazzucato</PER> , <PER>Alessandro Moscardi</PER> , <PER>Andrea Castellani</PER> .
+34	SOCCER - LATE GOALS GIVE <LOC>JAPAN</LOC> WIN OVER <LOC>SYRIA</LOC> .
+35	<LOC>AL-AIN</LOC> , <LOC>United Arab Emirates</LOC> 1996-12-06
+36	Two goals in the last six minutes gave holders <LOC>Japan</LOC> an uninspiring 2-1 <MISC>Asian Cup</MISC> victory over <LOC>Syria</LOC> on Friday .
+37	<PER>Takuya Takagi</PER> headed the winner in the 88th minute of the group C game after goalkeeper <PER>Salem Bitar</PER> spoiled a mistake-free display by allowing the ball to slip under his body .
+38	It was the second <MISC>Syrian</MISC> defensive blunder in four minutes .
+39	Defender <PER>Hassan Abbas</PER> rose to intercept a long ball into the area in the 84th minute but only managed to divert it into the top corner of <PER>Bitar</PER> 's goal .
+40	<LOC>Syria</LOC> had taken the lead from their first serious attack in the seventh minute .
+41	<PER>Nader Jokhadar</PER> headed a cross from the right by <PER>Ammar Awad</PER> into the top right corner of <PER>Kenichi Shimokawa</PER> 's goal .
+42	<LOC>Japan</LOC> then laid siege to the <MISC>Syrian</MISC> penalty area and had a goal disallowed for offside in the 16th minute .
+43	A minute later , <PER>Bitar</PER> produced a good double save , first from <PER>Kazuyoshi Miura</PER> 's header and then blocked a <PER>Takagi</PER> follow-up shot .
+44	<PER>Bitar</PER> saved well again from <PER>Miura</PER> in the 37th minute , parrying away his header from a corner .
+45	<LOC>Japan</LOC> started the second half brightly but <PER>Bitar</PER> denied them an equaliser when he dived to his right to save <PER>Naoki Soma</PER> 's low drive in the 53rd minute .
+46	<LOC>Japan</LOC> : 19 - <PER>Kenichi Shimokawa</PER> , 2 - <PER>Hiroshige Yanagimoto</PER> , 3 - <PER>Naoki Soma</PER> , 4 - <PER>Masami Ihara</PER> , 5 - <PER>Norio Omura</PER> , 6 - <PER>Motohiro Yamaguchi</PER> , 8 - <PER>Masakiyo Maezono</PER> ( 7 - <PER>Yasuto Honda</PER> 71 ) , 9 - <PER>Takuya Takagi</PER> , 10 - <PER>Hiroshi Nanami</PER> , 11 - <PER>Kazuyoshi Miura</PER> , 15 - <PER>Hiroaki Morishima</PER> ( 14 - <PER>Masayuki Okano</PER> 75 ) .
+47	<LOC>Syria</LOC> : 24 - <PER>Salem Bitar</PER> , 3 - <PER>Bachar Srour</PER> ; 4 - <PER>Hassan Abbas</PER> , 5 - <PER>Tarek Jabban</PER> , 6 - <PER>Ammar Awad</PER> ( 9 - <PER>Louay Taleb</PER> 69 ) , 8 - <PER>Nihad al-Boushi</PER> , 10 - <PER>Mohammed Afash</PER> , 12 - <PER>Ali Dib</PER> , 13 - <PER>Abdul Latif Helou</PER> ( 17 - <PER>Ammar Rihawiy</PER> 46 ) , 14 - <PER>Khaled Zaher</PER> ; 16 - <PER>Nader Jokhadar</PER> .
+48	FREESTYLE <MISC>SKIING-WORLD CUP</MISC> MOGUL RESULTS .
+49	<LOC>TIGNES</LOC> , <LOC>France</LOC> 1996-12-06
+50	Results of the <MISC>World Cup</MISC>
+51	freestyle skiing moguls competition on Friday :
+52	Men
+53	1. <PER>Jesper Ronnback</PER> ( <LOC>Sweden</LOC> ) 25.76 points
+54	2. <PER>Andrei Ivanov</PER> ( <LOC>Russia</LOC> ) 24.88
+55	3. <PER>Ryan Johnson</PER> ( <LOC>Canada</LOC> ) 24.57
+56	4. <PER>Jean-Luc Brassard</PER> ( <LOC>Canada</LOC> ) 24.40
+57	5. <PER>Korneilus Hole</PER> ( <LOC>Norway</LOC> ) 23.92
+58	6. <PER>Jeremie Collomb-Patton</PER> ( <LOC>France</LOC> ) 23.87
+59	7. <PER>Jim Moran</PER> ( <LOC>U.S.</LOC> ) 23.25
+60	8. <PER>Dominick Gauthier</PER> ( <LOC>Canada</LOC> ) 22.73
+61	9. <PER>Johann Gregoire</PER> ( <LOC>France</LOC> ) 22.58
+62	10. <PER>Troy Benson</PER> ( <LOC>U.S.</LOC> ) 22.56
+63	Women
+64	1. <PER>Tatjana Mittermayer</PER> ( <LOC>Germany</LOC> ) 24.32
+65	2. <PER>Candice Gilg</PER> ( <LOC>France</LOC> ) 24.31
+66	3. <PER>Minna Karhu</PER> ( <LOC>Finland</LOC> ) 24.05
+67	4. <PER>Tae Satoya</PER> ( <LOC>Japan</LOC> ) 23.75
+68	5. <PER>Ann Battellle</PER> ( <LOC>U.S.</LOC> ) 23.56
+69	6. <PER>Donna Weinbrecht</PER> ( <LOC>U.S.</LOC> ) 22.48
+70	7. <PER>Liz McIntyre</PER> ( <LOC>U.S.</LOC> ) 22.00
+71	8. <PER>Elena Koroleva</PER> ( <LOC>Russia</LOC> ) 21.77
+72	9. <PER>Ljudmila Dymchenko</PER> ( <LOC>Russia</LOC> ) 21.59
+73	10. <PER>Katleen Allais</PER> ( <LOC>France</LOC> ) 21.58
+74	SOCCER - <MISC>ASIAN CUP</MISC> GROUP C RESULTS .
+75	<LOC>AL-AIN</LOC> , <LOC>United Arab Emirates</LOC> 1996-12-06
+76	Results of <MISC>Asian Cup</MISC> group C matches played on Friday :
+77	<LOC>Japan</LOC> 2 <LOC>Syria</LOC> 1 ( halftime 0-1 )
+78	Scorers :
+79	<LOC>Japan</LOC> - <PER>Hassan Abbas</PER> 84 own goal , <PER>Takuya Takagi</PER> 88 .
+80	<LOC>Syria</LOC> - <PER>Nader Jokhadar</PER> 7
+81	Attendance : 10,000 .
+82	<LOC>China</LOC> 0 <LOC>Uzbekistan</LOC> 2 ( halftime 0-0 )
+83	Scorers : <PER>Shkvyrin Igor</PER> 78 , <PER>Shatskikh Oleg</PER> 90
+84	Attendence : 3,000
+85	Standings ( tabulate under played , won , drawn , lost , goals
+86	for , goals against , points ) :
+87	<LOC>Uzbekistan</LOC> 1 1 0 0 2 0 3
+88	<LOC>Japan</LOC> 1 1 0 0 2 1 3
+89	<LOC>Syria</LOC> 1 0 0 1 1 2 0
+90	<LOC>China</LOC> 1 0 0 1 0 2 0
+91	CRICKET - <LOC>PAKISTAN</LOC> V <LOC>NEW ZEALAND</LOC> ONE-DAY SCOREBOARD .
+92	[ CORRECTED 14:06 GMT ]
+93	<LOC>SIALKOT</LOC> , <LOC>Pakistan</LOC> 1996-12-06
+94	Scoreboard in the second
+95	one-day cricket international between <LOC>Pakistan</LOC> and <LOC>New Zealand</LOC>
+96	on Friday :
+97	<LOC>Pakistan</LOC>
+98	<PER>Saeed Anwar</PER> run out 91 ( corrects from 90 )
+99	<PER>Zahoor Elahi</PER> b <PER>Cairns</PER> 86 ( corrects from 87 )
+100	<PER>Ijaz Ahmad</PER> c <PER>Spearman</PER> b <PER>Vaughan</PER> 59
+101	<PER>Inzamamul Haq</PER> st <PER>Germon</PER> b <PER>Astle</PER> 2
+102	<PER>Wasim Akram</PER> b <PER>Harris</PER> 4
+103	<PER>Shahid Afridi</PER> b <PER>Harris</PER> 2
+104	<PER>Moin Khan</PER> c <PER>Astle</PER> b <PER>Harris</PER> 1
+105	<PER>Waqar Younis</PER> st <PER>Germon</PER> b <PER>Harris</PER> 0
+106	<PER>Saqlain Mushtaq</PER> b <PER>Harris</PER> 2
+107	<PER>Mushtaq Ahmad</PER> not out 5
+108	<PER>Salim Malik</PER> not out 1
+109	Extras ( lb-8 nb-2 w-14 ) 24
+110	Total ( for 9 wickets in 47 overs ) 277
+111	Fall of wicket : 1-177 ( corrects from 1-178 ) 2-225 3-240 4-247 5-252 6-260 7-261 8-269 9-276
+112	Bowling : <PER>Doull</PER> 8-1-60-0 ( w-3 ) , <PER>Kennedy</PER> 3-0-24-0 ( w-7 nb-1 ) ,
+113	<PER>Cairns</PER> 8-1-35-1 ( w-2 ) , <PER>Vaughan</PER> 9-1-55-1 , <PER>Harris</PER> 10-0-42-5 ( w-1 ) ,
+114	<PER>Astle</PER> 9-0-53-1 ( w-1 nb-1 )
+115	<LOC>New Zealand</LOC> innings
+116	<PER>B. Young</PER> c <PER>Moin Khan</PER> b <PER>Waqar</PER> 5
+117	<PER>C. Spearman</PER> c <PER>Moin Khan</PER> b <PER>Wasim</PER> 0
+118	<PER>A. Parore</PER> c <PER>Ijaz Ahmad</PER> b <PER>Saqlain</PER> 37
+119	<PER>S. Fleming</PER> c and b <PER>Afridi</PER> 88
+120	<PER>C. Cairns</PER> b <PER>Saqlain</PER> 10
+121	<PER>N. Astle</PER> c <PER>Ijaz Ahmad</PER> b <PER>Salim Malik</PER> 20
+122	<PER>C. Harris</PER> lbw b <PER>Wasim</PER> 22
+123	<PER>L. Germon</PER> lbw b <PER>Afridi</PER> 2
+124	<PER>J. Vaughan</PER> c <PER>Moin Khan</PER> b <PER>Wasim</PER> 13
+125	<PER>S. Doull</PER> c subs ( <PER>M. Wasim</PER> ) b <PER>Waqar</PER> 1
+126	<PER>R. Kennedy</PER> not out 7
+127	Extras ( b-9 lb-3 w-12 nb-2 ) 26
+128	Total ( all out in 42.1 overs ) 231
+129	Fall of wickets : 1-3 2-7 3-125 4-146 5-170 6-190 7-195
+130	8-213 9-216 .
+131	Bowling : <PER>Wasim Akram</PER> 8.1-0-43-3 ( 9w , 1nb ) , <PER>Waqar Younis</PER>
+132	6-0-32-2 ( 2w , 1nb ) , <PER>Saqlain Mushtaq</PER> 8-0-54-2 , <PER>Mushtaq Ahmad</PER>
+133	10-0-42-0 ( 1w ) , <PER>Shahid Afridi</PER> 7-0-40-2 , <PER>Salim Malik</PER> 2.5-0-8-1 ,
+134	<PER>Ijaz Ahmad</PER> 0.1-0-0-0 .
+135	Result : <LOC>Pakistan</LOC> won by 46 runs .
+136	Third one-day match : December 8 , in <LOC>Karachi</LOC> .
+137	SOCCER - <MISC>ENGLISH</MISC> <MISC>F.A. CUP</MISC> SECOND ROUND RESULT .
+138	<LOC>LONDON</LOC> 1996-12-06
+139	Result of an <MISC>English</MISC> <MISC>F.A. Challenge</MISC>
+140	<MISC>Cup</MISC> second round match on Friday :
+141	<ORG>Plymouth</ORG> 4 <ORG>Exeter</ORG> 1
+142	SOCCER - <PER>BLINKER</PER> BAN LIFTED .
+143	<LOC>LONDON</LOC> 1996-12-06
+144	<MISC>Dutch</MISC> forward <PER>Reggie Blinker</PER> had his indefinite suspension lifted by <ORG>FIFA</ORG> on Friday and was set to make his <ORG>Sheffield Wednesday</ORG> comeback against <ORG>Liverpool</ORG> on Saturday .
+145	<PER>Blinker</PER> missed his club 's last two games after <ORG>FIFA</ORG> slapped a worldwide ban on him for appearing to sign contracts for both <ORG>Wednesday</ORG> and <ORG>Udinese</ORG> while he was playing for <ORG>Feyenoord</ORG> .
+146	<ORG>FIFA</ORG> 's players ' status committee , meeting in <LOC>Barcelona</LOC> , decided that although the <ORG>Udinese</ORG> document was basically valid , it could not be legally protected .
+147	The committee said the <MISC>Italian</MISC> club had violated regulations by failing to inform <ORG>Feyenoord</ORG> , with whom the player was under contract .
+148	<PER>Blinker</PER> was fined 75,000 <MISC>Swiss</MISC> francs ( $ 57,600 ) for failing to inform the <MISC>Engllsh</MISC> club of his previous commitment to <ORG>Udinese</ORG> .
+149	SOCCER - <ORG>LEEDS</ORG> ' <PER>BOWYER</PER> FINED FOR PART IN FAST-FOOD FRACAS .
+150	<LOC>LONDON</LOC> 1996-12-06
+151	<ORG>Leeds</ORG> ' <LOC>England</LOC> under-21 striker <PER>Lee Bowyer</PER> was fined 4,500 pounds ( $ 7,400 ) on Friday for hurling chairs at restaurant staff during a disturbance at a <ORG>McDonald 's</ORG> fast-food restaurant .
+152	<PER>Bowyer</PER> , 19 , who was caught in the act by security cameras , pleaded guilty to a charge of affray at a court in <LOC>London</LOC> .
+153	He was fined and ordered to pay a total of 175 pounds to two members of staff injured in the fracas in an east <LOC>London</LOC> restaurant in October .
+154	<ORG>Leeds</ORG> had already fined <PER>Bowyer</PER> 4,000 pounds ( $ 6,600 ) and warned him a repeat of his criminal behaviour could cost him his place in the side .
+155	<PER>Bowyer</PER> , who moved to the <LOC>Yorkshire</LOC> club in August for 3.5 million pounds ( $ 5.8 million ) , was expected to play against <ORG>Middlesbrough</ORG> on Saturday .
+156	BASKETBALL - <MISC>EUROLEAGUE</MISC> STANDINGS .
+157	<LOC>LONDON</LOC> 1996-12-06
+158	Standings in the men 's <MISC>EuroLeague</MISC>
+159	basketball championship after Thursday 's matches ( tabulate under
+160	played , won , lost , points ) :
+161	Group A
+162	<ORG>CSKA Moscow</ORG> ( <LOC>Russia</LOC> 9 6 3 15
+163	<ORG>Stefanel Milan</ORG> ( <LOC>Italy</LOC> ) 9 6 3 15
+164	<ORG>Maccabi Tel Aviv</ORG> ( <LOC>Israel</LOC> ) 9 5 4 14
+165	<ORG>Ulker Spor</ORG> ( <LOC>Turkey</LOC> ) 9 4 5 13
+166	<ORG>Limoges</ORG> ( <LOC>France</LOC> ) 9 3 6 12
+167	<ORG>Panionios</ORG> ( <LOC>Greece</LOC> ) 9 3 6 12
+168	Group B
+169	<ORG>Teamsystem Bologna</ORG> ( <LOC>Italy</LOC> ) 9 7 2 16
+170	<ORG>Olympiakos</ORG> ( <LOC>Greece</LOC> ) 9 5 4 14
+171	<ORG>Cibona Zagreb</ORG> ( <LOC>Croatia</LOC> ) 9 5 4 14
+172	<ORG>Alba Berlin</ORG> ( <LOC>Germany</LOC> ) 9 5 4 14
+173	<ORG>Estudiantes Madrid</ORG> ( <LOC>Spain</LOC> ) 9 5 4 14
+174	<ORG>Charleroi</ORG> ( <LOC>Belgium</LOC> ) 9 0 9 9
+175	Group C
+176	<ORG>Panathinaikos</ORG> ( <LOC>Greece</LOC> ) 9 7 2 16
+177	<ORG>Ljubljana</ORG> ( <LOC>Slovenia</LOC> ) 9 6 3 15
+178	<ORG>Villeurbanne</ORG> ( <LOC>France</LOC> ) 9 6 3 15
+179	<ORG>Barcelona</ORG> ( <LOC>Spain</LOC> ) 9 4 5 13
+180	<ORG>Split</ORG> ( <LOC>Croatia</LOC> ) 9 4 5 13
+181	<ORG>Bayer Leverkusen</ORG> ( <LOC>Germany</LOC> ) 9 0 9 9
+182	Group D
+183	<ORG>Efes Pilsen</ORG> ( <LOC>Turkey</LOC> ) 9 7 2 16
+184	<ORG>Pau-Orthez</ORG> ( <LOC>France</LOC> ) 9 5 4 14
+185	<ORG>Partizan Belgrade</ORG> ( <LOC>Yugoslavia</LOC> ) 9 5 4 14
+186	<ORG>Kinder Bologna</ORG> ( <LOC>Italy</LOC> ) 9 4 5 13
+187	<ORG>Sevilla</ORG> ( <LOC>Spain</LOC> ) 9 4 5 13
+188	<ORG>Dynamo Moscow</ORG> ( <LOC>Russia</LOC> ) 9 2 7 11
+189	RUGBY UNION - <PER>LITTLE</PER> TO MISS <PER>CAMPESE</PER> FAREWELL .
+190	<PER>Robert Kitson</PER>
+191	<LOC>LONDON</LOC> 1996-12-06
+192	Centre <PER>Jason Little</PER> will miss <LOC>Australia</LOC> 's end-of-tour fixture against the <ORG>Barbarians</ORG> at <LOC>Twickenham</LOC> on Saturday .
+193	<PER>Little</PER> has opted not to risk aggravating the knee injury which ruled him out of a large chunk of the tour and is replaced by fellow <MISC>Queenslander</MISC> <PER>Daniel Herbert</PER> .
+194	<PER>Owen Finegan</PER> has recovered from the knocks he took in last weekend 's test against <LOC>Wales</LOC> and retains his place in the back-row ahead of <PER>Daniel Manu</PER> .
+195	The <ORG>Wallabies</ORG> have their sights set on a 13th successive victory to end their <MISC>European</MISC> tour with a 100 percent record but also want to turn on the style and provide <PER>David Campese</PER> with a fitting send-off in his final match in <MISC>Australian</MISC> colours .
+196	The <ORG>Wallabies</ORG> currently have no plans to make any special presentation to the 34-year-old winger but a full house of 75,000 spectators will still gather in the hope of witnessing one last moment of magic .
+197	<PER>Campese</PER> will be up against a familiar foe in the shape of <ORG>Barbarians</ORG> captain <PER>Rob Andrew</PER> , the man who kicked <LOC>Australia</LOC> to defeat with a last-ditch drop-goal in the <MISC>World Cup</MISC> quarter-final in <LOC>Cape Town</LOC> .
+198	" <PER>Campo</PER> has a massive following in this country and has had the public with him ever since he first played here in 1984 , " said <PER>Andrew</PER> , also likely to be making his final <LOC>Twickenham</LOC> appearance .
+199	On tour , <LOC>Australia</LOC> have won all four tests against <LOC>Italy</LOC> , <LOC>Scotland</LOC> , <LOC>Ireland</LOC> and <LOC>Wales</LOC> , and scored 414 points at an average of almost 35 points a game .
+200	League duties restricted the <ORG>Barbarians</ORG> ' selectorial options but they still boast 13 internationals including <LOC>England</LOC> full-back <PER>Tim Stimpson</PER> and recalled wing <PER>Tony Underwood</PER> , plus <MISC>All Black</MISC> forwards <PER>Ian Jones</PER> and <PER>Norm Hewitt</PER> .
+201	Teams :
+202	<ORG>Barbarians</ORG> - 15 - <PER>Tim Stimpson</PER> ( <LOC>England</LOC> ) ; 14 - <PER>Nigel Walker</PER> ( <LOC>Wales</LOC> ) , 13 - <PER>Allan Bateman</PER> ( <LOC>Wales</LOC> ) , 12 - <PER>Gregor Townsend</PER> ( <LOC>Scotland</LOC> ) , 11 - <PER>Tony Underwood</PER> ( <LOC>England</LOC> ) ; 10 - <PER>Rob Andrew</PER> ( <LOC>England</LOC> ) , 9 - <PER>Rob Howley</PER> ( <LOC>Wales</LOC> ) ; 8 - <PER>Scott Quinnell</PER> ( <LOC>Wales</LOC> ) , 7 - <PER>Neil Back</PER> ( <LOC>England</LOC> ) , 6 - <PER>Dale McIntosh</PER> ( <ORG>Pontypridd</ORG> ) , 5 - <PER>Ian Jones</PER> ( <LOC>New Zealand</LOC> ) , 4 - <PER>Craig Quinnell</PER> ( <LOC>Wales</LOC> ) , 3 - <PER>Darren Garforth</PER> ( <ORG>Leicester</ORG> ) , 2 - <PER>Norm Hewitt</PER> ( <LOC>New Zealand</LOC> ) , 1 - <PER>Nick Popplewell</PER> ( <LOC>Ireland</LOC> ) .
+203	<LOC>Australia</LOC> - 15 - <PER>Matthew Burke</PER> ; 14 - <PER>Joe Roff</PER> , 13 - <PER>Daniel Herbert</PER> , 12 - <PER>Tim Horan</PER> ( captain ) , 11 - <PER>David Campese</PER> ; 10 - <PER>Pat Howard</PER> , 9 - <PER>Sam Payne</PER> ; 8 - <PER>Michael Brial</PER> , 7 - <PER>David Wilson</PER> , 6 - <PER>Owen Finegan</PER> , 5 - <PER>David Giffin</PER> , 4 - <PER>Tim Gavin</PER> , 3 - <PER>Andrew Blades</PER> , 2 - <PER>Marco Caputo</PER> , 1 - <PER>Dan Crowley</PER> .
+204	GOLF - <MISC>ZIMBABWE OPEN</MISC> SECOND ROUND SCORES .
+205	<LOC>HARARE</LOC> 1996-12-06
+206	Leading second round scores in the <MISC>Zimbabwe Open</MISC> at the par-72 <LOC>Chapman Golf Club</LOC> on Friday ( <MISC>South African</MISC> unless stated ) : 132 <PER>Des Terblanche</PER> 65 67 133 <PER>Mark McNulty</PER> ( <LOC>Zimbabwe</LOC> ) 72 61 134 <PER>Steve van Vuuren</PER> 65 69 136 <PER>Nick Price</PER> ( <LOC>Zimbabwe</LOC> ) 68 68 , <PER>Justin Hobday</PER> 71 65 ,
+207	<PER>Andrew Pitts</PER> ( <LOC>U.S.</LOC> ) 69 67 138 <PER>Mark Cayeux</PER> ( <LOC>Zimbabwe</LOC> ) 69 69 , <PER>Mark Murless</PER> 71 67 139 <PER>Hennie Swart</PER> 75 64 , <PER>Andrew Park</PER> 72 67 140 <PER>Schalk van der Merwe</PER> ( <LOC>Namibia</LOC> ) 67 73 , <PER>Desvonde</PER>
+208	<PER>Botes</PER> 72 68 , <PER>Greg Reid</PER> 72 68 , <PER>Clinton Whitelaw</PER> 70
+209	70 , <PER>Brett Liddle</PER> 75 65 , <PER>Hugh Baiocchi</PER> 73 67 141 <PER>Adilson da Silva</PER> ( <LOC>Brazil</LOC> ) 72 69 , <PER>Sammy Daniels</PER> 73
+210	68 , <PER>Trevor Dodds</PER> ( <LOC>Namibia</LOC> ) 72 69 142 <PER>Don Robertson</PER> ( <LOC>U.S.</LOC> ) 73 69 , <PER>Dion Fourie</PER> 69 73 ,
+211	<PER>Steve Waltman</PER> 72 70 , <PER>Ian Dougan</PER> 73 69
+212	SOCCER - UNCAPPED PLAYERS CALLED TO FACE <LOC>MACEDONIA</LOC> .
+213	<LOC>BUCHAREST</LOC> 1996-12-06
+214	<LOC>Romania</LOC> trainer <PER>Anghel Iordanescu</PER> called up three uncapped players on Friday in his squad to face <LOC>Macedonia</LOC> next week in a <MISC>World Cup</MISC> qualifier .
+215	Midfielder <PER>Valentin Stefan</PER> and striker <PER>Viorel Ion</PER> of <ORG>Otelul Galati</ORG> and defender <PER>Liviu Ciobotariu</PER> of <ORG>National Bucharest</ORG> are the newcomers for the <MISC>European</MISC> group eight clash in <LOC>Macedonia</LOC> on December 14 .
+216	<PER>Iordanescu</PER> said he had picked them because of their good performances in the domestic championship in which <ORG>National Bucharest</ORG> are top and <ORG>Otelul Galati</ORG> third . "
+217	I think it 's fair to give them a chance , " he told reporters .
+218	League title-holders <ORG>Steaua Bucharest</ORG> , who finished bottom of their <MISC>Champions ' League</MISC> group in the <MISC>European Cup</MISC> , have only two players in the squad .
+219	Attacking midfielder <PER>Adrian Ilie</PER> , who recently moved from <ORG>Steaua</ORG> to <MISC>Turkish</MISC> club <ORG>Galatasaray</ORG> , is ruled out after two yellow-card offences .
+220	Squad :
+221	Goalkeepers - <PER>Bogdan Stelea</PER> , <PER>Florin Prunea</PER> .
+222	Defenders - <PER>Dan Petrescu</PER> , <PER>Daniel Prodan</PER> , <PER>Anton Dobos</PER> , <PER>Cornel Papura</PER> , <PER>Liviu Ciobotariu</PER> , <PER>Tibor Selymess</PER> , <PER>Iulian Filipescu</PER> .
+223	Midfielders - <PER>Gheorghe Hagi</PER> , <PER>Gheorghe Popescu</PER> , <PER>Constantin Galca</PER> , <PER>Valentin Stefan</PER> , <PER>Basarab Panduru</PER> , <PER>Dorinel Munteanu</PER> , <PER>Ovidiu Stinga</PER> .
+224	Forwards - <PER>Ioan Vladoiu</PER> , <PER>Gheorghe Craioveanu</PER> , <PER>Ionel Danciulescu</PER> , <PER>Viorel Ion</PER> .
+225	<ORG>REUTER</ORG>
+226	SOCCER - <MISC>BRAZILIAN</MISC> CHAMPIONSHIP RESULTS .
+227	<LOC>RIO DE JANEIRO</LOC> 1996-12-05
+228	Results of <MISC>Brazilian</MISC>
+229	soccer championship semifinal , first leg matches on Thursday .
+230	<ORG>Goias</ORG> 1 <ORG>Gremio</ORG> 3
+231	<ORG>Portuguesa</ORG> 1 <ORG>Atletico Mineiro</ORG> 0
+232	CRICKET - <PER>LARA</PER> ENDURES ANOTHER MISERABLE DAY .
+233	<PER>Robert Galvin</PER>
+234	<LOC>MELBOURNE</LOC> 1996-12-06
+235	<LOC>Australia</LOC> gave <PER>Brian Lara</PER> another reason to be miserable when they beat <LOC>West Indies</LOC> by five wickets in the opening <MISC>World Series</MISC> limited overs match on Friday .
+236	<PER>Lara</PER> , disciplined for misconduct on Wednesday , was dismissed for five to extend a disappointing run of form on tour .
+237	<LOC>Australia</LOC> , who hold a 2-0 lead in the five-match test series , overhauled <LOC>West Indies</LOC> ' total of 172 all out with eight balls to spare to end a run of six successive one-day defeats .
+238	All-rounder <PER>Greg Blewett</PER> steered his side to a comfortable victory with an unbeaten 57 in 90 balls to the delight of the 42,442 crowd .
+239	Man-of-the match <PER>Blewett</PER> came to the wicket with the total on 70 for two and hit three fours during an untroubled innings lasting 129 minutes .
+240	His crucial fifth-wicket partnership with fellow all-rounder <PER>Stuart Law</PER> , who scored 21 , added 71 off 85 balls .
+241	<PER>Lara</PER> looked out of touch during his brief stay at the crease before chipping a simple catch to <PER>Shane Warne</PER> at mid-wicket .
+242	<LOC>West Indies</LOC> tour manager <PER>Clive Lloyd</PER> has apologised for <PER>Lara</PER> 's behaviour on Tuesday .
+243	He ( <PER>Lara</PER> ) had told <LOC>Australia</LOC> coach <PER>Geoff Marsh</PER> that wicketkeeper <PER>Ian Healy</PER> was unwelcome in the visitors ' dressing room .
+244	The <LOC>Melbourne</LOC> crowd were clearly angered by the incident , loudly jeering the <LOC>West Indies</LOC> vice-captain as he walked to the middle .
+245	It was left to fellow left-hander <PER>Shivnarine Chanderpaul</PER> to hold the innings together with a gritty 54 despite the handicap of an injured groin .
+246	<PER>Chanderpaul</PER> was forced to rely on a runner for most of his innings after hurting himself as he scurried back to his crease to avoid being run out .
+247	<LOC>Pakistan</LOC> , who arrive in <LOC>Australia</LOC> later this month , are the other team competing in the <MISC>World Series</MISC> tournament .
+248	CRICKET - <LOC>AUSTRALIA</LOC> V <LOC>WEST INDIES</LOC> <MISC>WORLD SERIES</MISC> SCOREBOARD .
+249	<LOC>MELBOURNE</LOC> 1996-12-06
+250	Scoreboard in the <MISC>World Series</MISC>
+251	limited overs match between <LOC>Australia</LOC> and <LOC>West Indies</LOC> on Friday :
+252	<LOC>West Indies</LOC>
+253	<PER>S. Campbell</PER> c <PER>Healy</PER> b <PER>Gillespie</PER> 31
+254	<PER>R. Samuels</PER> c <PER>M. Waugh</PER> b <PER>Gillespie</PER> 7
+255	<PER>B. Lara</PER> c <PER>Warne</PER> b <PER>Moody</PER> 5
+256	<PER>S. Chanderpaul</PER> c <PER>Healy</PER> b <PER>Blewett</PER> 54
+257	<PER>C. Hooper</PER> run out 7
+258	<PER>J. Adams</PER> lbw b <PER>Moody</PER> 5
+259	<PER>J. Murray</PER> c <PER>Blewett</PER> b <PER>Warne</PER> 24
+260	<PER>N. McLean</PER> c and b <PER>M. Waugh</PER> 7
+261	<PER>K. Benjamin</PER> b <PER>Warne</PER> 8
+262	<PER>C. Ambrose</PER> run out 2
+263	<PER>C. Walsh</PER> not out 8
+264	Extras ( lb-10 w-1 nb-3 ) 14
+265	Total ( 49.2 overs ) 172
+266	Fall of wickets : 1-11 2-38 3-64 4-73 5-81 6-120 7-135 8-150
+267	9-153 .
+268	Bowling : <PER>Reiffel</PER> 10-2-26-0 ( nb-3 ) , <PER>Gillespie</PER> 10-0-39-2 ,
+269	<PER>Moody</PER> 10-1-25-2 , <PER>Blewett</PER> 6.2-0-27-1 , <PER>Warne</PER> 10-0-34-2 ( w-1 ) ,
+270	<PER>M. Waugh</PER> 3-0-11-1 .
+271	<LOC>Australia</LOC>
+272	<PER>M. Taylor</PER> b <PER>McLean</PER> 29
+273	<PER>M. Waugh</PER> c <PER>Murray</PER> b <PER>Benjamin</PER> 27
+274	<PER>R. Ponting</PER> lbw <PER>McLean</PER> 5
+275	<PER>G. Blewett</PER> not out 57
+276	<PER>M. Bevan</PER> st <PER>Murray</PER> b <PER>Hooper</PER> 3
+277	<PER>S. Law</PER> b <PER>Hooper</PER> 21
+278	<PER>T. Moody</PER> not out 3
+279	Extras ( lb-17 nb-8 w-3 ) 28
+280	Total ( for five wickets , 48.4 overs ) 173
+281	Fall of wickets : 1-59 2-70 3-78 4-90 5-160 .
+282	Did not bat : <PER>I. Healy</PER> , <PER>P. Reiffel</PER> , <PER>S. Warne</PER> , <PER>J. Gillespie</PER> .
+283	Bowling : <PER>Ambrose</PER> 10-3-19-0 ( 2nb 1w ) , <PER>Walsh</PER> 9-0-34-0 ( 4nb ) ,
+284	<PER>Benjamin</PER> 9.4-0-43-1 ( 1nb 1w ) , <PER>Hooper</PER> 10-0-27-2 ( 1nb ) , <PER>McLean</PER>
+285	10-1-33-2 ( 1w ) .
+286	Result : <LOC>Australia</LOC> won by five wickets .
+287	CRICKET - <LOC>AUSTRALIA</LOC> BEAT <LOC>WEST INDIES</LOC> BY FIVE WICKETS .
+288	<LOC>MELBOURNE</LOC> 1996-12-06
+289	<LOC>Australia</LOC> beat <LOC>West Indies</LOC> by five wickets in a <MISC>World Series</MISC> limited overs match at the <LOC>Melbourne Cricket Ground</LOC> on Friday .
+290	Scores : <LOC>West Indies</LOC> 172 all out in 49.2 overs ( <PER>Shivnarine Chanderpaul</PER> 54 ) ; <LOC>Australia</LOC> 173-5 in 48.4 overs ( <PER>Greg Blewett</PER> 57 not out ) .

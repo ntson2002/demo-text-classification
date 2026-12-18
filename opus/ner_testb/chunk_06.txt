@@ -1,0 +1,287 @@
+1614	<ORG>USDA</ORG> daily cattle and hog slaughter - Dec 6 .
+1615	Est daily livestock slaughter under Fed inspection - <ORG>USDA</ORG>
+1616	CATTLE CALVES HOGS
+1617	Friday 12/06/96 ( est ) 132,000 7,000 359,000
+1618	Week ago ( est ) 130,000 6,000 346,000
+1619	Year ago ( act ) 132,000 6,000 336,000
+1620	Saturday 12/07/96 ( est ) 38,000 0 18,000
+1621	Week to date ( est ) 688,000 31,000 1,810,000
+1622	Same Period Last Week ( est ) 601,000 26,000 1,547,000
+1623	Same Period Last Year* ( act ) 685,000 31,000 1,914,000
+1624	1996 Year to date 33,549,000 1,589,000 84,894,000
+1625	1995 Year to date* 32,970,000 1,305,000 88,800,000
+1626	Percent change 1.8 % 21.8 % - 4.4 %
+1627	*1995 totals adjusted to reflect <ORG>NASS</ORG> revisions 1996 Totals are subject to revision Yearly totals may not add due to rounding .
+1628	Previous day estimated Steer and Heifer Cow and Bull
+1629	Thursday 100,000 33,000
+1630	BALANCE - <LOC>Hartford</LOC> , <LOC>Conn</LOC> .
+1631	, $ 11 mln .
+1632	CITY OF <LOC>HARTFORD</LOC> , <LOC>CONNECTICUT</LOC>
+1633	RE : $ 25,000,000
+1634	GENERAL OBLIGATION BONDS
+1635	<ORG>MOODY 'S</ORG> : Aaa / A1 <ORG>S&P</ORG> : AAA / AA-
+1636	Delivery Date : 12/16/1996
+1637	<ORG>FSA</ORG> INSURED
+1638	Maturity Balance Coupon List
+1639	12/15/2000 1,250M 6.25 4.10
+1640	12/15/2001 575M 4.60 4.20
+1641	12/15/2003 265M 4.40 4.40
+1642	12/15/2004 625M 4.50 4.50
+1643	12/15/2005 55M 4.60 4.60
+1644	12/15/2006 145M 4.70 4.70
+1645	12/15/2007 850M 4.85 4.85
+1646	12/15/2008 1,200M 4.95 4.95
+1647	12/15/2009 1,240M 5.05 5.05
+1648	12/15/2010 1,250M 5.15 5.15
+1649	12/15/2011 1,240M 5.25 5.25
+1650	12/15/2012 1,200M 5.25 5.30
+1651	12/15/2013 1,135M 5.30 5.35
+1652	12/15/2014 850M 5.30 5.35
+1653	Total : 11,880M
+1654	<ORG>State Street Bank and Trust Company</ORG>
+1655	<ORG>Prudential Securities Incorporated</ORG>
+1656	<ORG>PaineWebber Incorporated</ORG>
+1657	<ORG>First Union Capital Markets Corp.</ORG> - <LOC>NJ</LOC>
+1658	-- <LOC>U.S.</LOC> Municipal Desk , 212-859-1650
+1659	14 years later , <LOC>Florida</LOC> man dies for killing .
+1660	<LOC>TALLAHASSEE</LOC> , <LOC>Fla.</LOC> 1996-12-06
+1661	Fourteen years after he bludgeoned and shot a man whose trailer home he robbed in 1982 , <PER>John Mills Jr</PER> .
+1662	, 41 , was put to death in <LOC>Florida</LOC> 's electric chair Friday .
+1663	As <PER>Glenn Lawhon</PER> , a rural <LOC>Florida</LOC> minister who is the victim 's father , looked on , <PER>Mills</PER> was pronounced dead at 7:13 a.m. EST ( 1213 GMT ) for the murder of <PER>Lester Lawhon</PER> .
+1664	Speaking in <MISC>Arabic</MISC> , <PER>Mills</PER> made a final statement before an anonymous citizen flipped the switch that sent 2000 volts of electricity through his body , said <ORG>Department of Corrections</ORG> spokesman <PER>Eugene Morris</PER> , who was present at the execution .
+1665	" I bear witness that there is no God but <PER>Allah</PER> and I bear witness that the prophet <PER>Mohammed</PER> is the messenger of God , " he quoted <PER>Mills</PER> as saying .
+1666	Prison officials said they had no record of <PER>Mills</PER> ' official conversion , but they said that , on May 14 , 1991 , he had asked that a new name , <PER>Yuhanna Abdullah Muhammed</PER> , be added to his prison file , which is usually an indication of a conversion to <MISC>Islam</MISC> .
+1667	<PER>Mills</PER> is the 38th person to die in <LOC>Florida</LOC> 's electric chair since the <ORG>U.S. Supreme Court</ORG> reversed itself in 1976 and legalised the death penalty .
+1668	Prison officials said <PER>Mills</PER> made no special request for a last meal and did not eat the steak , fried potatoes and orange juice offered him .
+1669	He spent Thursday with family members and his spiritual adviser , <PER>Morris</PER> said .
+1670	<PER>Mills</PER> was scheduled to die Wednesday but had his sentence temporarily postponed by the <ORG>Florida Supreme Court</ORG> .
+1671	On Thursday , the <ORG>11th Circuit U.S. Court of Appeals</ORG> in <LOC>Atlanta</LOC> denied his appeal in federal court .
+1672	In March 1982 , <PER>Mills</PER> and accomplice <PER>Michael Frederick</PER> knocked on the door of <PER>Lester Lawhon</PER> 's trailer in an attempt to rob it , police said .
+1673	<PER>Lester Lawhon</PER> was taken to a nearby airstrip where he was bludgeoned with a tire iron .
+1674	<PER>Mills</PER> then fired two shots that killed <PER>Lawhon</PER> as the victim tried to run away .
+1675	<PER>Frederick</PER> is serving a 347-year sentence .
+1676	<LOC>New York</LOC> grain freight fixtures - Dec 5 .
+1677	<LOC>NEW YORK</LOC> 1996-12-06
+1678	<MISC>Mana</MISC> 50,000 tonnes soybeans <LOC>USG</LOC> / <LOC>China</LOC> 10-15/12 $ 23.50 10,000 / 4,000 <ORG>GeePee</ORG> .
+1679	-- <LOC>New York</LOC> Commodities Desk +1 212 859 1640
+1680	<LOC>Iowa-S Minn</LOC> fed cattle market quiet , no sales-USDA .
+1681	<LOC>DES MOINES</LOC> 1996-12-06
+1682	Slaughter steers and heifers not tested , compared with Thursday 's close , <ORG>USDA</ORG> said .
+1683	Trade slow .
+1684	Demand and seller interest light .
+1685	Offerings light .
+1686	Steers - Select and Choice 2-4 no sales .
+1687	Heifers - Select and Choice 2-4 no sales .
+1688	Carcass Basis ( weight only ) Compared Thursdays Close - Slaughter steers and heifers not tested .
+1689	Steers - Select and Choice 2-4 no sales .
+1690	<MISC>Holstein</MISC> - ( weight only ) Select to mostly Choice 2-3 1250-1400 lbs no sales .
+1691	<MISC>Holsteins</MISC> - ( grade and weight ) Choice 2-3 1250-1450 lbs no sales Select 2-3 1250-1450 lbs no sales .
+1692	Heifers - Select and Choice 2-4 no sales .
+1693	Confirmed - None Week Ago - 800 Year Ago - 900
+1694	Wk to Date - None Week Ago - 800 Year Ago - 900
+1695	( ( <LOC>Chicago</LOC> newsdesk 312-408-8720 ) )
+1696	Man stole pigs , tipped strippers , gets 10 years .
+1697	<LOC>APPLETON</LOC> , <LOC>Wis</LOC> .
+1698	1996-12-06
+1699	A farmhand used the proceeds from stolen pigs to lavish tips on dancers at strip clubs and offered one $ 3,000 to pay for breast implant surgery , authorities said Friday .
+1700	In sentencing <PER>Darrel Voeks</PER> , 38 , to a 10-year prison term on Thursday , <ORG>Outagmie County Circuit Court</ORG> Judge <PER>Dennis Luebke</PER> said he was " a thief by habit . "
+1701	" You are self-indulgent .
+1702	You are narcissitic , " <PER>Luebke</PER> said at the sentencing , adding <PER>Voeks</PER> should pay restitution of more than $ 100,000 to the farming family who had hired him .
+1703	<PER>Voeks</PER> , who was already on probation for prior pig thefts , pleaded that he was trying to pay bills for his ex-wife and children .
+1704	But the court heard that receipts showed much of the money went to dancers at strip clubs where he was known as a big tipper .
+1705	One stripper said <PER>Voeks</PER> offered to give her $ 3,000 for breast implant surgery .
+1706	<MISC>Canadian</MISC> grain statistics weekly .
+1707	<LOC>CHICAGO</LOC> , Dec 6 ( <ORG>Reuter</ORG> ) Statistics for the week ending December 1 in 000 's tonnes .
+1708	- <ORG>Canadian Grain Commission</ORG>
+1709	Visible Supplies Farmers Deliveries
+1710	Curr Wk Yr Ago Curr Wk Yr to Date Yr Ago
+1711	Wheat 4320.2 3909.3 288.5 6278.9 5580.0
+1712	Durum 1168.9 1225.0 44.3 965.3 1069.6
+1713	Oats 286.5 284.6 31.9 937.3 581.2
+1714	Barley 1074.0 1104.8 178.0 2531.4 1897.1
+1715	Rye 44.6 86.3 2.3 108.2 119.2
+1716	Flax 165.2 181.9 14.9 231.4 332.9
+1717	Canola 646.6 769.4 60.5 1902.0 2147.6
+1718	Corn 79.6 163.5 9.4 95.7 252.0
+1719	Total 7785.8 7724.8 629.8 13050.2 11979.6
+1720	Exports Domestic Disappearance
+1721	Curr Wk YTD Yr Ago Curr Wk YTD Yr Ago
+1722	Wheat 387.4 4677.8 4553.6 55.2 1039.7 846.1
+1723	Durum 129.0 1515.9 1220.6 4.6 75.8 73.3
+1724	Oats 40.0 561.0 391.9 4.8 149.6 115.0
+1725	Barley 110.8 1203.4 506.0 48.2 941.0 786.6
+1726	Rye 4.1 60.7 57.9 3.0 10.7 18.9
+1727	Flax 7.2 154.1 235.7 1.1 22.2 15.7
+1728	Canola 47.1 988.1 1135.5 46.7 894.9 822.0
+1729	Corn 4.4 15.1 87.0 0.6 22.1 11.1
+1730	Total 730.0 9176.1 8188.2 164.2 3156.0 2686.7
+1731	In addition , <ORG>Statistics Canada</ORG> indicated the following exports to the <LOC>U.S.</LOC> between August and September 1996 , in tonnes :
+1732	Oats Rye Flaxseed Canola Corn
+1733	Exports 29,200 17,200 7,700 100 59,400
+1734	Year Ago 47,000 24,300 8,700 8,200 12,200
+1735	( <LOC>Chicago</LOC> newsdesk 312 408 8720 )
+1736	<ORG>NYMEX</ORG> natgas ends sharply lower on weather outlook .
+1737	<LOC>NEW YORK</LOC> 1996-12-06
+1738	<ORG>NYMEX</ORG> <LOC>Henry Hub</LOC> natgas futures settled significantly lower Friday , pressured early by profit taking and driven even lower late by the <ORG>National Weather Service</ORG> 's bearish six to 10 day forecast , sources said .
+1739	January ended 29.7 cents lower at $ 3.487 per million <MISC>British</MISC> thermal units after dipping to a low of $ 3.46 .
+1740	Feb settled down 22 cents at $ 3.186 .
+1741	Most others also were down .
+1742	" Weather forecasts have been sketchy .
+1743	Now the <ORG>National Weather Service</ORG> is calling for above-normal temperatures in more than half of the <LOC>U.S.</LOC> , " one futures trader said .
+1744	In its forecast , the <ORG>NWS</ORG> said it expects above-normal temperatures " over the lower 48 states " from December 12 through December 16 .
+1745	With more room to the downside anticipated early next week , traders said support in January was at $ 3.47 , then $ 3.35 .
+1746	The next backstops were seen at $ 3.11 and $ 3.04 , the low set on November 21 .
+1747	Resistance was pegged at the new contract high of $ 3.80 .
+1748	In the cash market , <LOC>Gulf Coast</LOC> prices were around $ 3.60 shortly before nomination deadlines .
+1749	<LOC>Midcontinent</LOC> prices were similarly lower in the $ 3.40s. <LOC>New York</LOC> city gate gas slipped into the $ 4.40s , down almost 15 cents .
+1750	<ORG>NYMEX</ORG> said an estimated 35,662 Hub contracts traded , down from Thursday 's revised tally of 43,955 .
+1751	<ORG>NYMEX</ORG> <LOC>Alberta</LOC> natgas remained untraded , with January settling at $ 1.65 , off 10 cents from Thursday .
+1752	Physical prices for the weekend at the <LOC>AECO</LOC> storage hub were also down about 10 cents in the C$ 1.92-1.97 per gigajoule , or $ 1.52-1.56 per mmBtu range , pressured by unseasonably mild weather in western <LOC>Canada</LOC> .
+1753	<ORG>NYMEX</ORG> <LOC>Permian</LOC> natgas , also untraded , ended 10 cents lower at $ 2.90 .
+1754	In congruence with futures , <LOC>Permian</LOC> cash prices for the weekend fell more than 10 cents to the high - $ 3.40s.
+1755	On the <ORG>KCBT</ORG> , January finished 26.5 cents lower at $ 3.35 after dipping to a low of $ 3.33 earlier in the session .
+1756	February was down 22 cents at the close , while other deferreds were 4.5 to nine cents lower .
+1757	The East / West spread narrowed by 3.2 cents to 13.7 cents ( <ORG>NYMEX</ORG> premium ) .
+1758	Physical prices at <LOC>Waha</LOC> for the weekend lost more than 15 cents to the low-to-mid $ 3.50s as milder weather moved into the <LOC>Southwest</LOC> .
+1759	-- <PER>H McCulloch</PER> , <LOC>New York</LOC> Power Desk +212-859-1628
+1760	<LOC>U.S.</LOC> barges lightly quoted on call session .
+1761	<LOC>ST. LOUIS</LOC> 1996-12-06
+1762	<LOC>U.S.</LOC> barge rates were lightly quoted Friday on the <ORG>St. Louis Merchants Exchange</ORG> call session .
+1763	No barges traded versus no trades Thursday .
+1764	- Two barges next week <LOC>Illinois</LOC> bid at a steady 130 percent of tariff , offered at 135 percent .
+1765	- One barge , week of December 15 , lower <LOC>Ohio</LOC> bid 2-1/2 points higher at 105 percent , no offer .
+1766	Two barges , week of January 5 , <LOC>Illinois</LOC> , offered five points lower at 195 percent , bid at 150 percent .
+1767	- Five barges , 30-day open , <LOC>mid-Mississippi</LOC> ( <LOC>McGregor</LOC> and south ) bid at 160 percent , offered at 170 percent , no comparisons .
+1768	- 36 barges , two each week May-August , <LOC>Illinois</LOC> , offered at 130 percent of tariff , no bid or comparison .
+1769	- 36 barges , two each week May-August , <LOC>mid-Mississippi</LOC> offered at a steady 135 percent , bid at 120 percent ( basis one each week ) .
+1770	-- <LOC>Chicago</LOC> newsdesk 312-408 8720
+1771	<ORG>CBOT</ORG> grain / oilseed receipts and shipments .
+1772	<LOC>CHICAGO</LOC> 1996-12-06
+1773	Grain and soybean receipts and shipments , in bushels , at delivery locations for the previous trading day , according to the <ORG>Chicago Board of Trade</ORG> -
+1774	Receipts Shipments
+1775	Wheat
+1776	<LOC>Chicago</LOC> 0 0
+1777	<LOC>St. Louis</LOC> 21,346 0
+1778	<LOC>Toledo</LOC> 61,514 0
+1779	Corn
+1780	<LOC>Chicago</LOC> 78,056 0
+1781	<LOC>St. Louis</LOC> 217,092 75,810
+1782	<LOC>Toledo</LOC> 285,505 561,287
+1783	Oats
+1784	<LOC>Chicago</LOC> 0 0
+1785	<LOC>Minneapolis</LOC> 306,364 153,231
+1786	Soybeans
+1787	<LOC>Chicago</LOC> 8,674 484,018
+1788	<LOC>St. Louis</LOC> 253,821 223,172
+1789	<LOC>Toledo</LOC> 64,334 160,476
+1790	( ( <LOC>Chicago</LOC> Newsdesk 312-408-8720 ) )
+1791	<PER>Clinton</PER> to have more news conferences in 2nd term .
+1792	<LOC>WASHINGTON</LOC> 1996-12-06
+1793	President <PER>Clinton</PER> aims to hold more news conferences in his second term and will have one Dec. 13 , the <ORG>White House</ORG> said Friday .
+1794	The president had only two formal , full-blown news conferences last year , one in January and one after he won re-election in November , although he had various other limited sessions with the press .
+1795	<ORG>White House</ORG> spokesman <PER>Mike McCurry</PER> said <PER>Clinton</PER> " plans to have regular news conferences " during his second term .
+1796	But when asked how frequent these would be , he was evasive , saying , " periodic , occasional . "
+1797	" He enjoys the give and take " with reporters , the spokesman added .
+1798	<ORG>Action Performance</ORG> to acquire firms .
+1799	<LOC>TEMPE</LOC> , <LOC>Ariz</LOC> .
+1800	1996-12-06
+1801	<ORG>Action Performance Cos Inc</ORG> said Friday it has agreed to acquire <ORG>Motorsport Traditions Ltd</ORG> and <ORG>Creative Marketing & Promotions Inc</ORG> for about $ 13 million in cash and stock .
+1802	The two firms to be acquired have about $ 25 million in annual revenues from the design , manufacture and sale and distribution of licensed motorsports products .
+1803	The deal is expected to close by the end of the year subject to due diligence and other customary closing conditions .
+1804	Half of dog bites provoked , says <MISC>American</MISC> vet .
+1805	<LOC>CHICAGO</LOC> 1996-12-06
+1806	As many as 1 million dog bites are recorded in the <LOC>United States</LOC> every year and half of them are provoked by humans , a veterinarian told fellow animal doctors on Friday .
+1807	The <ORG>Humane Society of the United States</ORG> estimates that between 500,000 and one million bites are delivered by dogs each year , more than half of which are suffered by children .
+1808	" Most bites can be prevented by teaching children how to respect a dog , " <PER>Michael Cornwell</PER> of the <ORG>Glencoe Animal Hospital</ORG> in <LOC>Columbus</LOC> , <LOC>Ohio</LOC> , told the annual meeting of the <ORG>American Veterinary Medical Association</ORG> .
+1809	" Let 's not let our kids jump on them or crawl on them .
+1810	Dogs and children do n't have to have an interaction .
+1811	Let 's respect their territories , " he said .
+1812	<PER>Cornwell</PER> said 50 percent of reported bites were provoked by a person and 60 percent were suffered by children .
+1813	He also estimated that only 25 percent of bites were reported because medical attention was not needed .
+1814	<PER>Don Rieck</PER> , president of the <ORG>National Animal Control Association</ORG> , said aggressiveness in dogs was related more to gender than breed and a male dog that had not been neutered was three times more likely to bite than an unspayed female .
+1815	The five breeds credited with the most incidents were chow chows , <MISC>Rottweilers</MISC> , <MISC>German</MISC> shepherds , cocker spaniels and <MISC>Dalmatians</MISC> . "
+1816	The trends in dog bites by particular breeds have more to do with fad pets owned by individuals who need to have something unique .
+1817	Speaking strictly of dogs , 15 years ago the macho fad pet was a <MISC>Doberman</MISC> .
+1818	Today , <MISC>Rottweilers</MISC> are on the way up , " <PER>Rieck</PER> said .
+1819	If approached by a stray dog , children should be taught to stand still with fists folded underneath the neck , elbows in , and gaze forward until the dog goes away .
+1820	<LOC>Iowa-S Minn</LOC> feedlot cattle market not tested- <ORG>USDA</ORG> .
+1821	<LOC>DES MOINES</LOC> 1996-12-06
+1822	Steers and heifers were not tested , compared with Thursday 's close , <ORG>USDA</ORG> said .
+1823	Reported sales for Fri- None .
+1824	Week to Date - None .
+1825	( ( <LOC>Chicago</LOC> newsdesk 312-408-8720 ) )
+1826	<LOC>Nebraska</LOC> fed cattle roundup - <ORG>USDA</ORG> .
+1827	<LOC>OMAHA</LOC> 1996-12-06
+1828	Slaughter steers and heifers were not established Thursday .
+1829	Demand limited .
+1830	Seller interest light .
+1831	- <ORG>USDA</ORG>
+1832	Thursday 200 Last Week Holiday Last Year N / A
+1833	Week to Date 3,500 Sm Pd Lst Wk 800 Sm Pd Lst Yr N / A
+1834	Dressed Basis Delivered not well tested .
+1835	Dressed Basis Steers : Few Select and Choice 2-3 , 1200-1300 lbs 112.00 ; load early 114.00 .
+1836	Dressed Basis Heifers : Few Select and Choice 2-3 , 1100-1200 lbs 112.00 .
+1837	Four <MISC>Africans</MISC> said to vie for top <ORG>U.N.</ORG> post .
+1838	<PER>Evelyn Leopold</PER>
+1839	<LOC>UNITED NATIONS</LOC> 1996-12-06
+1840	Four <MISC>African</MISC> states are ready to nominate candidates for the post of <ORG>U.N.</ORG> secretary-general on Friday now that <PER>Boutros Boutros-Ghali</PER> has temporarily put aside his bid for re-election .
+1841	The nominees , according to diplomats , are : <PER>Kofi Annan</PER> of <LOC>Ghana</LOC> , the <ORG>U.N.</ORG> undersecretary-general for peacekeeping ; <PER>Ahmedou Ould Abdallah</PER> of <LOC>Mauritania</LOC> , the former <ORG>U.N.</ORG> special envoy for <LOC>Burundi</LOC> ; <PER>Amara Essy</PER> of the <LOC>Ivory Coast</LOC> , its foreign minister and the <ORG>U.N. General Assembly</ORG> president in 1994-95 ; and <PER>Hamid Algabid</PER> of <LOC>Niger</LOC> , the secretary-general of the <ORG>Organisation of the Islamic Conference</ORG> .
+1842	Representatives of the <ORG>U.N.</ORG> missions of <LOC>Ghana</LOC> , the <LOC>Ivory Coast</LOC> , <LOC>Mauritania</LOC> and <LOC>Niger</LOC> have scheduled a meeting with <ORG>Security Council</ORG> president <PER>Paolo Fulci</PER> of <LOC>Italy</LOC> to hand in the nominations in writing , the envoys said .
+1843	It was not known if other candidates would step forward .
+1844	Diplomats said General <PER>Joseph Garba</PER> of <LOC>Nigeria</LOC> , a <ORG>U.N. General Assembly</ORG> president in 1989-90 , was putting forth his own candidacy without being nominated by his country .
+1845	<PER>Boutros-Ghali</PER> on Wednesday opened the door for other <MISC>Africans</MISC> to contest his job by saying he was suspending temporarily his candidacy but was not withdrawing completely from the race .
+1846	His supporters said this meant he remained a candidate in case the race reached an impasse .
+1847	The <LOC>United States</LOC> on Nov. 19 vetoed his bid for re-election while the other 14 <ORG>Security Council</ORG> members supported him .
+1848	The move by the <MISC>African</MISC> states means that the council could begin voting on candidates next week , a procedure that could either result in a decision or turn into a bitter fight with vetoes against each nominee .
+1849	The <ORG>Security Council</ORG> has to vote on a new secretary-general and then seek the endorsement of the 185-members <ORG>General Assembly</ORG> before December 31 when <PER>Boutros-Ghali</PER> 's term expires .
+1850	<LOC>Spain</LOC> 's police seize petrol bombs , arrest five .
+1851	<LOC>MADRID</LOC> 1996-12-06
+1852	<MISC>Spanish</MISC> police said on Friday they had arrested five people and seized more than 90 petrol bombs during disturbances after a protest in the <MISC>Basque</MISC> country against <LOC>Spain</LOC> 's constitution .
+1853	Hooded protesters threw burning bottles and other objects at police in <LOC>Pamplona</LOC> after the protest organised by <ORG>Herri Batasuna</ORG> , the political wing of <MISC>Basque</MISC> separatist group <ORG>ETA</ORG> .
+1854	Police also confiscated eight kg ( 18 lb ) of screws , balaclavas and spray paint cans .
+1855	The protest , which attracted several thousand supporters , coincided with the 18th anniversary of <LOC>Spain</LOC> 's constitution .
+1856	<PER>Mussolini</PER> 's granddaughter rejoins far-right party .
+1857	<LOC>ROME</LOC> 1996-12-06
+1858	<PER>Alessandra Mussolini</PER> , the granddaughter of <LOC>Italy</LOC> 's <MISC>Fascist</MISC> dictator <PER>Benito Mussolini</PER> , said on Friday she had rejoined the far-right <ORG>National Alliance</ORG> ( <ORG>AN</ORG> ) party she quit over policy differences last month .
+1859	" I 've gone back , " she told a radio show shortly after <ORG>AN</ORG> leader <PER>Gianfranco Fini</PER> , who was being interviewed on the programme , said the row had been resolved .
+1860	" He did n't want to lose me and I did n't want to lose him . "
+1861	<PER>Fini</PER> told state radio <ORG>RAI</ORG> he met <PER>Mussolini</PER> thanks to the good offices of <PER>Giuseppe Tatarella</PER> , <ORG>AN</ORG> 's leader in the <ORG>Chamber of Deputies</ORG> ( lower house ) , and had overcome their differences .
+1862	<PER>Mussolini</PER> , 33 , resigned from the parliamentary party group for what she said were strictly political reasons .
+1863	The fiery politician , who is also a niece of screen star <PER>Sophia Loren</PER> , had accused <ORG>AN</ORG> leaders of stifling internal party debate .
+1864	<PER>Mussolini</PER> , who sits in the <ORG>Chamber</ORG> , told <ORG>La Stampa</ORG> newspaper last month after quitting <ORG>AN</ORG> 's parliamentary party that she was considering joining the neo-fascist <ORG>Social Movement</ORG> ( <ORG>MS-Fiamma</ORG> ) formed by some of the <PER>Duce</PER> 's <MISC>World War Two</MISC> followers .
+1865	<MISC>German</MISC> <PER>Santa</PER> in bank nearly gets arrested .
+1866	<LOC>HANOVER</LOC> , <LOC>Germany</LOC> 1996-12-06
+1867	A <PER>Santa Claus</PER> distributing presents to workers in a <MISC>German</MISC> bank on Friday nearly ended up behind bars when a passing police patrol thought he was a robber in disguise .
+1868	The man , doing his rounds in the northern city of <LOC>Hanover</LOC> on the day when <MISC>German</MISC> children traditionally receive small presents from <PER>Saint Nicholas</PER> , convinced police eventually that he was genuine .
+1869	<LOC>Italy</LOC> commission concludes 1997 budget examination .
+1870	<LOC>ROME</LOC> 1996-12-06
+1871	The <MISC>Italian</MISC> upper house <ORG>Senate</ORG> budget commission has concluded its examination of <LOC>Italy</LOC> 's 1997 budget , and it will approve the measure officially by Saturday .
+1872	From Tuesday , the full assembly of the <ORG>Senate</ORG> will start its examination of the financial package .
+1873	-- <LOC>Milan</LOC> newsroom +392 66129502
+1874	<ORG>EU</ORG> , <LOC>Poland</LOC> agree on oil import tariffs .
+1875	<LOC>BRUSSELS</LOC> 1996-12-06
+1876	The <ORG>European Union</ORG> and <LOC>Poland</LOC> have resolved disagreements over a new <MISC>Polish</MISC> oil import regime , the <ORG>European Commission</ORG> said on Friday .
+1877	The <ORG>EU</ORG> had objected to increases in <MISC>Polish</MISC> tariffs on imports of gasoline and gasoil products introduced on January 1 , 1996 , saying they contravened levels envisaged in the so-called <MISC>Europe Agreement</MISC> between the <ORG>EU</ORG> and <LOC>Poland</LOC> .
+1878	The increases were aimed at protecting the <MISC>Polish</MISC> market while helping to modernise the local oil industry .
+1879	" The <ORG>EU</ORG> and <LOC>Poland</LOC> have now reached a final settlement regarding issues related to the <MISC>Polish</MISC> import regime in the oils sector , " the <ORG>Commission</ORG> said in a statement .
+1880	Under the agreement , <LOC>Poland</LOC> will abolish all oil import tariffs by 2001 , remove all oil price controls and end quantitative restrictions on imports by January 1 , 1997 .
+1881	The agreement includes the early privatisation and modernisation of <MISC>Polish</MISC> oil refineries , which will be obliged to offer equal treatment to all buyers .
+1882	The <ORG>EU</ORG> and <LOC>Poland</LOC> will monitor the settlement at six-monthly meetings .
+1883	<MISC>Hindu</MISC> party forces <LOC>India</LOC> parliament to adjourn .
+1884	<LOC>NEW DELHI</LOC> 1996-12-06
+1885	<MISC>Hindu</MISC> nationalists forced adjournment of <LOC>India</LOC> 's lower house of parliament on Friday , in protest against a proposal to observe a minute 's silence over the destruction of a mosque by a <MISC>Hindu</MISC> mob in 1992 .
+1886	Members of the <MISC>Hindu</MISC> nationalist <ORG>Bharatiya Janata Party</ORG> ( <ORG>BJP</ORG> ) shouted <MISC>pro-Hindu</MISC> slogans in the house after a communist deputy made the proposal in remembrance of the <MISC>Babri</MISC> mosque , which was razed on December 6 , 1992 .
+1887	The house was first adjourned for two hours .
+1888	When it reconvened , <ORG>BJP</ORG> deputies resumed the slogan-shouting , and deputy speaker <PER>Suraj Bhan</PER> suspended work until Monday .
+1889	The destruction of the 16th-century mosque in the northern <MISC>Indian</MISC> town of <LOC>Ayodhya</LOC> triggered nationwide <MISC>Hindu-Moslem</MISC> violence in which more than 3,000 people were killed .
+1890	<MISC>Indian</MISC> officials blame revenge-minded <MISC>Moslem</MISC> underworld gangs in <LOC>Bombay</LOC> for a string of bombings in the city three months later that killed 260 people .
+1891	The <ORG>BJP</ORG> backs a hardline <MISC>Hindu</MISC> campaign to build a temple at the site of the mosque , which <MISC>Hindus</MISC> believe was the birthplace of the Lord <PER>Rama</PER> .
+1892	The campaign catapulted <ORG>BJP</ORG> from the political fringe to become <LOC>India</LOC> 's main opposition party in 1991 .
+1893	<MISC>Indian</MISC> Sept crude oil output falls to 2.6 mln T .
+1894	<LOC>NEW DELHI</LOC> 1996-12-06
+1895	<LOC>India</LOC> 's crude petroleum output fell to 2.56 million tonnes in September from 2.83 million in the same month in 1995 , the government said on Friday .
+1896	STEEL OUTPUT Sept Sept Apr-Sept Apr-Sept
+1897	1996 1995 1996 1995
+1898	Crude petroleum 2,557 2,832 15,838 17,648
+1899	Petroleum products 4,605 5,110 30,589 29,328
+1900	Note - Figures are in thousands of tonnes and preliminary .

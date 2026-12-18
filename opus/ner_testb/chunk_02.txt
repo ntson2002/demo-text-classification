@@ -1,0 +1,212 @@
+758	SOCCER SHOWCASE-FANS FACE BREATHALYSER TESTS , PAPER SAYS .
+759	<LOC>MADRID</LOC> 1996-12-06
+760	<MISC>Spanish</MISC> police will breathalyse fans at the gates of the <LOC>Santiago Bernabeu</LOC> stadium and ban drunk supporters from Saturday 's big <ORG>Real Madrid-Barcelona</ORG> game , the <LOC>Madrid</LOC> daily <ORG>El Mundo</ORG> said on Friday .
+761	Although there are no known precedents in the country , the action is envisaged in <MISC>Spanish</MISC> legislation governing sports events .
+762	Tickets for the game stipulate that supporters will be barred if they are " under the effects of alcohol " .
+763	SOCCER - <MISC>SPANISH</MISC> FIRST DIVISION STANDINGS .
+764	<LOC>MADRID</LOC> 1996-12-06
+765	Standings in the <MISC>Spanish</MISC> first
+766	division ahead of this weekend 's games .
+767	( tabulate under games played , won , drawn , lost , goals for ,
+768	against , points ) :
+769	<ORG>Real Madrid</ORG> 15 10 5 0 31 12 35
+770	<ORG>Barcelona</ORG> 15 10 4 1 46 19 34
+771	<ORG>Deportivo Coruna</ORG> 15 9 6 0 23 7 33
+772	<ORG>Real Betis</ORG> 15 8 5 2 28 13 29
+773	<ORG>Atletico Madrid</ORG> 15 8 3 4 26 17 27
+774	<ORG>Athletic Bilbao</ORG> 15 7 4 4 28 22 25
+775	<ORG>Real Sociedad</ORG> 15 7 3 5 20 18 24
+776	<ORG>Valladolid</ORG> 15 7 3 5 19 18 24
+777	<ORG>Racing Santander</ORG> 15 5 7 3 15 15 22
+778	<ORG>Rayo Vallecano</ORG> 15 5 5 5 21 19 20
+779	<ORG>Valencia</ORG> 15 6 2 7 23 22 20
+780	<ORG>Celta Vigo</ORG> 15 5 5 5 17 17 20
+781	<ORG>Tenerife</ORG> 15 5 4 6 23 17 19
+782	<ORG>Espanyol</ORG> 15 4 4 7 17 20 16
+783	<ORG>Oviedo</ORG> 15 4 4 7 17 21 16
+784	<ORG>Sporting Gijon</ORG> 15 4 4 7 15 22 16
+785	<ORG>Logrones</ORG> 15 4 3 8 11 33 15
+786	<ORG>Zaragoza</ORG> 15 2 8 5 18 23 14
+787	<ORG>Sevilla</ORG> 15 4 2 9 13 20 14
+788	<ORG>Compostela</ORG> 15 3 4 8 13 28 13
+789	<ORG>Hercules</ORG> 15 2 2 11 11 29 8
+790	<ORG>Extremadura</ORG> 15 1 3 11 8 30 6
+791	SOCCER - <LOC>SPAIN</LOC> PICK UNCAPPED <PER>ARMANDO</PER> FOR <MISC>WORLD CUP</MISC> CLASH .
+792	<LOC>MADRID</LOC> 1996-12-06
+793	<LOC>Spain</LOC> coach <PER>Javier Clemente</PER> has added uncapped <ORG>Deportivo Coruna</ORG> midfielder <PER>Armando Alvarez</PER> to his squad for the <MISC>World Cup</MISC> qualifier against <LOC>Yugoslavia</LOC> on December 14 .
+794	" I do n't believe it ...
+795	I thought it was a joke , " said <PER>Armando</PER> who replaces injured <ORG>Atletico Madrid</ORG> playmaker <PER>Jose Luis Caminero</PER> .
+796	SOCCER - <ORG>FIFA</ORG> BOSS <PER>HAVELANGE</PER> STANDS BY <PER>WEAH</PER> .
+797	<LOC>ROME</LOC> 1996-12-06
+798	<ORG>FIFA</ORG> chairman <PER>Joao Havelange</PER> said on Friday he would personally present <ORG>AC Milan</ORG> <PER>George Weah</PER> with world soccer 's fair play award despite the striker 's attack on <ORG>Porto</ORG> captain <PER>Jorge Costa</PER> .
+799	In an interview with the <MISC>Italian</MISC> newspaper <ORG>Gazzetta dello Sport</ORG> , he was quoted as saying <PER>Weah</PER> had been provoked into the assault which left <PER>Costa</PER> with a broken nose .
+800	" <ORG>FIFA</ORG> has named the <MISC>Liberian</MISC> for its 1996 <MISC>Fair Play</MISC> award and it is not going to change its decision , " <PER>Havelange</PER> said .
+801	" A reaction , provoked , cannot erase 10 years of loyalty everywhere and in every competition .
+802	" I will be happy to give him the award personally on January 20 in <LOC>Lisbon</LOC> and I 'm confident that <PER>Costa</PER> himself will be there beside me on that day to shake his hand . "
+803	<PER>Weah</PER> was suspended for one match by <ORG>UEFA</ORG> , <MISC>European</MISC> soccer 's governing body , pending a fuller investigation .
+804	The incident took place in the players ' tunnel after a <MISC>European Champions ' League</MISC> match on November 20 .
+805	<PER>Weah</PER> has admitted head butting <PER>Costa</PER> but said he reacted to racist taunts .
+806	He has offered to apologise if <PER>Costa</PER> acknowledges the provocation .
+807	<PER>Costa</PER> , who needed surgery on his nose , has not accepted the offer and was reported to be considering suing <PER>Weah</PER> .
+808	<PER>Weah</PER> served out his suspension during <ORG>Milan</ORG> 's 2-1 home defeat by <ORG>Rosenborg</ORG> of <LOC>Norway</LOC> on Wednesday .
+809	The defeat put the <MISC>Italians</MISC> out of the <MISC>Europoean Cup</MISC> .
+810	GUNMEN WOUND TWO <ORG>MANCHESTER UNITED</ORG> FANS IN <LOC>AUSTRIA</LOC> .
+811	<LOC>VIENNA</LOC> 1996-12-06
+812	Two <ORG>Manchester United</ORG> soccer fans were wounded by unidentified gunmen on Friday and taken to hospital in the <MISC>Austrian</MISC> capital , police said .
+813	" The four <MISC>Britons</MISC> were shot at from a <MISC>Mercedes</MISC> car at around 1 a.m. , " a spokeswoman told <ORG>Reuters</ORG> .
+814	The two men were hit in the pelvis and leg .
+815	Police said their lives were not in danger .
+816	The fans , in <LOC>Austria</LOC> to watch their team play <ORG>Rapid Vienna</ORG> last Wednesday , may have been involved in a pub brawl earlier , the spokeswoman said .
+817	<ORG>Manchester United</ORG> won 2-0 .
+818	SOCCER - <MISC>ITALIAN</MISC> FIRST DIVISION MATCHES THIS WEEKEND .
+819	<LOC>ROME</LOC> 1996-12-06
+820	<MISC>Italian</MISC> <MISC>Serie A</MISC> games to be played on Sunday ( league positions in parentheses , all kick- off times <MISC>GMT</MISC> ) :
+821	<ORG>Bologna</ORG> ( 4 ) v <ORG>Piacenza</ORG> ( 13 ) 1330
+822	Along with leaders <ORG>Vicenza</ORG> , fourth-placed <ORG>Bologna</ORG> represent the biggest surprise of this <MISC>Italian</MISC> autumn .
+823	Led as usual by <MISC>Swede</MISC> <PER>Kennet Andersson</PER> and <MISC>Russian</MISC> <PER>Igor Kolyvanov</PER> in attack , <ORG>Bologna</ORG> can expect a tough home match against a <ORG>Piacenza</ORG> side still exultant after a 3-2 league win over <ORG>AC Milan</ORG> last Sunday .
+824	<ORG>Cagliari</ORG> ( 16 ) v <ORG>Reggiana</ORG> ( 18 ) 1530
+825	<ORG>Cagliari</ORG> start favourite in this relegation scrap following draws with <ORG>Napoli</ORG> and <ORG>Inter</ORG> in last two outings but will be without suspended <MISC>Swiss</MISC> defender <PER>Ramon Vega</PER> .
+826	Bottom team <ORG>Reggiana</ORG> are also without a suspended defender , <MISC>German</MISC> <PER>Dietmar Beiersdorfer</PER> .
+827	<ORG>Fiorentina</ORG> ( 10 ) v <ORG>Perugia</ORG> ( 8 ) 1330
+828	<ORG>Fiorentina</ORG> will be without three suspended players -- defenders <PER>Daniele Carnasciali</PER> and <PER>Lorenzo Amoruso</PER> and midfielder <PER>Emiliano Bigica</PER> -- for a difficult home match against unpredictable , attack-oriented <ORG>Perugia</ORG> led by in-form <MISC>Croat</MISC> striker <PER>Milan Rapajic</PER> and the experienced <PER>Fausto Pizzi</PER> .
+829	<ORG>Lazio</ORG> ( 12 ) v <ORG>AS Roma</ORG> ( 7 ) 1930
+830	Poor man 's <MISC>Roman</MISC> derby in what has been a miserable season for both <LOC>Rome</LOC> teams , already eliminated from the <MISC>Italian</MISC> and <MISC>UEFA Cups</MISC> .
+831	<ORG>Lazio</ORG> have injury doubts about striker <PER>Pierluigi Casiraghi</PER> , <MISC>Czech</MISC> midfielder <PER>Pavel Nedved</PER> and defender <PER>Paolo Negro</PER> , while <ORG>Roma</ORG> present a full strength side led by <MISC>Argentine</MISC> <PER>Abel Balbo</PER> , <PER>Marco Delvecchio</PER> and <PER>Francesco Totti</PER> in attack .
+832	<ORG>AC Milan</ORG> ( 9 ) v <ORG>Udinese</ORG> ( 11 ) 1330
+833	Can <ORG>Milan</ORG> sink any further ?
+834	Following their midweek <MISC>Champions ' League</MISC> elimination by <MISC>Norwegian</MISC> side <ORG>Rosenborg</ORG> , a morale-boosting win is badly needed .
+835	<MISC>Liberian</MISC> striker <PER>George Weah</PER> makes a welcome return for <ORG>Milan</ORG> alongside <PER>Roberto Baggio</PER> , with <MISC>Montenegrin</MISC> <PER>Dejan Savicevic</PER> in midfield .
+836	Good news for <ORG>Milan</ORG> is that <ORG>Udinese</ORG> 's <MISC>German</MISC> striker <PER>Oliver Bierhoff</PER> is out through injury .
+837	<ORG>Napoli</ORG> ( 5 ) v <ORG>Verona</ORG> ( 17 ) 1330
+838	In-form <ORG>Napoli</ORG> should prove too strong for second from bottom <ORG>Verona</ORG> despite the absence of their suspended <MISC>Argentine</MISC> defender <PER>Roberto Ayala</PER> .
+839	<ORG>Verona</ORG> 's slim chances have been further reduced by a knee injury to their experienced midfielder <PER>Eugenio Corini</PER> .
+840	<ORG>Parma</ORG> ( 14 ) v <ORG>Atlalanta</ORG> ( 15 ) 1330
+841	<ORG>Parma</ORG> may field new signing , <MISC>Croat</MISC> midfielder <PER>Mario Stanic</PER> , in an attempt to lift a miserable season which has seen them go without a win since a 1-0 triumph over <ORG>Cagliari</ORG> eight weeks ago .
+842	<ORG>Parma</ORG> 's <MISC>French</MISC> midfielder <PER>Daniel Bravo</PER> and defender <PER>Fabio Cannavaro</PER> are suspended while <MISC>Argentine</MISC> <PER>Nestor Sensini</PER> is out through injury .
+843	<ORG>Atalanta</ORG> look to <PER>Filippo Inzaghi</PER> , scorer of eight goals .
+844	<ORG>Sampdoria</ORG> ( 6 ) v <ORG>Juventus</ORG> ( 3 ) 1330
+845	All-conquering <ORG>Juventus</ORG> field their most recent signing , <MISC>Portuguese</MISC> defender <PER>Dimas</PER> , while <PER>Alessandro Del Piero</PER> and <MISC>Croat</MISC> <PER>Alen Boksic</PER> lead the attack .
+846	The new world club champions may prove too strong for a <ORG>Sampdoria</ORG> side led by captain <PER>Roberto Mancini</PER> but missing injured <MISC>French</MISC> midfielder <PER>Pierre Laigle</PER> .
+847	<ORG>Vicenza</ORG> ( 1 ) v <ORG>Internazionale</ORG> ( 2 ) 1330
+848	Not exactly a clash of the titans but an intriuguing match nonetheless .
+849	Full strength <ORG>Vicenza</ORG> , led by <MISC>Uruguayan</MISC> <PER>Marcelo Otero</PER> , may continue their surprise run at the top against an <ORG>Inter</ORG> side that has been less than impressive in three successive home draws .
+850	<ORG>Inter</ORG> will be without suspended <MISC>French</MISC> defender <PER>Joceyln Angloma</PER> and injured <MISC>Chilean</MISC> striker <PER>Ivan Zamorano</PER> .
+851	BASKETBALL - <MISC>EUROLEAGUE</MISC> RESULT .
+852	<LOC>BRUSSELS</LOC> 1996-12-06
+853	Result of a <MISC>EuroLeague</MISC> basketball match on Thursday :
+854	Group B
+855	In <LOC>Charleroi</LOC> :
+856	<ORG>Charleroi</ORG> ( <LOC>Belgium</LOC> ) 75 <ORG>Estudiantes Madrid</ORG> ( <LOC>Spain</LOC> ) 82 ( 34-35 )
+857	Leading scorers :
+858	<ORG>Charleroi</ORG> - <PER>Eric Cleymans</PER> 18 , <PER>Ron Ellis</PER> 18 , <PER>Jacques Stas</PER> 14
+859	<ORG>Estudiantes</ORG> - <PER>Harper Williams</PER> 20 , <PER>Chadler Thompson</PER> 17 , <PER>Juan Aisa</PER> 14
+860	Group D
+861	In <LOC>Belgrade</LOC> :
+862	<ORG>Partizan Belgrade</ORG> ( <LOC>Yugoslavia</LOC> ) 78 <ORG>Kinder Bologna</ORG> ( <LOC>Italy</LOC> ) 70 ( halftime 44-35 )
+863	Leading scorers :
+864	<ORG>Partizan</ORG> - <PER>Dejan Koturovic</PER> 21
+865	<ORG>Kinder</ORG> - <PER>Zoran Savic</PER> 18
+866	SQUASH - <PER>EYLES</PER> WITHIN SIGHT OF FIFTH TITLE OF YEAR .
+867	<LOC>BOMBAY</LOC> , <LOC>India</LOC> 1996-12-06
+868	World number two <PER>Rodney Eyles</PER> moved within sight of his fifth title of the year on Friday when he hurried in only 40 minutes to the final of the richest squash tournament outside the <MISC>World Open</MISC> , the $ 105,000 <MISC>Mahindra International</MISC> .
+869	The <MISC>Australian</MISC> brushed aside unseeded <MISC>Englishman</MISC> <PER>Mark Cairns</PER> 15-7 15-6 15-8 .
+870	Top-seeded <PER>Eyles</PER> now meets titleholder <PER>Peter Nicol</PER> of <LOC>Scotland</LOC> who overcame <PER>Simon Parke</PER> of <LOC>England</LOC> 15-7 15-12 15-12 .
+871	<PER>Nicol</PER> was full of praise for his opponent who has battled testicular cancer to return to the circuit . "
+872	He 's a remarkably courageous player , " said <PER>Nicol</PER> .
+873	SQUASH - <MISC>MAHINDRA INTERNATIONAL</MISC> SEMIFINAL RESULTS .
+874	<LOC>BOMBAY</LOC> , <LOC>India</LOC> 1996-12-06
+875	Results of semifinals in the <MISC>Mahindra International</MISC> squash tournament on Friday :
+876	<PER>Peter Nicol</PER> ( <LOC>Scotland</LOC> ) beat <PER>Simon Parke</PER> ( <LOC>England</LOC> ) 15-7 15-12 15-12 <PER>Rodney Eyles</PER> ( <LOC>Australia</LOC> ) beat <PER>Mark Cairns</PER> ( <LOC>England</LOC> ) 15-7 15-6 15-8 .
+877	Final : <PER>Nicol</PER> v <PER>Eyles</PER> , on Saturday .
+878	GUNMEN KILL FOUR IN <LOC>S.AFRICA</LOC> 'S <MISC>ZULU</MISC> PROVINCE .
+879	<LOC>DURBAN</LOC> , <LOC>South Africa</LOC> 1996-12-06
+880	At least four people have been shot dead in two suspected political attacks in <LOC>South Africa</LOC> 's volatile <MISC>Zulu</MISC> heartland , police said on Friday .
+881	A police spokesman said two youths believed to be supporters of President <PER>Nelson Mandela</PER> 's <ORG>African National Congress</ORG> ( <ORG>ANC</ORG> ) had been killed when unknown gunmen opened fire at the rural settlement of <LOC>Izingolweni</LOC> on <LOC>KwaZulu-Natal</LOC> province 's south coast on Thursday night .
+882	The victims were 18 and 20 , he said , adding one other youth had been wounded in the shooting .
+883	In another attack , also on the province 's south coast on Thursday night , two men were shot dead near <LOC>Umkomaas</LOC> .
+884	" We suspect that these killings are linked to politics , " spokesman <PER>Bala Naidoo</PER> told <ORG>Reuters</ORG> .
+885	There had been no arrests .
+886	The killings came just hours after violence monitors said they were not optimistic of a peaceful festive season in <LOC>KwaZulu-Natal</LOC> and pointed the south coast region where 18 people were massacred last <MISC>Christmas</MISC> as one of potential hot spots .
+887	They said the recent lull in political feuding could be upset as thousands of migrant workers , some tense with grudges brewed in the cities and keen to settle old scores , flock back to their home villages .
+888	More than 14,000 people have lost their lives in over a decade of political turf wars between the <ORG>ANC</ORG> and <MISC>Zulu</MISC> Chief <PER>Mangosuthu Buthelezi</PER> 's <ORG>Inkatha Freedom Party</ORG> in the province .
+889	<PER>HAVEL</PER> PRAISES <MISC>CZECH</MISC> NATIVE <PER>ALBRIGHT</PER> AS FRIEND .
+890	<PER>Klara Gajduskova</PER>
+891	<LOC>PRAGUE</LOC> 1996-12-06
+892	<MISC>Czech</MISC> President <PER>Vaclav Havel</PER> on Friday welcomed the appointment of <PER>Madeleine Albright</PER> , who is of <MISC>Czech</MISC> extraction , as the <LOC>United States</LOC> ' first woman Secretary of State .
+893	In a statement <PER>Havel</PER> , who is recovering from cancer surgery , said : " <PER>Madeleine Albright</PER> is a distinguished friend , a tested diplomat , and a true <MISC>American</MISC> of fine origins . "
+894	" I look forward to continuing our good relations ...
+895	with the <LOC>United States</LOC> and with the first woman ever to hold the position of Secretary of State .
+896	I wish her well , " <PER>Havel</PER> said in a statement to <ORG>Reuters</ORG> .
+897	<PER>Havel</PER> , who helped lead the " <MISC>velvet revolution</MISC> " that ousted the <MISC>Communist</MISC> regime in <LOC>Prague</LOC> in 1989 , invited <PER>Albright</PER> , then working for a private foreign policy think tank , to advise his new democratic government in 1990 .
+898	<PER>Havel</PER> had a small malignant tumour removed from his lung on Monday and is recovering in hospital .
+899	<PER>Albright</PER> , born <PER>Marie Korbelova</PER> to a <MISC>Czechoslovak</MISC> diplomat in 1937 , fled with her family to the <LOC>United States</LOC> after the <MISC>Communists</MISC> came to power in a coup in 1948 .
+900	As an academic , <PER>Albright</PER> studied and lectured on <LOC>Europe</LOC> 's 20th century problems before becoming <LOC>U.S.</LOC> ambassador to the <ORG>United Nations</ORG> .
+901	<MISC>Czech</MISC> diplomats , seeking to have their country included in the expected expansion of <ORG>NATO</ORG> , praised the selection of <PER>Albright</PER> , known to be a strong supporter of alliance 's integration of former <MISC>Soveit-bloc</MISC> countries .
+902	" The nomination ...
+903	is a clear signal that one key of the lines of foreign policy will be the strengthening of the <MISC>trans-Atlantic</MISC> cooperation , a creation of strategic partnership between <LOC>Europe</LOC> and the <LOC>US</LOC> , " Foreign Minister <PER>Josef Zieleniec</PER> told <ORG>Reuters</ORG> .
+904	" ( <PER>Albright</PER> ) is a convinced advocate of <ORG>NATO</ORG> enlargement and of stabilisation of security structures . "
+905	<MISC>Czech</MISC> ambassador to the <ORG>United Nations</ORG> , <PER>Karel Kovanda</PER> , told the daily <ORG>Mlada Fronta Dnes</ORG> that <PER>Albright</PER> " is a little light in our diplomatic heaven , " but warned against expecting her to exert any influence in favour of the <MISC>Czechs</MISC> .
+906	<ORG>RADIO ROMANIA</ORG> AFTERNOON HEALINES AT 4 PM .
+907	<LOC>BUCHAREST</LOC> 1996-12-06
+908	<ORG>Radio Romania</ORG> news headlines :
+909	* The <ORG>Democratic Convention</ORG> signed an agreement on government and parliamentary support with its coalition partners the <ORG>Social Democratic Union</ORG> and the <ORG>Hungarian Democratic Union</ORG> ( <ORG>UDMR</ORG> ) .
+910	The ceremony was attended by President <PER>Emil Constantinescu</PER> .
+911	* The three parties in the government coalition have committed themselves to a real reform of <LOC>Romania</LOC> 's economy , <PER>Constantinescu</PER> said after the ceremony .
+912	* The <ORG>UDMR</ORG> wants to contribute to social reform and economic revival in <LOC>Romania</LOC> , union leader <PER>Marko Bela</PER> said .
+913	* The international airport in <LOC>Timisoara</LOC> and the domestic airports in <LOC>Arad</LOC> , <LOC>Oradea</LOC> and <LOC>Sibiu</LOC> were closed due to fog .
+914	-- <ORG>Bucharest Newsroom</ORG> 40-1 3120264
+915	<MISC>CZECH</MISC> VICE-PM SEES WIDER DEBATE AT PARTY CONGRESS .
+916	<LOC>PRAGUE</LOC> 1996-12-06
+917	Saturday 's national congress of the ruling <MISC>Czech</MISC> <ORG>Civic Democratic Party</ORG> ( <ORG>ODS</ORG> ) will discuss making the party more efficient and transparent , Foreign Minister and <ORG>ODS</ORG> vice-chairman <PER>Josef Zieleniec</PER> , said on Friday .
+918	" Modernisation and more profesionalism of the party 's structure , having financing of the party be more transparent ...
+919	are absolutely fundamental , " <PER>Zieleniec</PER> , who is also vice-premier in the government , told <ORG>Reuters</ORG> .
+920	He said after June general elections in which the ruling three-party coalition lost its parliamentary majority , the <ORG>ODS</ORG> executive , led by Prime Minister <PER>Vaclav Klaus</PER> , had developed proposals on these subjects to present at the congress on Saturday in the <MISC>Czech</MISC> second city <LOC>Brno</LOC> .
+921	" I am convinced , that the congress will tackle these proposals , " he said .
+922	The <ORG>ODS</ORG> , a party in which <PER>Klaus</PER> often tries to emulate the style of former <MISC>British</MISC> Prime Minister <PER>Margaret Thatcher</PER> , has been in control of <MISC>Czech</MISC> politics since winning general elections in 1992 .
+923	<PER>Zieleniec</PER> in the summer led calls for the party and its leadership to listen to more diverse opinions , a thinly-veiled criticism of <PER>Klaus</PER> who has spearheaded the country 's post-Communist economic reforms .
+924	The party , led by the vigorously-confident <PER>Klaus</PER> , took 32 of 81 seats after late November runoff elections to the new upper house of <MISC>Czech</MISC> parliament .
+925	But after the first round vote a week before , the <ORG>ODS</ORG> had the potential to win as many 79 seats .
+926	<PER>Klaus</PER> and his coalition lost its majority in parliament in June lower house elections after the left-wing opposition consolidated , putting the centre-left <ORG>Social Democrats</ORG> in a strong second-place position .
+927	-- <ORG>Prague Newsroom</ORG> 42-2-2423-0003
+928	<LOC>POLAND</LOC> GOT MONEY FROM POST-WAR <MISC>SWISS</MISC> ACCOUNTS .
+929	<PER>Marcin Grajewski</PER>
+930	<LOC>WARSAW</LOC> 1996-12-06
+931	<LOC>Poland</LOC> said on Friday that <MISC>Swiss</MISC> bank accounts , which in many cases belonged to <MISC>Polish</MISC> <MISC>Jews</MISC> who died in the <MISC>Holocaust</MISC> , were used in debt settlements between the two countries after the <MISC>World War Two</MISC> .
+932	Foreign Minister <PER>Dariusz Rosati</PER> , unveiling first findings of a special government commission , said that in 1970s the then communist <LOC>Poland</LOC> received 460,000 <MISC>Swiss</MISC> francs from the accounts .
+933	" In 1970s , <LOC>Poland</LOC> received from unclaimed accounts in <LOC>Switzerland</LOC> a sum of 460,000 francs .
+934	What was its right ( to the money ) ...I do not know , " <PER>Rosati</PER> told a news conference .
+935	<LOC>Switzerland</LOC> stands accused by Senator <PER>Alfonse D'Amato</PER> , chairman of the powerful <ORG>U.S. Senate Banking Committee</ORG> , of agreeing to give money to <LOC>Poland</LOC> from unclaimed bank accounts of <MISC>Polish</MISC> citizens , as part of an accord on compensating <MISC>Swiss</MISC> nationals whose assets had been seized in communist <LOC>Poland</LOC> .
+936	Many of these citizens were <MISC>Jews</MISC> murdered during the war , when <MISC>Nazi</MISC> <MISC>German</MISC> invaders killed most of <LOC>Poland</LOC> 's 3.5 million <MISC>Jews</MISC> .
+937	<PER>Rosati</PER> did not say whether the payment in 1970s was part of the 1949 agreement between <LOC>Warsaw</LOC> and <LOC>Switzerland</LOC> on compensation to <MISC>Swiss</MISC> citizens whose assets were seized by the <MISC>Soviet-imposed</MISC> communists authorities after <MISC>World War Two</MISC> .
+938	" I expect that the commission will finish gathering information within two to three weeks and then more details will be provided , " <PER>Rosati</PER> said .
+939	<PER>Rosati</PER> confirmed that the 1949 agreement had provided for granting <LOC>Switzerland</LOC> about 53 million francs and most of this sum was repaid with coal exports .
+940	He said , however , that <LOC>Switzerland</LOC> did get about 16,000 francs from the so-called " dead accounts " as part of the compensation .
+941	" About 16,000 francs were seized from accounts of four or five <MISC>Polish</MISC> citizens , whose data we do not precisely know .
+942	The issue is of moral and legal nature , because its financial significance is small , " <PER>Rosati</PER> said .
+943	Under pressure from international <MISC>Jewish</MISC> organisations , <MISC>Swiss</MISC> government has devised a plan to pay out millions of dollars in unclaimed bank accounts as a conciliatory gesture toward <MISC>Holocaust</MISC> victims .
+944	The conservative <ORG>Radical Democrats</ORG> ( <ORG>FDP</ORG> ) have said they would ask parliament next week to order <MISC>Swiss</MISC> banks to put some 40 million <MISC>Swiss</MISC> francs ( $ 31 million ) in dormant wealth into a fund earmarked for <MISC>Jewish</MISC> groups and charitable organisations .
+945	But <MISC>Swiss</MISC> banks and the country 's <MISC>Jewish</MISC> community voiced doubts whether the plan would work .
+946	<ORG>INTERVIEW-ZYWIEC</ORG> SEES NO BIG 97 NET RISE .
+947	<PER>Steven Silber</PER>
+948	<LOC>WARSAW</LOC> 1996-12-06
+949	<MISC>Polish</MISC> brewer <ORG>Zywiec</ORG> 's 1996 profit slump may last into next year due in part to hefty depreciation charges , but recent high investment should help the firm defend its 10-percent market share , the firm 's chief executive said .
+950	Company President <PER>Jean van Boxmeer</PER> told <ORG>Reuters</ORG> in an interview on Friday that the firm , whose net profit fell 77 percent in the first 10 months of 1996 despite a 30-percent rise in sales , might only post slightly better profits in 1997 before having a chance to make a more significant turnaround .
+951	So far this year <ORG>Zywiec</ORG> , whose full name is <ORG>Zaklady Piwowarskie w Zywcu SA</ORG> , has netted six million zlotys on sales of 224 million zlotys .
+952	It has produced 1.5 million hectolitres .
+953	<PER>Van Boxmeer</PER> would not say how much higher 1997 profits or market share could be but said sales of leading <MISC>Polish</MISC> brewers should rise as the country 's young urban professionals gradually switch from vodka to beer .
+954	" The perspective on growth is such that reasonably we can think that somewhere between 65 and 80 litres per year is certainly reachable , " <PER>van Boxmeer</PER> said on <MISC>Polish</MISC> per-capita beer consumption , currently around 40 litres .
+955	He said the 65-80-litre level could be reached in the next ten years and make <LOC>Poland</LOC> , with its 40-million population , <LOC>Europe</LOC> 's third largest beer market after <LOC>Germany</LOC> and <LOC>Britain</LOC> .
+956	<PER>Van Boxmeer</PER> said <LOC>Poland</LOC> 's top five brewers , which produce about 55 percent of the country 's beer , could all raise market share as some of the numerous small brewers fall to competition from the large brewers with foreign investors .
+957	<ORG>Zywiec</ORG> is 31.8-percent owned by <ORG>Heineken</ORG> while <ORG>Carlsberg</ORG> has the same amount in <ORG>Okocim</ORG> .
+958	Earlier this year <ORG>South African Breweries Ltd</ORG> ( <ORG>SAB</ORG> ) bought strategic stakes in the unlisted <ORG>Lech</ORG> and <ORG>Tychy</ORG> brewers , which together hold more than 20 percent of the market , and <LOC>Australia</LOC> 's <ORG>Brewpole BV</ORG> has a controlling stake in <LOC>Poland</LOC> 's larges t brewery , <ORG>Elbrewery Company Ltd.</ORG> ( <ORG>EB</ORG> ) .
+959	<PER>Van Boxmeer</PER> said the tough competition had prevented <ORG>Zywiec</ORG> from raising prices in line with inflation , which had added to the pressure on the firm 's margins .
+960	He said advertising costs would also increase in the fight for market share .
+961	But he said the company 's investment of more than $ 100 million already this decade , largely in production , would help position it to compete with such competitors as brewers from the neighbouring <LOC>Czech Republic</LOC> .
+962	Some analysts say cheaper but high-quality <MISC>Czech</MISC> imports could invade <LOC>Poland</LOC> once tariffs for <ORG>CEFTA</ORG> countries are lifted in 1998 , but <PER>van Boxmeer</PER> says such a threat might be exaggerated despite the <MISC>Czech</MISC> beer market 's overcapacity .
+963	" I think <MISC>Polish</MISC> consumers in general are quite proud of their beers -- and I 'm speaking about all the brands -- and as we make good beers ...
+964	I think that this fidelity to our beers is a factor which can limit the <MISC>Czech</MISC> beers , " he said .
+965	<PER>Van Boxmeer</PER> said <ORG>Zywiec</ORG> had its eye on <ORG>Okocim</ORG> , which has said it would start producing <MISC>Carlsberg</MISC> beer next year , but that <ORG>Zywiec</ORG> 's potential production of <MISC>Heineken</MISC> was a medium-term possibility rather than a short-term one .
+966	He said his firm would be better off concentrating on its leading brand , <MISC>Zywiec Full Light</MISC> , which accounts for 85 percent of sales and is the country 's largest-selling brand .
+967	" You will not win the war of the <MISC>Polish</MISC> beer market with imported international brands , " <PER>van Boxmeer</PER> said , adding that <MISC>Heineken</MISC> would remain an up-market import in <LOC>Poland</LOC> .
+968	<PER>Van Boxmeer</PER> also said <ORG>Zywiec</ORG> would be boosted by its recent shedding of soft drinks which only accounted for about three percent of the firm 's overall sales and for which 7.6 million zlotys in provisions had already been made .
+969	-- <ORG>Warsaw Newsroom</ORG> +48 22 653 9700

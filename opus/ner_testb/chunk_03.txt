@@ -1,0 +1,246 @@
+970	<PER>HAVEL</PER> HAS TRAECHEOTOMY AFTER CONDITIONS WORSENS .
+971	<LOC>PRAGUE</LOC> 1996-12-06
+972	Doctors performed an emergency tracheotomy to help <MISC>Czech</MISC> President <PER>Vaclav Havel</PER> breathe after cancer surgery on his lungs earlier this week , a spokesman said on Friday .
+973	He said that the procedure to insert a device into <PER>Havel</PER> 's throat , done after his breathing worsened on Thursday , had helped , and the president 's condition significantly improved .
+974	" A worsening in the president 's lung functions took place yesterday , " presidential spokesman <PER>Ladlislav Spacek</PER> said in a statement .
+975	" A tracheotomy was performed and supportive breathing was installed through the help of a breathing device , " he said . "
+976	After these steps , the president 's condition signigicantly improved . "
+977	<PER>Havel</PER> has been recovering from surgery on Monday which removed a small malignant tumour and half of his right lung .
+978	Doctors after the operation said that they had caught the cancer early , and that <PER>Havel</PER> could fully recover from the surgery within six weeks .
+979	His spokesman said on Thursday that <PER>Havel</PER> , 60 and a heavy smoker , had also developed a slight case of pneumonia in the left lung .
+980	<LOC>UK-US</LOC> open skies talks end , no date to restart .
+981	<LOC>LONDON</LOC> 1996-12-06
+982	The <ORG>UK Department of Transport</ORG> on Friday said that the latest round of " open skies " talks with the <LOC>U.S.</LOC> had ended with no deal on liberalising the transatlantic flight market and no date set for when talks would restart .
+983	A spokesman for the <ORG>DOT</ORG> told <ORG>Reuters</ORG> " We have had talks towards concluding a new air service agreement which would produce liberalisation ...
+984	useful progress was made on a number of issues , but not all .
+985	No date has been set for further talks . "
+986	<ORG>Tambang Timah</ORG> at $ 15.575 in <LOC>London</LOC> .
+987	<LOC>LONDON</LOC> 1996-12-07
+988	<ORG>PT Tambang Timah</ORG> closed at $ 15.575 per GDR in <LOC>London</LOC> on Friday .
+989	It recorded the day 's low of $ 15.475 and the day 's high of $ 15.725 .
+990	It closed at $ 15.80 on Thursday .
+991	One Global Depository Receipt represents 10 common shares .
+992	-- <LOC>Jakarta</LOC> newsroom +6221 384-6364
+993	<ORG>Telkom</ORG> at $ 35 in <LOC>London</LOC> .
+994	<LOC>LONDON</LOC> 1996-12-07
+995	<ORG>PT Telekomunikasi Indonesia</ORG> ( <ORG>Telkom</ORG> ) closed at $ 35 in <LOC>London</LOC> on Friday .
+996	It recorded the day 's low of $ 34.475 and the day 's high of $ 35.375 .
+997	Its previous close on Thursday as $ 35.63 .
+998	One ADS represents 20 ordinary shares -- <LOC>Jakarta</LOC> newsroom +6221 384-6364 .
+999	Woman charged over <LOC>N. Ireland</LOC> arms find .
+1000	<LOC>BELFAST</LOC> 1996-12-06
+1001	A woman was charged on Friday with terrorist offences after three <ORG>Irish Republican Army</ORG> mortar bombs were found in a <LOC>Belfast</LOC> house , police said .
+1002	Police said the bombs were found hidden with incendiaries and ammunition that were blocked up behind a kitchen wall .
+1003	The 35-year-old woman was charged with possession of explosives with intent to endanger life and making a house available for the purpose of terrorism , police said .
+1004	She will appear in court on Saturday .
+1005	Her name was not released .
+1006	Security forces said the bombs may have been intended for use in a pre-Christmas bombing campaign by the guerrilla group that is battling to oust <LOC>Britain</LOC> from <LOC>Northern Ireland</LOC> .
+1007	<LOC>Britain</LOC> sets conditions to clear <ORG>American</ORG> alliance .
+1008	<PER>Edna Fernandes</PER>
+1009	<LOC>LONDON</LOC> 1996-12-06
+1010	The <MISC>British</MISC> government warned Friday that it would refer the proposed trans-Atlantic alliance between <ORG>British Airways Plc</ORG> and <ORG>American Airlines</ORG> to <LOC>Britain</LOC> 's <ORG>Monopolies and Mergers Commission</ORG> unless the carriers complied with a number of conditions .
+1011	Trade and Industry Secretary <PER>Ian Lang</PER> added that even if the conditions were met by both airlines , final clearance would hinge on an open skies deal between <LOC>Britain</LOC> and the <LOC>United States</LOC> to liberalise trans-Atlantic air traffic , which would create greater competition on the routes .
+1012	<PER>Lang</PER> said he supported conditions proposed by <LOC>Britain</LOC> 's <ORG>Office of Fair Trading</ORG> , which was asked to examine the case last month .
+1013	" I agree ... that without suitable undertakings the alliance would be likely to lead to a significant loss of actual and potential passengers , on those routes where <ORG>BA</ORG> and <ORG>AA</ORG> currently compete and for all passengers on the trans-Atlantic market route between the <LOC>UK</LOC> and <LOC>U.S.</LOC> , " he said .
+1014	His comments came just minutes after the latest set of open skies talks ended in <LOC>London</LOC> with no deal signed .
+1015	Industry sources said there was no new date for fresh talks and blamed the deadlock on uncertainty over whether the <ORG>British Airways-American</ORG> deal would be cleared .
+1016	The conditions for clearance of the alliance were that <ORG>British Airways</ORG> and <ORG>American</ORG> drop 168 slots at <LOC>London Heathrow</LOC> airport , the busiest in <LOC>Europe</LOC> .
+1017	<ORG>American</ORG> 's parent , <ORG>AMR Corp.</ORG> , said it did not view the terms as a " deal breaker . "
+1018	However , it called the conditions " more severe " than those imposed by other regulatory authorities on similar airline alliances .
+1019	<ORG>British Airways</ORG> 's initial response was that " unconditional divestiture of slots is unprecedented and if done it must be on the basis of fair market value . "
+1020	It added that it would be " prepared to take reasonable steps to assist the introduction of additional competition . "
+1021	The government also wants <ORG>British Airways</ORG> to drop a clause in its agreement with <ORG>USAir</ORG> that bars it from competing on trans-Atlantic routes , and said both <ORG>British Airways</ORG> and <ORG>American</ORG> should be prepared to reduce services on the <LOC>London</LOC> to <LOC>Dallas-Fort Worth</LOC> route in the event that a new entrant wishes to enter .
+1022	It also suggested losing some slots on the <LOC>London-to-Boston</LOC> route .
+1023	The <ORG>Office of Fair Trade</ORG> called for <ORG>British Airways</ORG> / <ORG>American</ORG> to allow third-party access to their joint frequent flyer programme where the applicant does not have access to an equivalent programme .
+1024	<PER>Lang</PER> said responses should be made to the <ORG>Office of Fair Trading</ORG> by Jan. 10 , 1997 .
+1025	<MISC>Med</MISC> oil products mostly lower as <ORG>Elf</ORG> strike ends .
+1026	<LOC>LONDON</LOC> 1996-12-06
+1027	<MISC>Mediterranean</MISC> oil products were steady to mostly lower on Friday after <ORG>Elf</ORG> refinery workers voted to end their nine-day strike .
+1028	Gas oil erased Thursday 's gains , plunging $ 5.50 a tonne in line with the screen .
+1029	Volume was very thin and market remained long , with premiums down $ 1 at about high cif quotes +$0.50 basis <LOC>Genoa</LOC> . "
+1030	The sharp moves on the screen make everyone nervous , " a trader said .
+1031	Trades were discussed in 0.2 , 0.5 and one percent heating oil into <LOC>Syria</LOC> and <LOC>Lebanon</LOC> and there were fresh inquiries from <LOC>France</LOC> and <LOC>Spain</LOC> for low sulphur diesel .
+1032	Interest remains focussed on a tender by <LOC>India</LOC> for a second purchase of high speed diesel for January delivery .
+1033	Fuel oil lost ground sharply with weaker crude , but also suffered from some pricing pressure .
+1034	High sulphur cracked fuel lost about $ 3 to $ 109-111 fob <LOC>Med</LOC> with several cargoes threatening to overhang the market .
+1035	The chance of material heading north , talked earlier this week , may be in jeopardy now since <MISC>American</MISC> fuel oil is expected to head transatlantic following outages at two coking units in the <LOC>U.S</LOC> .
+1036	Up to 165,000 tonnes of fuel will have to find a new home and with the arbitrage from the <LOC>U.S.</LOC> to <LOC>Europe</LOC> open <LOC>Rotterdam</LOC> is a prime candidate .
+1037	Low sulphur prices were lower with cif <LOC>Med</LOC> pegged in the mid to low $ 140s .
+1038	Gasoline prices fell after striking <ORG>Elf</ORG> refinery workers voted to go back to work , traders said .
+1039	But an open arbitrage to the <LOC>U.S.</LOC> and tight <MISC>Italian</MISC> supplies after <ORG>Elf</ORG> scooped up <LOC>Med</LOC> material over the last week , continued to underpin prices into next week .
+1040	New meningitis scare hits <LOC>Britain</LOC> .
+1041	<LOC>LONDON</LOC> 1996-12-06
+1042	A boy has died from meningitis and a girl from the same school has contracted the disease in the second such scare to hit <LOC>Britain</LOC> in as many weeks , health authorities said on Friday .
+1043	The 16-year-old who attended <ORG>Sale Grammar School</ORG> in the northern <LOC>England</LOC> city of <LOC>Manchester</LOC> died less than a day after becoming ill .
+1044	The 15-year-old girl is also suffering from the disease and hospital officials described her condition as serious .
+1045	" At the moment there is no evidence the two cases are linked .
+1046	However , we are assuming they are as a precaution for the time being , " a spokeswoman said .
+1047	The more than 1,260 students at the school are being given antibiotics as a precaution .
+1048	<LOC>Wales</LOC> grappled with its own cluster of meningitis cases on a university campus in <LOC>Cardiff</LOC> .
+1049	At least two people have died and hundreds have been vaccinated in an effort to contain the virus .
+1050	In <LOC>Scotland</LOC> , eight people have died and hundreds more are fighting a widespread food-poisoning outbreak .
+1051	A health authority spokeswoman said 78 people suspected of having the disease , including 64 confirmed cases , were still being treated .
+1052	Three were listed in poor condition .
+1053	More than 290 people have reported symptoms in <LOC>Lanarkshire</LOC> county , the worst-hit area , since the outbreak first came to light after people ate tainted meat pies at a pensioners ' lunch .
+1054	<PER>Major</PER> 's office-Conservatives still have majority .
+1055	<LOC>LONDON</LOC> 1996-12-06
+1056	<MISC>British</MISC> Prime Minister <PER>John Major</PER> 's office said on Friday that rebel <MISC>Conservative</MISC> MP Sir <PER>John Gorst</PER> had not " resigned the whip " ( quit the parliamentary party ) and the government still had a majority in the 651-seat parliament .
+1057	" He ( <PER>Gorst</PER> ) isreserving the right not to cooperate , but he has not resigned the whip .
+1058	The government still has a majority , " a spokesman from <PER>Major</PER> 's office in <LOC>Downing Street</LOC> said .
+1059	<PER>Gorst</PER> 's office said later the MP would not feel himself obliged to vote with the government .
+1060	He said at one point during a press conference : " I have seen my whip ( party manager ) for next week which , of course , does n't mean very much to me now . "
+1061	Before <PER>Gorst</PER> 's statement , <PER>Major</PER> had a one-seat majority in the 651-seat <ORG>House of Commons</ORG> lower house of parliament .
+1062	In his formal statement , <PER>Gorst</PER> said : " I am today withdrawing my cooperation from the government and shall not treat the " whip ' as either a summons to attend the <ORG>House of Commons</ORG> or as placing me under any obligation to vote as advised . "
+1063	<PER>Gorst</PER> resigned over a hospital closure in his constituency .
+1064	<ORG>Electronic Data</ORG> bags flight data contract .
+1065	<LOC>LONDON</LOC> 1996-12-06
+1066	Information technology firm <ORG>Electronic Data Systems</ORG> said on Friday it had bagged a contract for the first air traffic control project being funded under the <MISC>Private Finance Initiative</MISC> .
+1067	In a statement , <ORG>EDS</ORG> said the contract would be in the region of 50 million stg .
+1068	The contract involved upgrading the flight data processing system at the <LOC>Oceanic Control Centre</LOC> in <LOC>Prestwick</LOC> in south west <LOC>Scotland</LOC> for <ORG>National Air Traffic Services Ltd</ORG> ( <ORG>NATS</ORG> ) , subsidiary of the <ORG>Civil Aviation Authority</ORG> .
+1069	The system is responsible for the control of aircraft flying transatlantic routes from <LOC>Europe</LOC> and <LOC>North America</LOC> .
+1070	The system , which would use satellite technology , is scheduled to enter service in 2000 .
+1071	-- <LOC>London</LOC> Newsroom +44-171-542 7717
+1072	<ORG>RTRS</ORG> - Cricket - Play restarts in <LOC>Australia-West Indies</LOC> match .
+1073	<LOC>MELBOURNE</LOC> 1996-12-06
+1074	Play restarted in the first <MISC>World Series</MISC> limited overs match between <LOC>West Indies</LOC> and <LOC>Australia</LOC> after a rain delay of 50 minutes on Friday .
+1075	<LOC>West Indies</LOC> resumed their innings on 53 for two with opener <PER>Sherwin Campbell</PER> on 25 and <PER>Shivnarine Chanderpaul</PER> 10 .
+1076	Rain earlier delayed the start of play by 30 minutes .
+1077	-- <LOC>Sydney</LOC> Newsroom 61-2 9373-1800
+1078	Cricket - <LOC>Pakistan</LOC> beat <LOC>New Zealand</LOC> by 46 runs .
+1079	<LOC>SIALKOT</LOC> , <LOC>Pakistan</LOC> 1996-12-06
+1080	<LOC>Pakistan</LOC> beat <LOC>New Zealand</LOC> by 46 runs on Friday to take an unbeatable 2-0 lead in the three-match one-day series .
+1081	Scores : <LOC>Pakistan</LOC> 277-9 , <LOC>New Zealand</LOC> 231
+1082	<ORG>Manitoba Pork</ORG> forward contract PM prices - Dec 6 .
+1083	<LOC>WINNIPEG</LOC> 1996-12-06
+1084	<ORG>Manitoba Pork</ORG> closing forward contract prices in <MISC>Canadian</MISC> dollars per hundred lbs ( Cwt ) for Dec 6 including minimum guaranteed price --
+1085	CONTRACT PREVIOUS CLOSE PM CLOSE PM CLOSING RANGE
+1086	DATE PM CLOSE FIXED MINIMUM AT 1230 CST
+1087	Feb 97 79.94 79.67 75.55 77.01-81.80
+1088	Mar 97 76.37 76.12 72.02 73.47-78.24
+1089	Apr 97 74.13 74.69 70.59 72.04-76.81
+1090	May 97 76.51 77.07 72.97 74.42-79.19
+1091	Jun 97 77.53 77.24 73.17 74.62-79.35
+1092	Jul 97 74.45 74.01 69.95 71.39-76.12
+1093	Aug 97 72.41 72.07 68.01 69.45-74.18
+1094	Sep 97 69.18 69.24 65.17 66.61-71.34
+1095	Oct 97 68.00 68.05 63.98 65.43-70.16
+1096	Nov 97 68.00 68.05 63.98 65.43-70.16
+1097	Note : <MISC>Manitoba Government Price Index</MISC> ( C$ per cwt ) -
+1098	Dec 4 87.16
+1099	<LOC>Manitoba</LOC> 's Hog Price Range : 84.00-86.00 per cwt
+1100	<LOC>CAN</LOC> / <LOC>U.S.</LOC> DOLLAR EXCHANGE RATE : 1.3570
+1101	Source : <ORG>Manitoba Pork</ORG> .
+1102	( ( <LOC>Winnipeg</LOC> bureau 204-947-3548 ) )
+1103	<MISC>Canadian</MISC> <LOC>West Coast</LOC> Vessel Loadings - <ORG>CWB</ORG> .
+1104	<LOC>WINNIPEG</LOC> 1996-12-06
+1105	The <ORG>Canadian Wheat Board</ORG> reported six ships loading , 10 waiting and four due at the <MISC>Canadian</MISC> <LOC>West Coast</LOC> , as of Friday .
+1106	The longest wait to load on the <LOC>West Coast</LOC> was 13 days .
+1107	Two ship loaded in <LOC>Thunder Bay</LOC> , one waited and seven were due .
+1108	Two ships loaded on the <LOC>East Coast</LOC> , three waited to load , six were due .
+1109	Port Loading Waiting
+1110	<LOC>Vancouver</LOC> 5 7
+1111	<LOC>Prince Rupert</LOC> 1 3
+1112	( ( <PER>Gilbert Le Gras</PER> 204 947 3548 ) )
+1113	<LOC>New York</LOC> timecharter fixtures - Dec 6 .
+1114	<LOC>NEW YORK</LOC> 1996-12-06
+1115	No new fixtures reported from <LOC>New York</LOC> .
+1116	-- <LOC>New York</LOC> Commodities Desk +1 212 859 1640
+1117	<LOC>New York</LOC> coal / ore / scrap fixtures - Dec 6 .
+1118	<LOC>NEW YORK</LOC> 1996-12-06
+1119	ORE - <MISC>Maritime Queen</MISC> 70,000 tonnes <LOC>Dampier</LOC> / <LOC>Kaohsiung</LOC> 20-30/12 $ 5.25 fio 35,000 / 30,000 <ORG>China Steel</ORG> .
+1120	-- <LOC>New York</LOC> Commodities Desk +1 212 859 1640
+1121	Clean tankers fixtures and enquiries - 2321 GMT .
+1122	<LOC>NEW YORK</LOC> 1996-12-06
+1123	FIXTURES -
+1124	<LOC>WESTERN HEMISPHERE</LOC> -
+1125	<MISC>Danila</MISC> 28.5 16/12 <LOC>Caribs</LOC> / up W224 <ORG>Mobil</ORG> .
+1126	-- <LOC>New York</LOC> Commodities Desk , 212-859-1640
+1127	Dirty tanker fixtures and enquiries - 2317 GMT .
+1128	<LOC>NEW YORK</LOC> 1996-12-06
+1129	<LOC>MIDEAST</LOC> / <LOC>RED SEA</LOC> -
+1130	<MISC>Thai Resource</MISC> 264 31/12 <LOC>Ras Tanura</LOC> / <LOC>Red Sea</LOC> W46.50 <ORG>Mobil</ORG> .
+1131	<LOC>MEDITERRANEAN</LOC> -
+1132	<MISC>Lula I</MISC> 85 25/12 <LOC>Sidi Kreir</LOC> / <LOC>Augusta</LOC> W100 <ORG>Exxon</ORG> .
+1133	<MISC>Spetses</MISC> 139 17/12 <LOC>Sidi Kreir</LOC> / <LOC>Augusta</LOC> W97.50 <ORG>Exxon</ORG> .
+1134	<MISC>Mesipia</MISC> 77.5 17/12 <LOC>Bajaia</LOC> / <LOC>Fos</LOC> W105 <ORG>Exxon</ORG> .
+1135	-- <LOC>New York</LOC> Commodities Desk +1 212 859 1640
+1136	<LOC>NYC</LOC> Jan refunding has its 1st <MISC>Euro</MISC> floating rate .
+1137	<LOC>NEW YORK</LOC> 1996-12-06
+1138	<LOC>New York City</LOC> on Friday said that it planned a $ 775 million refunding for January that will include its first floating rate issue of taxable debt for <MISC>European</MISC> investors .
+1139	A city official , who declined to be named , explained that <ORG>Goldman , Sachs</ORG> , which this summer was demoted to the second tier of the syndicate , proposed the floating rate issue and as a result was promoted to book runner for this offering .
+1140	By selling the floating rate debt , the city hopes to establish a benchmark , the city official said , adding that it needed a large deal to accomplish this objective .
+1141	The city in late June sold its first issue of <MISC>Euronotes</MISC> , a strategy that it says saved it $ 500,000 in interest costs , and it has been trying to build on this strategy of expanding the pool of potential investors since then .
+1142	In November , <LOC>New York City</LOC> said it became the first <LOC>U.S.</LOC> municipality to offer bonds for sale in <MISC>European</MISC> markets by competitive bidding as it listed taxable bonds on the <ORG>London Stock Exchange</ORG> .
+1143	The refunding planned for January also includes a $ 475 million tax-exempt offering .
+1144	No specific date in January has been selected for the debt sale , the official added .
+1145	-- <PER>Joan Gralla</PER> , 212-859-1654
+1146	<ORG>USDA</ORG> gross cutout hide and offal value .
+1147	<LOC>DES MOINES</LOC> 1996-12-06
+1148	The hide and offal value from a typical slaughter steer for Friday was estimated at $ 9.54 per cwt live , dn 0.05 when compared to Thursday 's value .
+1149	- <ORG>USDA</ORG>
+1150	<LOC>Wall St</LOC> speculates about <ORG>Santa Fe</ORG> savior .
+1151	<PER>Brendan Intindola</PER>
+1152	<LOC>NEW YORK</LOC> 1996-12-06
+1153	<ORG>Homestake Mining Co</ORG> tops <LOC>Wall Street</LOC> 's list as the most likely white knight buyer for <ORG>Santa Fe Pacific Gold Corp</ORG> if <ORG>Santa Fe</ORG> rejects unsolicited suitor <ORG>Newmont Mining Corp</ORG> .
+1154	<ORG>Santa Fe</ORG> is so far mum on the more than $ 2 billion stock swap takeover proposal from <ORG>Newmont</ORG> , announced Thursday .
+1155	<LOC>Wall Street</LOC> , since the bid , has speculated that any deal between <ORG>Newmont</ORG> and <ORG>Santa Fe</ORG> would be a " bear hug , " or a reluctantly negotiated agreement where the buyer is not necessarily a friendly suitor .
+1156	<ORG>Newmont</ORG> said the companies have had previous contact , though declined to detail the encounters .
+1157	Analysts predict <ORG>Santa Fe</ORG> will go to the highest bidder , and that if a rival buyer is found , <ORG>Newmont</ORG> may not be able to match its offer .
+1158	They said the <ORG>Santa Fe</ORG> deal , which includes desirable <LOC>Nevada</LOC> mining territory , would only payoff for <ORG>Newmont</ORG> longer term .
+1159	<ORG>Newmont</ORG> , in fact , will not benefit from the <ORG>Santa Fe</ORG> acquisition on an earnings basis for at least two years , which also limits its capacity to raise its offer .
+1160	Any deal , friendly or hostile , would almost assuredly be a stock swap , which is necessary to preserve the tax-free , pooling-of-interest accounting , they said .
+1161	Analysts and arbitrageurs immediately ruled out <ORG>Barrick Gold Corp</ORG> and <ORG>Bre-X Minerals Ltd</ORG> as <ORG>Santa Fe</ORG> saviors because they are locked in negotiations over their splitting <LOC>Indonesia</LOC> 's <LOC>Busang</LOC> vast gold deposit .
+1162	<ORG>Placer Dome Inc</ORG> too was considered unlikley because it is focusing on geographic expansion in areas that do match <ORG>Santa Fe</ORG> 's <LOC>Nevada</LOC> , <LOC>South America</LOC> and <LOC>Central Asia</LOC> presence , they said .
+1163	A <ORG>Homestake</ORG> spokesman was not immediately available to comment on speculation that it tops the list .
+1164	<ORG>Homestake</ORG> , based in <LOC>San Francisco</LOC> , operates gold mines in the <LOC>United States</LOC> , <LOC>Australia</LOC> , <LOC>Chile</LOC> and <LOC>Canada</LOC> .
+1165	Earnings in 1995 were $ 0.22 per share , or $ 30.3 million , on revenues of $ 746.3 million .
+1166	<ORG>Santa Fe</ORG> is headquartered <LOC>Albuquerque</LOC> , <LOC>N.M.</LOC> and reported 1995 earnings of $ 0.30 per share , or $ 40 million , on revenues of $ 350 million .
+1167	<ORG>Santa Fe</ORG> has mining and exploration operations in <LOC>Nevada</LOC> , <LOC>California</LOC> , <LOC>Montana</LOC> , <LOC>Canada</LOC> , <LOC>Brazil</LOC> , <LOC>Australia</LOC> , <LOC>Chile</LOC> , <LOC>Kazakstan</LOC> , <LOC>Mexico</LOC> and <LOC>Ghana</LOC> .
+1168	<ORG>PaineWebber</ORG> analyst <PER>Marc Cohen</PER> said he lowered his rating on <ORG>Newmont</ORG> to neutral from attractive today because if <ORG>Newmont</ORG> merged with <ORG>Santa Fe</ORG> , investors would have to wait until the second half of 1998 to realize earnings accretion .
+1169	" I think <ORG>Homestake</ORG> could come in as a white knight , but how much is someone willing to come in above the <ORG>Newmont</ORG> number .
+1170	One would have to outbid by at least 15 percent , but there is going to be a ( <ORG>Santa Fe</ORG> ) deal with someone , " he said .
+1171	" Longer term , two to three years out , ( a <ORG>Newmont-Santa Fe</ORG> deal ) is positive , it does all the right things .
+1172	But in the near-term it is , at worst , neutral , " the analyst added .
+1173	<ORG>Newmont</ORG> proposed to <ORG>Santa Fe</ORG> a stock-swap merger at a ratio of 0.33 <ORG>Newmont</ORG> shares for each <ORG>Santa Fe</ORG> shares .
+1174	In Friday <ORG>New York Stock Exchange</ORG> trade , <ORG>Newmonth</ORG> was off 1/2 to 46-5/8 while <ORG>Santa Fe</ORG> added 1/4 to 15-1/8 .
+1175	" <ORG>Newmont</ORG> said it wants to discuss a friendly deal with <ORG>Santa Fe</ORG> , which is almost always a euphemism for ' We have more money in our pocket , ' " said an arb , referring to a possible sweetened bid from <ORG>Newmont</ORG> .
+1176	Two other arbs called <ORG>Newmont</ORG> 's move a " a 32 cent bid " because there is no formal tender offer , only the proposal letter " mailed " to <ORG>Santa Fe</ORG> 's board .
+1177	-- <LOC>Wall Street</LOC> Desk , 212-859-1734 .
+1178	<ORG>Russ Berrie</ORG> president to retire in July .
+1179	<LOC>OAKLAND</LOC> , <LOC>N.J.</LOC> 1996-12-06
+1180	<ORG>Russ Berrie and Co Inc</ORG> said on Friday that <PER>A. Curts Cooke</PER> will retire as president and chief operating officer effective July 1 , 1997 .
+1181	<PER>Cooke</PER> will provide consulting services to the company through July 1 , 1998 , and will continue to serve as a director , the toy and gift maker said .
+1182	<LOC>Zimbabwe</LOC> executes convicted murderer .
+1183	<LOC>HARARE</LOC> 1996-12-06
+1184	<LOC>Zimbabwe</LOC> hanged a convicted murderer on Friday , bringing to eight the number of executions carried out in the past year .
+1185	A statement said <PER>Piniel Sindiso Ncube</PER> was hanged at dawn .
+1186	President <PER>Robert Mugabe</PER> 's government has resisted pressure from local and international human rights groups to abolish the death sentence .
+1187	Multinational commander going back to east <LOC>Zaire</LOC> .
+1188	<PER>Jonathan Wright</PER>
+1189	<LOC>NAIROBI</LOC> 1996-12-06
+1190	The <MISC>Canadian</MISC> general in charge of a multinational force for eastern <LOC>Zaire</LOC> said on Friday he was going back to <LOC>Zaire</LOC> for more information about the plight of about 165,000 <MISC>Rwandan</MISC> refugees adrift in the countryside .
+1191	Lieutenant-General <PER>Maurice Baril</PER> told a news conference in <LOC>Nairobi</LOC> his main concern was for a large group of about 150,000 refugees living off the land in a valley about 65 km ( 40 miles ) west of the eastern city of <LOC>Goma</LOC> .
+1192	If he decided it was necessary and safe for the aircrew , he would not hesitate to order airdrops of food for the refugees , even against the wishes of the government in <LOC>Kinshasa</LOC> and the <MISC>Zairean</MISC> rebels who control much of eastern <LOC>Zaire</LOC> , he said .
+1193	" Tomorrow I 'm going into <LOC>Rwanda</LOC> and my intention is to go across into eastern <LOC>Zaire</LOC> and try to find out for the second time what the situation is on the ground , " he said .
+1194	General <PER>Baril</PER> saw rebel leader <PER>Laurent Kabila</PER> in <LOC>Goma</LOC> last week but the rebels told him the crisis was over because most of the <MISC>Rwandan</MISC> refugees have already gone home .
+1195	The rebels do not want the multinational force to deploy on the ground , for fear it might help the <MISC>Zairean</MISC> army regain control of the area .
+1196	<LOC>Kinshasa</LOC> opposes airdrops , apparently because the food could fall into the hands of the rebels and their local supporters .
+1197	<MISC>Canadian</MISC> Defence Minister <PER>Doug Young</PER> said on Thursday that the multinational force would probably not have to make food airdrops or intervene militarily in any major way .
+1198	" It does n't look as though they ( airdrops ) are going to be required in any significant way because the NGOs ( non-governmental organisations ) are in that area on the border between <LOC>Zaire</LOC> and <LOC>Rwanda</LOC> , " <PER>Young</PER> told reporters .
+1199	But General <PER>Baril</PER> said it would be premature to rule out any course of action until he had more information .
+1200	" We hope that if the front moves forward or stabilises then we will have access ( to the large group of refugees ) with reconnaissance or humanitarian agencies .
+1201	" If they ca n't move because they are too weak , then we will probably consider very seriously using air delivery means ( airdrops ) ...It 's complex , it 's dangerous for the air crew that fly in there and it will have to be absolutely necessary .
+1202	If it is necessary , I wo n't hesitate to use it , " he said .
+1203	Asked if he would disregard the objections of the <MISC>Zairean</MISC> government , he said : " It would have to be in the last resort .
+1204	It would have to mean that tens of thousands of lives are in danger .
+1205	Do you think that I would have a conscience problem doing it or not at that time ?
+1206	And my mandate is also under <MISC>Chapter Seven</MISC> to operate in eastern <LOC>Zaire</LOC> . "
+1207	Under <MISC>Chapter Seven</MISC> of the <ORG>U.N.</ORG> charter , the <ORG>Security Council</ORG> has wide powers to preserve peace and security .
+1208	" I know their ( the <MISC>Zairean</MISC> government 's ) position and I know it 's very delicate and we are very sensitive to their position also , " the general added .
+1209	He denied that his contacts , criticised by <LOC>Kinshasa</LOC> , with the <MISC>Zairean</MISC> rebels amounted to negotiations .
+1210	" I do n't negotiate , " he said . "
+1211	I coordinate with those who are holding ground and that 's a wise thing to do .
+1212	When we do n't know where the front is , we do n't know what the risk is . "
+1213	<PER>Baril</PER> said that apart from the group of 150,000 , <LOC>U.S.</LOC> and <MISC>British</MISC> reconnaissance plans had tracked two much smaller groups of refugees -- one of up to 1,000 north of the town of <LOC>Masisi</LOC> and one of up to 8,000 on the road from <LOC>Bukavu</LOC> west to <LOC>Kindu</LOC> .
+1214	The <LOC>Kisangani</LOC> office of the medical charity <ORG>Medecins sans Frontieres</ORG> said on Friday that more than 100,000 refugees were trekking northwest from the <LOC>Goma-Bukavu</LOC> area and many of them were now in the town of <LOC>Walikale</LOC> .
+1215	The general did not mention these refugees , who are on the outer limit of the strip the planes have been checking .

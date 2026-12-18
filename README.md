@@ -28,6 +28,7 @@ Các lab được đánh số theo chủ đề: `Lab<chủ đề>.<thứ tự>-<
 | 2.3 | `Lab2.3-Extraction-NER-CoNLL2003-BERT-Inference.ipynb` | Dùng mô hình NER đã huấn luyện để dự đoán | CoNLL-2003 |
 | 2.4 | `Lab2.4-Extraction-QA-SQuAD-BERT.ipynb` | Fine-tune DistilBERT cho hỏi đáp trích xuất | SQuAD |
 | 2.5 | `Lab2.5-Extraction-StructuredOutput-LLM.ipynb` | Rút trích thông tin với structured output của LLM | – |
+| 2.6 | `Lab2.6-Extraction-NER-CoNLL2003-LLM-Qwen.ipynb` | NER zero-shot với LLM Qwen (server FIT): prompt, đổi đầu ra có thẻ về nhãn BIO | CoNLL-2003 |
 
 ### 3. LLM – dùng LLM qua API
 
@@ -44,12 +45,14 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 ├── Lab*.ipynb              # các bài lab (mở và chạy từ thư mục gốc)
 ├── data/                   # dữ liệu: trec/, imdb/, conll2003/
 ├── output/                 # mô hình và checkpoint sau khi huấn luyện (không commit)
-├── results/                # bảng so sánh các mô hình (TREC, NER); trec_predictions/ = file dự đoán TREC
+├── results/                # bảng so sánh các mô hình (TREC, NER); trec_predictions/, ner_predictions/ = file dự đoán
 ├── scripts/
 │   ├── eval_trec.py            # chạy lại inference của mọi mô hình TREC, cập nhật results/
-│   ├── eval_ner.py             # so sánh các mô hình NER (CRF, DistilBERT, bert-base-NER) trên CoNLL-2003
+│   ├── eval_ner.py             # so sánh các mô hình NER (CRF, BERT, LLM) trên CoNLL-2003
+│   ├── predict_ner_llm.py      # NER zero-shot bằng LLM (Qwen qua FIT API), lưu vào results/ner_predictions/
+│   ├── ner_prompt.txt          # prompt NER dùng chung cho các LLM
 │   └── check_version.py        # ghi phiên bản thư viện đang cài vào requirements.txt
-├── opus/                   # dự đoán zero-shot của Claude Opus trên TREC
+├── opus/                   # dự đoán zero-shot của Claude Opus trên TREC và NER (ner_testb/)
 ├── jev-demo/               # trang web demo cho TypeSafe jev (Flask)
 ├── legacy/                 # bản notebook cũ, giữ lại để tham khảo
 ├── logs/                   # log gọi API (không commit)
@@ -71,7 +74,7 @@ Cell đầu của mỗi notebook nạp cấu hình từ `.env` (proxy, khoá API
 ## Kết quả
 
 - So sánh các mô hình phân loại câu hỏi TREC: [`results/summary_trec_coarse.md`](results/summary_trec_coarse.md). Tạo lại bằng `python scripts/eval_trec.py`.
-- So sánh các mô hình NER trên CoNLL-2003 (CRF, DistilBERT tự fine-tune, `dslim/bert-base-NER`): [`results/summary_ner_conll2003.md`](results/summary_ner_conll2003.md). Tạo lại bằng `python scripts/eval_ner.py --save`, sau khi đã chạy Lab 2.1 và Lab 2.2 để có mô hình trong `output/`.
+- So sánh các mô hình NER trên CoNLL-2003 (CRF, DistilBERT tự fine-tune, `dslim/bert-base-NER`, Claude Opus và Qwen zero-shot): [`results/summary_ner_conll2003.md`](results/summary_ner_conll2003.md). Tạo lại bằng `python scripts/eval_ner.py --save`, sau khi đã chạy Lab 2.1 và Lab 2.2 để có mô hình trong `output/`.
 - Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`.
 
 ## Ghi chú

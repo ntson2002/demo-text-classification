@@ -1,0 +1,429 @@
+2771	SOCCER - LEADING <MISC>SCOTTISH</MISC> PREMIER DIVISION SCORERS .
+2772	<LOC>GLASGOW</LOC> 1996-12-07
+2773	Leading goalscorers in the
+2774	<MISC>Scottish</MISC> premier division after Saturday 's matches :
+2775	10 - <PER>Billy Dodds</PER> ( <ORG>Aberdeen</ORG> ) , <PER>Pierre Van Hooydonk</PER> ( <ORG>Celtic</ORG> )
+2776	9 - <PER>Paul Gascoigne</PER> ( <ORG>Rangers</ORG> )
+2777	7 - <PER>Paul Wright</PER> ( <ORG>Kilmarnock</ORG> ) , <PER>Ally McCoist</PER> ( <ORG>Rangers</ORG> )
+2778	6 - <PER>Andreas Thom</PER> ( <ORG>Celtic</ORG> ) , <PER>Dean Windass</PER> ( <ORG>Aberdeen</ORG> ) ,
+2779	<PER>Brian Laudrup</PER> ( <ORG>Rangers</ORG> ) , <PER>Darren Jackson</PER>
+2780	( <ORG>Hibernian</ORG> )
+2781	5 - <PER>Peter van Vossen</PER> ( <ORG>Rangers</ORG> ) , <PER>Gerry Britton</PER>
+2782	( <ORG>Dunfermline</ORG> ) , <PER>Colin Cameron</PER> ( <ORG>Hearts</ORG> ) , <PER>Robert</PER>
+2783	<PER>Winters</PER> ( <ORG>Dundee United</ORG> ) , <PER>Paolo Di Canio</PER> ( <ORG>Celtic</ORG> ) .
+2784	SOCCER - LEADING <MISC>ENGLISH</MISC> GOALSCORERS .
+2785	<LOC>LONDON</LOC> 1996-12-07
+2786	Leading goalscorers in the <MISC>English</MISC>
+2787	premier league after Saturday 's matches :
+2788	13 - <PER>Ian Wright</PER> ( <ORG>Arsenal</ORG> )
+2789	9 - <PER>Fabrizio Ravanelli</PER> ( <ORG>Middlesbrough</ORG> ) , <PER>Alan Shearer</PER>
+2790	( <ORG>Newcastle</ORG> )
+2791	8 - <PER>Matthew Le Tissier</PER> ( <ORG>Southampton</ORG> ) , <PER>Dwight Yorke</PER> ( <ORG>Aston</ORG>
+2792	<ORG>Villa</ORG> ) , <PER>Les Ferdinand</PER> ( <ORG>Newcastle</ORG> ) , <PER>Efan Ekoku</PER> ( <ORG>Wimbledon</ORG> ) ,
+2793	<PER>Gianluca Vialli</PER> ( <ORG>Chelsea</ORG> )
+2794	7 - <PER>Robbie Earle</PER> ( <ORG>Wimbledon</ORG> ) , <PER>Les Ferdinand</PER> ( <ORG>Newcastle</ORG> )
+2795	6 - <PER>Marcus Gayle</PER> ( <ORG>Wimbledon</ORG> ) , <PER>Gary Speed</PER> ( <ORG>Everton</ORG> ) , <PER>Chris</PER>
+2796	<PER>Sutton</PER> ( <ORG>Blackburn</ORG> )
+2797	5 - <PER>Robbie Fowler</PER> ( <ORG>Liverpool</ORG> ) , <PER>Steve McManaman</PER> ( <ORG>Liverpool</ORG> )
+2798	4 - <PER>Peter Beardsley</PER> ( <ORG>Newcastle</ORG> ) .
+2799	SOCCER - <LOC>NORTHERN IRELAND</LOC> PREMIER DIVISION RESULTS / STANDINGS .
+2800	<LOC>LONDON</LOC> 1996-12-07
+2801	Results of <LOC>Northern Ireland</LOC> premier
+2802	division matches on Saturday :
+2803	<ORG>Ards</ORG> 0 <ORG>Crusaders</ORG> 0
+2804	<ORG>Cliftonville</ORG> 1 <ORG>Portadown</ORG> 1
+2805	<ORG>Glenavon</ORG> 2 <ORG>Linfield</ORG> 1
+2806	<ORG>Glentoran</ORG> 1 <ORG>Coleraine</ORG> 0
+2807	Standings ( tabulated - played , won , drawn , lost , goals for ,
+2808	goals against , points ) :
+2809	<ORG>Coleraine</ORG> 10 7 1 2 18 11 22
+2810	<ORG>Linfield</ORG> 10 4 3 3 13 10 15
+2811	<ORG>Crusaders</ORG> 10 3 4 3 11 9 13
+2812	<ORG>Glenavon</ORG> 10 3 4 3 15 14 13
+2813	<ORG>Glentoran</ORG> 10 3 3 4 18 18 12
+2814	<ORG>Portadown</ORG> 9 3 3 3 11 12 12
+2815	<ORG>Ards</ORG> 10 3 2 5 12 17 11
+2816	<ORG>Cliftonville</ORG> 9 1 4 4 5 12 7
+2817	RUGBY UNION - <MISC>BRITISH</MISC> RESULTS .
+2818	<LOC>LONDON</LOC> 1996-12-07
+2819	Results of <MISC>British</MISC> rugby union
+2820	matches on Saturday :
+2821	<MISC>Pilkington Cup</MISC> fourth round
+2822	<ORG>Reading</ORG> 50 <ORG>Widnes</ORG> 3
+2823	<MISC>English</MISC> division one
+2824	<ORG>Bath</ORG> 35 <ORG>Harlequins</ORG> 20
+2825	<ORG>Gloucester</ORG> 29 <ORG>London Irish</ORG> 19
+2826	<ORG>Orrell</ORG> 22 <ORG>West Hartlepool</ORG> 15
+2827	<ORG>Wasps</ORG> 15 <ORG>Bristol</ORG> 13
+2828	<MISC>Welsh</MISC> division one
+2829	<ORG>Caerphilly</ORG> 20 <ORG>Cardiff</ORG> 34
+2830	<ORG>Llanelli</ORG> 97 <ORG>Newbridge</ORG> 10
+2831	<ORG>Newport</ORG> 45 <ORG>Dunvant</ORG> 22
+2832	<ORG>Pontypridd</ORG> 53 <ORG>Bridgend</ORG> 9
+2833	<ORG>Swansea</ORG> 49 <ORG>Neath</ORG> 10
+2834	<ORG>Treorchy</ORG> 13 <ORG>Ebbw Vale</ORG> 17
+2835	<MISC>Scottish</MISC> division one
+2836	<ORG>Boroughmuir</ORG> 31 <ORG>Watsonians</ORG> 35
+2837	SOCCER - <MISC>SCOTTISH</MISC> PREMIER DIVISION SUMMARIES .
+2838	<LOC>GLASGOW</LOC> 1996-12-07
+2839	Summaries of <MISC>Scottish</MISC> premier division matches played on Saturday :
+2840	<ORG>Dunfermline</ORG> 2 ( <PER>Millar</PER> 43 , 46 penalty ) <ORG>Aberdeen</ORG> 3 ( <PER>Miller</PER> 10 , <PER>Rowson</PER> 55 , <PER>Windass</PER> 78 ) .
+2841	Halftime 1-1 .
+2842	Attendance : 5,465
+2843	<ORG>Hearts</ORG> 0 <ORG>Raith</ORG> 0 .
+2844	10,719
+2845	<ORG>Kilmarnock</ORG> 0 <ORG>Dundee United</ORG> 2 ( <PER>Olafsson</PER> 22 , 51 ) .
+2846	0-1 .
+2847	5,812
+2848	<ORG>Motherwell</ORG> 2 ( <PER>Davies</PER> 39 , <PER>Ross</PER> 89 ) <ORG>Celtic</ORG> 1 ( <PER>Hay</PER> 83 ) .
+2849	1-0 .
+2850	11,589
+2851	<ORG>Rangers</ORG> 4 ( <PER>Ferguson</PER> 34 , <PER>McCoist</PER> 71 74 , <PER>Laudrup</PER> 83 ) <ORG>Hibernian</ORG> 3 ( <PER>Wright</PER> 21 , <PER>Jackson</PER> 41 , <PER>McGinlay</PER> 86 ) .
+2852	1-2 .
+2853	48,053 .
+2854	RUGBY UNION - RETIRING <PER>CAMPESE</PER> WEIGHS UP OPTIONS .
+2855	<LOC>LONDON</LOC> 1996-12-07
+2856	<PER>David Campese</PER> will consider offers to play club rugby in <LOC>England</LOC> but looks more likely to spend the next year chasing business opportunities in <LOC>Australia</LOC> .
+2857	The 34-year-old winger played his final game in a <MISC>Wallaby</MISC> jersey on Saturday but is currently a target for clubs eager to match <LOC>London</LOC> side <ORG>Saracens</ORG> who have already snapped up <PER>Francois Pienaar</PER> , <PER>Michael Lynagh</PER> and <PER>Philippe Sella</PER> .
+2858	" If the opportunity is there I 'd obviously think about it but the thing that holds me back is business , " said <PER>Campese</PER> .
+2859	" I 'd like to come over but there are a lot of things happening at home .
+2860	I 've also got a contract to play for <ORG>New South Wales</ORG> in the <MISC>Super 12</MISC> next year . "
+2861	Former <MISC>Wallaby</MISC> captain <PER>Nick Farr-Jones</PER> believes <PER>Campese</PER> may yet be tempted to <LOC>England</LOC> .
+2862	" I 'm sure there are a few people in <LOC>England</LOC> who 'd be delighted to have <PER>David Campese</PER> in their club 's jersey , " he said .
+2863	SOCCER - <MISC>ENGLISH PREMIER LEAGUE</MISC> SUMMARIES .
+2864	<LOC>LONDON</LOC> 1996-12-07
+2865	Summaries of <MISC>English</MISC> premier
+2866	lealgue matches on Saturday :
+2867	<ORG>Arsenal</ORG> 2 ( <PER>Adams</PER> 45 , <PER>Vieira</PER> 90 ) <ORG>Derby</ORG> 2 ( <PER>Sturridge</PER> 62 , <PER>Powell</PER>
+2868	71 ) .
+2869	Halftime 1-0 .
+2870	Attendance : 38,018
+2871	<ORG>Chelsea</ORG> 2 ( <PER>Zola</PER> 12 , <PER>Vialli</PER> 55 ) <ORG>Everton</ORG> 2 ( <PER>Branch</PER> 17 ,
+2872	<PER>Kanchelskis</PER> 28 ) .
+2873	1-2 .
+2874	28,418
+2875	<ORG>Coventry</ORG> 1 ( <PER>Whelan</PER> 60 ) <ORG>Tottenham</ORG> 2 ( <PER>Sheringham</PER> 27 , <PER>Sinton</PER> 75 ) .
+2876	0-1 .
+2877	19,675
+2878	<ORG>Leicester</ORG> 1 ( <PER>Marshall</PER> 78 ) <ORG>Blackburn</ORG> 1 ( <PER>Sutton</PER> 34 ) .
+2879	0-1 .
+2880	19,306
+2881	<ORG>Liverpool</ORG> 0 <ORG>Sheffield Wednesday</ORG> 1 ( <PER>Whittingham</PER> 22 ) .
+2882	0-1 .
+2883	39,507
+2884	<ORG>Middlesbrough</ORG> 0 <ORG>Leeds</ORG> 0 .
+2885	30,018
+2886	<ORG>Southampton</ORG> 0 <ORG>Aston Villa</ORG> 1 ( <PER>Townsend</PER> 34 ) .
+2887	0-1 .
+2888	15,232
+2889	<ORG>Sunderland</ORG> 1 ( <PER>Melville</PER> 83 ) <ORG>Wimbledon</ORG> 3 ( <PER>Ekoku</PER> 8 , 29 , <PER>Holdsworth</PER>
+2890	89 ) .
+2891	0-2 .
+2892	19,672 .
+2893	SOCCER - <MISC>SCOTTISH</MISC> LEAGUE STANDINGS .
+2894	<LOC>GLASGOW</LOC> 1996-12-07
+2895	<MISC>Scottish</MISC> league standings after
+2896	Saturday 's matches ( tabulated - played , won , drawn , lost , goals
+2897	for , goals against , points ) :
+2898	Premier division
+2899	<ORG>Rangers</ORG> 14 11 2 1 35 12 35
+2900	<ORG>Celtic</ORG> 14 8 3 3 32 15 27
+2901	<ORG>Aberdeen</ORG> 15 7 4 4 28 19 25
+2902	<ORG>Hearts</ORG> 15 5 6 4 18 19 21
+2903	<ORG>Hibernian</ORG> 15 5 3 7 16 25 18
+2904	<ORG>Dundee United</ORG> 15 4 5 6 17 17 17
+2905	<ORG>Motherwell</ORG> 15 4 5 6 17 23 17
+2906	<ORG>Dunfermline</ORG> 14 4 5 5 19 27 17
+2907	<ORG>Raith</ORG> 15 3 3 9 14 27 12
+2908	<ORG>Kilmarnock</ORG> 14 3 2 9 17 29 11
+2909	Division One
+2910	<ORG>St Johnstone</ORG> 17 12 2 3 36 8 38
+2911	<ORG>Falkirk</ORG> 17 9 2 6 18 15 29
+2912	<ORG>Airdrieonians</ORG> 16 6 8 2 26 16 26
+2913	<ORG>Dundee</ORG> 16 7 5 4 12 8 26
+2914	<ORG>Partick</ORG> 16 6 6 4 23 16 24
+2915	<ORG>St Mirren</ORG> 16 7 2 7 22 21 23
+2916	<ORG>Greenock Morton</ORG> 16 6 4 6 17 16 22
+2917	<ORG>Clydebank</ORG> 16 4 2 10 11 25 14
+2918	<ORG>Stirling</ORG> 16 3 3 10 18 33 12
+2919	<ORG>East Fife</ORG> 14 1 4 9 10 35 7
+2920	Division Two
+2921	<ORG>Ayr</ORG> 16 11 2 3 30 18 35
+2922	<ORG>Livingston</ORG> 16 10 4 2 27 13 34
+2923	<ORG>Hamilton</ORG> 15 9 4 2 31 11 31
+2924	<ORG>Clyde</ORG> 15 6 4 5 21 20 22
+2925	<ORG>Queen of South</ORG> 16 6 4 6 24 27 22
+2926	<ORG>Stenhousemuir</ORG> 15 4 5 6 18 12 17
+2927	<ORG>Stranraer</ORG> 15 5 2 8 13 21 17
+2928	<ORG>Dumbarton</ORG> 16 4 4 8 18 29 16
+2929	<ORG>Brechin</ORG> 16 3 6 7 14 20 15
+2930	<ORG>Berwick</ORG> 16 1 3 12 16 41 6
+2931	Division Three
+2932	<ORG>Montrose</ORG> 17 9 3 5 30 25 30
+2933	<ORG>Inverness Thistle</ORG> 16 8 5 3 28 20 29
+2934	<ORG>Ross County</ORG> 17 8 3 6 27 23 27
+2935	<ORG>Alloa</ORG> 16 7 4 5 24 21 25
+2936	<ORG>Cowdenbeath</ORG> 15 7 3 5 22 16 24
+2937	<ORG>Albion</ORG> 16 6 6 4 21 17 24
+2938	<ORG>Forfar</ORG> 15 6 4 5 26 24 22
+2939	<ORG>Queen 's Park</ORG> 16 3 5 8 20 30 14
+2940	<ORG>Arbroath</ORG> 16 2 6 8 12 23 12
+2941	<ORG>East Stirling</ORG> 16 2 5 9 14 25 11
+2942	SOCCER - <MISC>ENGLISH</MISC> LEAGUE STANDINGS .
+2943	<LOC>LONDON</LOC> 1996-12-07
+2944	Standings in <MISC>English</MISC> league soccer
+2945	after Saturday 's matches ( tabulated - played , won , drawn , lost ,
+2946	goals for , goals against , points ) :
+2947	Premier league
+2948	<ORG>Arsenal</ORG> 17 10 5 2 34 16 35
+2949	<ORG>Wimbledon</ORG> 16 9 4 3 29 17 31
+2950	<ORG>Liverpool</ORG> 16 9 4 3 26 14 31
+2951	<ORG>Aston Villa</ORG> 17 9 3 5 22 15 30
+2952	<ORG>Newcastle</ORG> 15 9 2 4 26 17 29
+2953	<ORG>Manchester United</ORG> 15 7 5 3 29 22 26
+2954	<ORG>Chelsea</ORG> 16 6 7 3 25 23 25
+2955	<ORG>Everton</ORG> 16 6 6 4 25 20 24
+2956	<ORG>Sheffield Wednesday</ORG> 16 6 6 4 17 18 24
+2957	<ORG>Tottenham</ORG> 16 7 2 7 17 17 23
+2958	<ORG>Derby</ORG> 16 5 7 4 19 19 22
+2959	<ORG>Leicester</ORG> 17 6 3 8 17 22 21
+2960	<ORG>Leeds</ORG> 16 6 2 8 15 20 20
+2961	<ORG>Sunderland</ORG> 16 4 5 7 14 21 17
+2962	<ORG>West Ham</ORG> 16 4 5 7 13 20 17
+2963	<ORG>Middlesbrough</ORG> 17 3 6 8 20 28 15
+2964	<ORG>Blackburn</ORG> 16 2 7 7 16 21 13
+2965	<ORG>Southampton</ORG> 17 3 4 10 24 32 13
+2966	<ORG>Coventry</ORG> 16 1 7 8 10 23 10
+2967	<ORG>Nottingham Forest</ORG> 15 1 6 8 12 25 9
+2968	Division One
+2969	<ORG>Bolton</ORG> 21 11 8 2 43 28 41
+2970	<ORG>Sheffield United</ORG> 21 11 6 4 38 20 39
+2971	<ORG>Barnsley</ORG> 21 10 8 3 38 26 38
+2972	<ORG>Crystal Palace</ORG> 21 9 8 4 46 22 35
+2973	<ORG>Wolverhampton</ORG> 21 9 6 6 29 21 33
+2974	<ORG>Tranmere</ORG> 22 9 5 8 31 26 32
+2975	<ORG>Norwich</ORG> 20 9 5 6 27 21 32
+2976	<ORG>Birmingham</ORG> 22 8 8 6 23 21 32
+2977	<ORG>Oxford</ORG> 22 8 6 8 27 21 30
+2978	<ORG>Stoke</ORG> 20 8 6 6 27 30 30
+2979	<ORG>Swindon</ORG> 22 9 2 11 32 28 29
+2980	<ORG>Charlton</ORG> 21 9 2 10 23 29 29
+2981	<ORG>Huddersfield</ORG> 22 7 7 8 25 28 28
+2982	<ORG>Queens Park Rangers</ORG> 22 7 7 8 25 28 28
+2983	<ORG>Port Vale</ORG> 22 6 10 6 19 22 28
+2984	<ORG>Ipswich</ORG> 22 6 8 8 27 32 26
+2985	<ORG>Manchester City</ORG> 22 8 2 12 26 35 26
+2986	<ORG>Portsmouth</ORG> 22 7 5 10 25 29 26
+2987	<ORG>Reading</ORG> 22 7 5 10 25 33 26
+2988	<ORG>West Bromwich</ORG> 20 5 9 6 26 31 24
+2989	<ORG>Southend</ORG> 22 5 9 8 23 36 24
+2990	<ORG>Grimsby</ORG> 22 5 6 11 24 41 21
+2991	<ORG>Bradford</ORG> 22 5 6 11 21 37 21
+2992	<ORG>Oldham</ORG> 22 4 8 10 23 28 20
+2993	Division Two
+2994	<ORG>Brentford</ORG> 22 11 7 4 35 23 40
+2995	<ORG>Millwall</ORG> 22 11 7 4 32 22 40
+2996	<ORG>Bury</ORG> 21 11 6 4 33 20 39
+2997	<ORG>Luton</ORG> 21 11 4 6 34 25 37
+2998	<ORG>Burnley</ORG> 22 11 4 7 30 22 37
+2999	<ORG>Chesterfield</ORG> 21 11 4 6 22 16 37
+3000	<ORG>Stockport</ORG> 22 10 6 6 29 25 36
+3001	<ORG>Watford</ORG> 21 9 9 3 24 18 36
+3002	<ORG>Wrexham</ORG> 20 9 8 3 27 22 35
+3003	<ORG>Crewe</ORG> 21 11 1 9 29 21 34
+3004	<ORG>Bristol City</ORG> 21 9 6 6 36 23 33
+3005	<ORG>Bristol Rovers</ORG> 22 7 7 8 22 23 28
+3006	<ORG>Shrewsbury</ORG> 22 7 6 9 26 33 27
+3007	<ORG>York</ORG> 21 7 5 9 23 29 26
+3008	<ORG>Blackpool</ORG> 22 5 10 7 22 24 25
+3009	<ORG>Walsall</ORG> 21 7 4 10 21 25 25
+3010	<ORG>Gillingham</ORG> 22 7 4 11 21 27 25
+3011	<ORG>Preston</ORG> 22 7 4 11 21 27 25
+3012	<ORG>Bournemouth</ORG> 22 7 4 11 20 27 25
+3013	<ORG>Plymouth</ORG> 22 5 8 9 24 31 23
+3014	<ORG>Peterborough</ORG> 22 4 8 10 32 41 20
+3015	<ORG>Notts County</ORG> 21 5 5 11 15 23 20
+3016	<ORG>Wycombe</ORG> 22 4 5 13 17 33 17
+3017	<ORG>Rotherham</ORG> 21 3 6 12 18 33 15
+3018	Division Three
+3019	<ORG>Fulham</ORG> 22 15 3 4 36 16 48
+3020	<ORG>Cambridge</ORG> 22 13 3 6 33 27 42
+3021	<ORG>Wigan</ORG> 21 12 4 5 39 24 40
+3022	<ORG>Carlisle</ORG> 22 11 7 4 32 20 40
+3023	<ORG>Cardiff</ORG> 21 10 4 7 25 22 34
+3024	<ORG>Swansea</ORG> 22 9 5 8 25 25 32
+3025	<ORG>Barnet</ORG> 22 8 8 6 23 17 32
+3026	<ORG>Colchester</ORG> 22 7 10 5 32 26 31
+3027	<ORG>Scunthorpe</ORG> 22 9 4 9 28 30 31
+3028	<ORG>Northampton</ORG> 22 8 6 8 31 26 30
+3029	<ORG>Scarborough</ORG> 21 7 9 5 30 27 30
+3030	<ORG>Lincoln</ORG> 22 8 6 8 28 33 30
+3031	<ORG>Chester</ORG> 21 8 6 7 23 23 30
+3032	<ORG>Hull</ORG> 22 6 11 5 20 22 29
+3033	<ORG>Torquay</ORG> 22 8 4 10 22 24 28
+3034	<ORG>Rochdale</ORG> 21 6 8 7 27 26 26
+3035	<ORG>Exeter</ORG> 22 7 5 10 21 28 26
+3036	<ORG>Doncaster</ORG> 22 7 3 12 24 33 24
+3037	<ORG>Mansfield</ORG> 21 5 9 7 21 22 24
+3038	<ORG>Leyton Orient</ORG> 21 6 6 9 16 19 24
+3039	<ORG>Hereford</ORG> 22 6 5 11 23 31 23
+3040	<ORG>Darlington</ORG> 22 6 4 12 30 39 22
+3041	<ORG>Hartlepool</ORG> 21 6 4 11 23 28 22
+3042	<ORG>Brighton</ORG> 22 3 4 15 18 42 13
+3043	SOCCER - <PER>VIEIRA</PER> SAVES <ORG>ARSENAL</ORG> WITH LAST-MINUTE EQUALISER .
+3044	<LOC>LONDON</LOC> 1996-12-07
+3045	<MISC>Frenchman</MISC> <PER>Patrick Vieira</PER> blasted a last-minute goal to salvage a 2-2 draw for <MISC>English</MISC> premier league leaders <ORG>Arsenal</ORG> at home to <ORG>Derby</ORG> on Saturday .
+3046	The <LOC>London</LOC> club had been rocked by a two-goal burst from forwards <PER>Dean Sturridge</PER> and <PER>Darryl Powell</PER> in the 62nd and 71st minutes which overturned <ORG>Arsenal</ORG> 's 1-0 lead from a diving header by captain <PER>Tony Adams</PER> on the stroke of halftime .
+3047	<ORG>Liverpool</ORG> suffered an upset first home league defeat of the season , beaten 1-0 by a <PER>Guy Whittingham</PER> goal for <ORG>Sheffield Wednesday</ORG> .
+3048	<ORG>Wimbledon</ORG> leap-frogged over <ORG>Liverpool</ORG> into second place by winning 3-1 at <ORG>Sunderland</ORG> to extend their unbeaten league and cup run to 18 games .
+3049	Two strikes by <PER>Efan Ekoku</PER> in the first half and a late goal from fellow forward <PER>Dean Holdsworth</PER> secured victory for <ORG>Wimbledon</ORG> , who trail pacemakers <ORG>Arsenal</ORG> by four points .
+3050	SOCCER - <MISC>SCOTTISH</MISC> LEAGUE AND CUP RESULTS .
+3051	<LOC>GLASGOW</LOC> 1996-12-07
+3052	Results of <MISC>Scottish</MISC> league and cup
+3053	matches played on Saturday :
+3054	Premier division
+3055	<ORG>Dunfermline</ORG> 2 <ORG>Aberdeen</ORG> 3
+3056	<ORG>Hearts</ORG> 0 <ORG>Raith</ORG> 0
+3057	<ORG>Kilmarnock</ORG> 0 <ORG>Dundee United</ORG> 2
+3058	<ORG>Motherwell</ORG> 2 <ORG>Celtic</ORG> 1
+3059	<ORG>Rangers</ORG> 4 <ORG>Hibernian</ORG> 3
+3060	Division one
+3061	<ORG>Dundee</ORG> 2 <ORG>Falkirk</ORG> 0
+3062	<ORG>Greenock Morton</ORG> 0 <ORG>St Johnstone</ORG> 2
+3063	Postponed : <ORG>Airdrieonians</ORG> v <ORG>Clydebank</ORG> ( to Wednesday ) , <ORG>East</ORG>
+3064	<ORG>Fife</ORG> v <ORG>Partick</ORG> , <ORG>Stirling</ORG> v <ORG>St Mirren</ORG> ( to Tuesday )
+3065	Division two
+3066	<ORG>Livingston</ORG> 2 <ORG>Stenhousemuir</ORG> 1
+3067	<ORG>Stranraer</ORG> 0 <ORG>Brechin</ORG> 1
+3068	Division three
+3069	<ORG>Ross County</ORG> 4 <ORG>Montrose</ORG> 4
+3070	Postponed : <ORG>Forfar</ORG> v <ORG>Alloa</ORG> , <ORG>Inverness Thistle</ORG> v <ORG>Queen 's Park</ORG>
+3071	<MISC>Scottish Cup</MISC> first round
+3072	<ORG>Alloa</ORG> 3 <ORG>Hawick</ORG> 1
+3073	<ORG>Elgin City</ORG> 0 <ORG>Whitehill</ORG> 3
+3074	Postponed : <ORG>Albion</ORG> v <ORG>Forfar</ORG> , <ORG>Huntly</ORG> v <ORG>Clyde</ORG> ( both now play on
+3075	December 14 )
+3076	SOCCER - <MISC>ENGLISH</MISC> LEAGUE AND CUP RESULTS .
+3077	<LOC>LONDON</LOC> 1996-12-07
+3078	Results of <MISC>English</MISC> league and cup
+3079	matches on Saturday :
+3080	Premier league
+3081	<ORG>Arsenal</ORG> 2 <ORG>Derby</ORG> 2
+3082	<ORG>Chelsea</ORG> 2 <ORG>Everton</ORG> 2
+3083	<ORG>Coventry</ORG> 1 <ORG>Tottenham</ORG> 2
+3084	<ORG>Leicester</ORG> 1 <ORG>Blackburn</ORG> 1
+3085	<ORG>Liverpool</ORG> 0 <ORG>Sheffield Wednesday</ORG> 1
+3086	<ORG>Middlesbrough</ORG> 0 <ORG>Leeds</ORG> 0
+3087	<ORG>Southampton</ORG> 0 <ORG>Aston Villa</ORG> 1
+3088	<ORG>Sunderland</ORG> 1 <ORG>Wimbledon</ORG> 3
+3089	Division one
+3090	<ORG>Barnsley</ORG> 3 <ORG>Southend</ORG> 0
+3091	<ORG>Birmingham</ORG> 0 <ORG>Grimsby</ORG> 0
+3092	<ORG>Charlton</ORG> 2 <ORG>Swindon</ORG> 0
+3093	<ORG>Crystal Palace</ORG> 2 <ORG>Oxford</ORG> 2
+3094	<ORG>Huddersfield</ORG> 2 <ORG>Norwich</ORG> 0
+3095	<ORG>Ipswich</ORG> 0 <ORG>Wolverhampton</ORG> 0
+3096	<ORG>Manchester City</ORG> 3 <ORG>Bradford</ORG> 2
+3097	<ORG>Oldham</ORG> 0 <ORG>Queens Park Rangers</ORG> 2
+3098	<ORG>Reading</ORG> 0 <ORG>Port Vale</ORG> 1
+3099	<ORG>Sheffield United</ORG> 1 <ORG>Portsmouth</ORG> 0
+3100	<ORG>Stoke</ORG> 2 <ORG>Tranmere</ORG> 0
+3101	Playing Sunday : <ORG>West Bromwich</ORG> v <ORG>Bolton</ORG>
+3102	<MISC>F.A. Challenge Cup</MISC> second round
+3103	<ORG>Barnet</ORG> 3 <ORG>Wycombe</ORG> 3
+3104	<ORG>Blackpool</ORG> 0 <ORG>Hednesford</ORG> 1
+3105	<ORG>Bristol City</ORG> 9 <ORG>St Albans</ORG> 2
+3106	<ORG>Cambridge United</ORG> 0 <ORG>Woking</ORG> 2
+3107	<ORG>Carlisle</ORG> 1 <ORG>Darlington</ORG> 0
+3108	<ORG>Chester</ORG> 1 <ORG>Boston</ORG> 0
+3109	<ORG>Chesterfield</ORG> 2 <ORG>Scarborough</ORG> 0
+3110	<ORG>Enfield</ORG> 1 <ORG>Peterborough</ORG> 1
+3111	<ORG>Hull</ORG> 1 <ORG>Crewe</ORG> 5
+3112	<ORG>Leyton Orient</ORG> 1 <ORG>Stevenage</ORG> 2
+3113	<ORG>Luton</ORG> 2 <ORG>Boreham Wood</ORG> 1
+3114	<ORG>Mansfield</ORG> 0 <ORG>Stockport</ORG> 3
+3115	<ORG>Notts County</ORG> 3 <ORG>Rochdale</ORG> 1
+3116	<ORG>Preston</ORG> 2 <ORG>York</ORG> 3
+3117	<ORG>Sudbury Town</ORG> 1 <ORG>Brentford</ORG> 3
+3118	<ORG>Walsall</ORG> 1 <ORG>Burnley</ORG> 1
+3119	<ORG>Watford</ORG> 5 <ORG>Ashford Town</ORG> 0
+3120	<ORG>Wrexham</ORG> 2 <ORG>Scunthorpe</ORG> 2
+3121	<ORG>Cardiff</ORG> 0 <ORG>Gillingham</ORG> 2
+3122	RUGBY UNION - <PER>CAMPESE</PER> SIGNS OFF WITH TRY IN <MISC>WALLABY</MISC> ROMP .
+3123	<LOC>LONDON</LOC> 1996-12-07
+3124	<LOC>Australia</LOC> bade farewell to <PER>David Campese</PER> in spectacular fashion by overwhelming the <ORG>Barbarians</ORG> 39-12 in the final match of their <MISC>European</MISC> tour at <LOC>Twickenham</LOC> on Saturday .
+3125	The <MISC>Wallabies</MISC> ran in five tries with <PER>Campese</PER> , who has retired from test rugby after collecting 101 caps and a world record 64 tries , adding one last touchdown in a <MISC>Wallaby</MISC> jersey before departing the international game .
+3126	The <ORG>Barbarians</ORG> included 14 internationals but , with only two pre-match practice sessions behind them , proved no real match for a <MISC>Wallaby</MISC> side determined to finish their 12-match tour unbeaten .
+3127	The touring team were 27-0 ahead by half-time before easing up in the second-half .
+3128	Full-back <PER>Matthew Burke</PER> finished with a personal haul of 24 points to take his tour aggregate to 136 .
+3129	RUGBY UNION - <LOC>AUSTRALIA</LOC> BEAT <ORG>BARBARIANS</ORG> 39-12 .
+3130	<LOC>LONDON</LOC> 1996-12-07
+3131	<LOC>Australia</LOC> beat the <ORG>Barbarians</ORG> 39-12 ( halftime 27-0 ) in the final match of their <MISC>European</MISC> tour on Saturday :
+3132	Scorers :
+3133	<LOC>Australia</LOC> - Tries : <PER>Matthew Burke</PER> ( 2 ) , <PER>Joe Roff</PER> , <PER>David Campese</PER> , <PER>Tim Horan</PER> .
+3134	Penalties : <PER>Burke</PER> ( 2 ) .
+3135	Conversions : <PER>Burke</PER> ( 4 ) .
+3136	<ORG>Barbarians</ORG> - Tries : <PER>Alan Bateman</PER> , <PER>Scott Quinnell</PER> .
+3137	Conversion : <PER>Rob Andrew</PER> .
+3138	GOLF - <MISC>ZIMBABWE OPEN</MISC> THIRD ROUND SCORES .
+3139	<LOC>HARARE</LOC> 1996-12-07
+3140	Leading third round scores in the
+3141	<MISC>Zimbabwe Open</MISC> on Saturday ( <MISC>South African</MISC> unless stated ) :
+3142	201 <PER>Mark McNulty</PER> ( <LOC>Zimbabwe</LOC> ) 72 61 68
+3143	205 <PER>Des Terblanche</PER> 65 67 73
+3144	206 <PER>Nick Price</PER> ( <LOC>Zimbabwe</LOC> ) 68 68 70
+3145	207 <PER>Clinton Whitelaw</PER> 70 70 67 , <PER>Mark Cayeux</PER> ( <LOC>Zimbabwe</LOC> )
+3146	69 69 69 , <PER>Justin Hobday</PER> 71 65 71
+3147	209 <PER>Steve van Vuuren</PER> 65 69 75
+3148	210 <PER>Brett Liddle</PER> 75 65 70
+3149	211 <PER>Hugh Baiocchi</PER> 73 67 71 , <PER>Greg Reid</PER> 72 68 71 , <PER>Mark</PER>
+3150	<PER>Murless</PER> 71 67 73
+3151	212 <PER>Trevor Dodds</PER> ( <LOC>Namibia</LOC> ) 72 69 71 , <PER>Schalk van der</PER>
+3152	<PER>Merwe</PER> ( <LOC>Namibia</LOC> ) 67 73 72 , <PER>Hennie Swart</PER> 75 64 73 ,
+3153	<PER>Andrew Pitts</PER> ( <LOC>U.S.</LOC> ) 69 67 76
+3154	213 <PER>Sean Farrell</PER> ( <LOC>Zimbabwe</LOC> ) 77 68 68 , <PER>Glen Cayeux</PER>
+3155	( <LOC>Zimbabwe</LOC> ) 75 68 70 , <PER>Nic Henning</PER> 73 70 70 , <PER>Dion</PER>
+3156	<PER>Fourie</PER> 69 73 71
+3157	214 <PER>Steven Waltman</PER> 72 70 72 , <PER>Bradford Vaughan</PER> 72 71
+3158	71 , <PER>Andrew Park</PER> 72 67 75 , <PER>Desvonde Botes</PER> 72 68 74 .
+3159	SOCCER - REINSTATED <LOC>ALBANIA</LOC> NAMES SQUAD TO PLAY <LOC>N.IRELAND</LOC> .
+3160	<LOC>TIRANA</LOC> 1996-12-07
+3161	<MISC>Albanian</MISC> coach <PER>Astrit Hafizi</PER> said on Saturday it was important that his players brush aside the country 's short ban by <ORG>FIFA</ORG> in order to concentrate on next <MISC>Saturday'sWorld Cup</MISC> group nine qualifier against <LOC>Northern Ireland</LOC> .
+3162	World soccer 's governing body reinstated <LOC>Albania</LOC> last Tuesday after the <MISC>Balkan</MISC> country 's government lifted suspensions on various soccer officials .
+3163	<ORG>FIFA</ORG> had banned <LOC>Albania</LOC> indefinitely after its sports ministry had ordered the suspension of <ORG>Albanian Football Association</ORG> general secretary <PER>Eduard Dervishi</PER> and dissolved the executive committee .
+3164	" We would be very happy with a draw in <LOC>Belfast</LOC> , " said <PER>Hafizi</PER> . "
+3165	Especially if one takes into consideration our difficult post-suspension situation and the fact <LOC>Northern Ireland</LOC> is very keen to win . "
+3166	Regular defender <PER>Artur Lekbello</PER> , who is injured , was missing from <PER>Hafizi</PER> 's squad named on Saturday for the <LOC>Belfast</LOC> match .
+3167	Squad :
+3168	Goalkeepers - <PER>Blendi Nallbani</PER> , <PER>Armir Grima</PER>
+3169	Defenders - <PER>Rudi Vata</PER> , <PER>Saimir Malko</PER> , <PER>Arjan Xhumba</PER> , <PER>Ilir Shulku</PER> , <PER>Afrim Tole</PER> , <PER>Nevil Dede</PER> , <PER>Arjan Bellai</PER>
+3170	Midfielders - <PER>Bledar Kola</PER> , <PER>Altin Haxhi</PER> , <PER>Sokol Prenga</PER> , <PER>Ervin Fakaj</PER>
+3171	Forwards - <PER>Altin Rraklli</PER> , <PER>Viktor Paco</PER> , <PER>Fatmir Vata</PER> , <PER>Erjon Bogdani</PER> .
+3172	CRICKET - <PER>JONES</PER> HITS CENTURY AS <ORG>VICTORIA</ORG> FIGHT BACK .
+3173	<LOC>HOBART</LOC> , <LOC>Australia</LOC> 1996-12-07
+3174	Former <LOC>Australia</LOC> test batsman <PER>Dean Jones</PER> hit an unbeaten 130 to lead <ORG>Victoria</ORG> 's fightback in their <MISC>Sheffield Shield</MISC> match against <ORG>Tasmania</ORG> on Saturday .
+3175	Replying to the home side 's first innings 481 for eight declared , <ORG>Victoria</ORG> reached 220 for three at close of play on the second day of the four-day match at <LOC>Hobart</LOC> 's <LOC>Bellerive Oval</LOC> .
+3176	<PER>Jones</PER> became the fourth century-maker of the match , equalling the feats of <MISC>Tasmanian</MISC> trio <PER>David Boon</PER> , <PER>Shaun Young</PER> and <PER>Michael DiVenuto</PER> .
+3177	<PER>Jones</PER> , who took over as captain for the match in the absence of <LOC>Australia</LOC> test leg-spinner <PER>Shane Warne</PER> , added 195 runs for the third wicket with left-hander <PER>Laurie Harper</PER> .
+3178	<PER>Harper</PER> was eventually dismissed for 77 after the pair joined forces with their side reeling on nine for two .
+3179	Earlier , former <LOC>Australia</LOC> test batsman <PER>David Boon</PER> scored 118 and all-rounder <PER>Shaun Young</PER> hit 113 .
+3180	The pair hammered 36 boundaries between them .
+3181	Pace bowler <PER>Ian Harvey</PER> claimed three for 81 for <ORG>Victoria</ORG> .
+3182	CRICKET - <MISC>SHEFFIELD SHIELD</MISC> SCORE .
+3183	<LOC>HOBART</LOC> , <LOC>Australia</LOC> 1996-12-07
+3184	Close of play score on the second day of the four-day <MISC>Sheffield Shield</MISC> cricket match between <ORG>Tasmania</ORG> and <ORG>Victoria</ORG> at <LOC>Bellerive Oval</LOC> on Saturday :
+3185	<ORG>Tasmania</ORG> 481 for eight declared ( <PER>Michael DiVenuto</PER> 119 , <PER>David Boon</PER> 118 , <PER>Shaun Young</PER> 113 ) ; <ORG>Victoria</ORG> 220 for three ( <PER>Dean Jones</PER> 130 not out ) .
+3186	SOCCER - <LOC>SOUTH KOREA</LOC> MOVE CLOSE TO QUARTER-FINAL BERTH .
+3187	<LOC>ABU DHABI</LOC> 1996-12-07
+3188	<LOC>South Korea</LOC> made virtually certain of an <MISC>Asian Cup</MISC> quarter-final spot with a 4-2 win over <LOC>Indonesia</LOC> in a Group A match on Saturday .
+3189	After going four up in the first 55 minutes <LOC>South Korea</LOC> allowed <LOC>Indonesia</LOC> , newcomers to <MISC>Asian Cup</MISC> finals , back into the match , conceding two goals from rare counter attacks .
+3190	<PER>Kim Do Hoon</PER> opened the scoring for <LOC>South Korea</LOC> in only the fifth minute , turning unmarked on the penalty spot to fire a shot into the top corner .
+3191	It looked like turning into a rout as <PER>Hwang Sun Hong</PER> rapidly added two more in the seventh and 15th minutes but although the <MISC>Koreans</MISC> continued to dominate they failed to add to the score before the interval .
+3192	But they started the second half where they had left off and it was not long before they went four up , <PER>Ko Jeong Woon</PER> heading in from a free kick in the 55th minute .
+3193	The <MISC>Koreans</MISC> then appeared to relax , allowing the <MISC>Indonesians</MISC> to get back into the match .
+3194	<PER>Ronny Wabia</PER> scored for <LOC>Indonesia</LOC> three minutes later direct from a a corner kick that <MISC>Korean</MISC> goalkeeper <PER>Kim Byung</PER> reached with one hand but failed to keep out .
+3195	With 65 minutes gone <LOC>Indonesia</LOC> 's <PER>Widodo Putra</PER> , who scored a spectacular goal against <LOC>Kuwait</LOC> on Wednesday , was again on target , breaking through the <MISC>Korean</MISC> defence to beat the keeper with a low shot .
+3196	<MISC>Indonesian</MISC> keeper <PER>Hendro Kartiko</PER> produced a string of fine saves to prevent the <MISC>Koreans</MISC> increasing their lead .
+3197	Teams :
+3198	<LOC>Indonesia</LOC> : 20 - <PER>Hendro Kartiko</PER> ; 2 - <PER>Agung Setyabudi</PER> ; 3 - <PER>Suwandi Siswoyo</PER> ; 4 - <PER>Yeyen Tumera</PER> ; 5 - <PER>Aples Tecuari</PER> ; 6 - <PER>Sudiriman</PER> ; 7 - <PER>Widodo Gahyo Purta</PER> ; 8 - <PER>Ronny Wabia</PER> ; 11 - <PER>Bima Sakti</PER> ; 12 - <PER>Chris Yarangga</PER> ( 15 - <PER>Francis Wewengken</PER> 36 ) ; 16 - <PER>Marzuki Badriawan</PER> .
+3199	<LOC>South Korea</LOC> : 1 - <PER>Kim Byung Ji</PER> ; 2 - <PER>Kim Pan Keun</PER> ; 5 - <PER>Huh Ki Tae</PER> ; 8 - <PER>Roh Sang Rae</PER> ( 7 - <PER>Sin Tae Yong</PER> 33 ) ; 9 - <PER>Kim Do Hoon</PER> ; 11 - <PER>Ko Jeong Woon</PER> ; 17 - <PER>Ha Seok Ju</PER> ; 18 - <PER>Hwang Sun Hong</PER> ; 22 - <PER>Lee Young Jin</PER> ; 23 - <PER>Yoo Sang Chul</PER> ; 24 - <PER>Kim Joo Sung</PER> .
