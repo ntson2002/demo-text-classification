@@ -34,14 +34,11 @@ os.chdir(ROOT)
 PRED_DIR = ROOT / "results" / "predictions"
 PRED_DIR.mkdir(parents=True, exist_ok=True)
 
-PROXY = "http://10.164.93.254:81"
-for k in ("HTTP_PROXY", "HTTPS_PROXY", "http_proxy", "https_proxy"):
-    os.environ[k] = PROXY
+from dotenv import load_dotenv
+load_dotenv(ROOT / ".env")                           # proxy (HTTP_PROXY, ...) và khoá API
+PROXY = os.environ.get("HTTPS_PROXY", "")
 os.environ.setdefault("CUDA_VISIBLE_DEVICES", "2")   # 1 GPU trống, tránh treo multi-GPU
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
-
-from dotenv import load_dotenv
-load_dotenv(ROOT / ".env")
 
 LABELS = ["ABBR", "DESC", "ENTY", "HUM", "LOC", "NUM"]
 
@@ -206,7 +203,8 @@ def run_jev(workers=4):
     lock = threading.Lock()
     session = requests.Session()
     session.headers["Authorization"] = f"Bearer {os.environ['TYPESAFE_API_KEY']}"
-    session.proxies = {"http": PROXY, "https": PROXY}
+    if PROXY:
+        session.proxies = {"http": PROXY, "https": PROXY}
 
     def classify(d):
         payload = {"model": "jev-latest", "state": {"question": d["text"]}, "questions": JEV_QUESTIONS}

@@ -53,19 +53,19 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 ├── legacy/                 # bản notebook cũ, giữ lại để tham khảo
 ├── logs/                   # log gọi API (không commit)
 ├── requirements.txt
-└── .env.sample             # mẫu khai báo khoá API
+└── .env.sample             # mẫu khai báo proxy và khoá API
 ```
 
 ## Cài đặt
 
 ```bash
 pip install -r requirements.txt
-cp .env.sample .env        # rồi điền khoá API (chỉ cần cho các lab dùng LLM)
+cp .env.sample .env        # rồi điền proxy (nếu cần) và khoá API (cho các lab dùng LLM)
 ```
 
 Các notebook dùng đường dẫn tương đối (`data/...`, `output/...`), nên hãy mở Jupyter tại thư mục gốc của repo.
 
-Cell đầu của mỗi notebook đặt proxy và chọn GPU (`CUDA_VISIBLE_DEVICES`). Khi chạy trên máy khác, sửa hoặc bỏ cell này.
+Cell đầu của mỗi notebook nạp cấu hình từ `.env` (proxy, khoá API) và chọn GPU (`CUDA_VISIBLE_DEVICES`). Proxy khai báo trong `.env` qua `HTTP_PROXY` / `HTTPS_PROXY`; máy không cần proxy thì bỏ các dòng đó.
 
 ## Kết quả
 
