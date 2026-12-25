@@ -29,6 +29,9 @@ Các lab được đánh số theo chủ đề: `Lab<chủ đề>.<thứ tự>-<
 | 2.4 | `Lab2.4-Extraction-QA-SQuAD-BERT.ipynb` | Fine-tune DistilBERT cho hỏi đáp trích xuất | SQuAD |
 | 2.5 | `Lab2.5-Extraction-StructuredOutput-LLM.ipynb` | Rút trích thông tin với structured output của LLM | – |
 | 2.6 | `Lab2.6-Extraction-NER-CoNLL2003-LLM-Qwen.ipynb` | NER zero-shot với LLM Qwen (server FIT): prompt, đổi đầu ra có thẻ về nhãn BIO | CoNLL-2003 |
+| 2.7 | `Lab2.7-Extraction-NER-VLSP2016-PhoBERT.ipynb` | NER tiếng Việt: fine-tune PhoBERT, tự căn nhãn theo subword | VLSP 2016 |
+| 2.8 | `Lab2.8-Extraction-NER-VLSP2016-CRF.ipynb` | NER tiếng Việt với CRF, đặc trưng theo âm tiết và ngữ cảnh | VLSP 2016 |
+| 2.9 | `Lab2.9-Extraction-NER-VLSP2016-LLM-Qwen.ipynb` | NER tiếng Việt zero-shot với LLM Qwen (server FIT), so sánh với PhoBERT và CRF | VLSP 2016 |
 
 ### 3. LLM – dùng LLM qua API
 
@@ -43,7 +46,7 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 ```
 .
 ├── Lab*.ipynb              # các bài lab (mở và chạy từ thư mục gốc)
-├── data/                   # dữ liệu: trec/, imdb/, conll2003/
+├── data/                   # dữ liệu: trec/, imdb/, conll2003/, vlsp2016/
 ├── output/                 # mô hình và checkpoint sau khi huấn luyện (không commit)
 ├── results/                # bảng so sánh các mô hình (TREC, NER); trec_predictions/, ner_predictions/ = file dự đoán
 ├── scripts/
@@ -51,6 +54,7 @@ Các notebook BERT (Lab 1.4, 1.5, 2.2, 2.4) có cùng một khung: Cấu hình �
 │   ├── eval_ner.py             # so sánh các mô hình NER (CRF, BERT, LLM) trên CoNLL-2003
 │   ├── predict_ner_llm.py      # NER zero-shot bằng LLM (Qwen qua FIT API), lưu vào results/ner_predictions/
 │   ├── ner_prompt.txt          # prompt NER dùng chung cho các LLM
+│   ├── ner_prompt_vlsp2016.txt # prompt NER tiếng Việt theo quy ước VLSP 2016 (Lab 2.9)
 │   ├── build_ner_viewer.py     # tạo results/ner_viewer.html từ results/ner_predictions/ (dùng ner_viewer_template.html)
 │   ├── build_trec_viewer.py    # tạo results/trec_viewer.html từ results/trec_predictions/ (dùng trec_viewer_template.html)
 │   └── check_version.py        # ghi phiên bản thư viện đang cài vào requirements.txt
@@ -79,7 +83,7 @@ Cell đầu của mỗi notebook nạp cấu hình từ `.env` (proxy, khoá API
 - Xem dự đoán của từng mô hình trên từng câu hỏi TREC, kèm ma trận nhầm lẫn: mở [`results/trec_viewer.html`](results/trec_viewer.html) bằng trình duyệt hoặc [xem trực tuyến](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/trec_viewer.html). Tạo lại bằng `python scripts/build_trec_viewer.py`.
 - So sánh các mô hình NER trên CoNLL-2003 (CRF, DistilBERT tự fine-tune, `dslim/bert-base-NER`, Claude Opus và Qwen zero-shot): [`results/summary_ner_conll2003.md`](results/summary_ner_conll2003.md). Tạo lại bằng `python scripts/eval_ner.py --save`, sau khi đã chạy Lab 2.1 và Lab 2.2 để có mô hình trong `output/`.
 - Xem và so sánh dự đoán NER của từng mô hình trên từng câu: mở [`results/ner_viewer.html`](results/ner_viewer.html) bằng trình duyệt (file tự chứa dữ liệu, không cần server) hoặc [xem trực tuyến](https://htmlpreview.github.io/?https://github.com/ntson2002/demo-text-classification/blob/main/results/ner_viewer.html). Tạo lại bằng `python scripts/build_ner_viewer.py`.
-- Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`.
+- Mô hình đã huấn luyện nằm trong `output/`: `trec_model`, `imdb_model`, `qa_squad_model`, `ner_conll2003_model`, `crf_conll2003.pkl`, `ner_vlsp2016_phobert`, `crf_vlsp2016.pkl`.
 
 ## Ghi chú
 
