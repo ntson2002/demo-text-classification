@@ -1,0 +1,236 @@
+236	Sẽ còn nhiều người thoát nghèo
+237	Phó cục_trưởng <ORG>Cục Quản_lý lao_động ngoài nước</ORG> <PER>Nguyễn Ngọc Quỳnh</PER> khẳng_định chắc_nịch điều này .
+238	Theo ông <PER>Quỳnh</PER> , từ năm 1992 khi <LOC>VN</LOC> tham_gia cung_ứng lao_động thuyền_viên cho <LOC>Hàn_Quốc</LOC> , <LOC>Đài_Loan</LOC> , <LOC>Nhật_Bản</LOC> đến nay , nhu_cầu thuyền_viên lúc nào cũng lớn , thật_sự thì cung vẫn chưa đáp_ứng đủ cầu .
+239	Tuy_rằng đã có trên 15.000 lượt thuyền_viên <LOC>VN</LOC> làm_việc trên các tàu cá , nhưng số này còn quá ít so với lượng thuyền_viên <LOC>Trung_Quốc</LOC> , <LOC>Indonesia</LOC> cung_ứng cho các thị_trường này trong thời_gian qua .
+240	Khoảng 3.000 thuyền_viên <LOC>VN</LOC> hiện đang làm_việc trên các tàu cá nước_ngoài , một nửa số này làm_việc trên các tàu <LOC>Đài_Loan</LOC> , còn lại là <LOC>Hàn_Quốc</LOC> và chỉ khoảng 50 người trên các tàu cá <LOC>Nhật_Bản</LOC> ...
+241	Hiện có khoảng trên 20 doanh_nghiệp hoạt_động xuất_khẩu lao_động chuyên và có “ thâm_niên ” kinh_nghiệm trong lĩnh_vực xuất_khẩu thuyền_viên .
+242	Điều_kiện để lao_động được đi biển : có sức_khoẻ , trình_độ tối_thiểu tốt_nghiệp THCS , ưu_tiên biết nghề , đã từng đi biển đánh_cá ( trong nước ) , biết ngoại_ngữ .
+243	Người lao_động đóng_góp các khoản phí : khám sức_khoẻ , giáo_dục định_hướng ( chỉ với người đi lần đầu ) , một lượt vé máy_bay .
+244	Riêng khoản phí đặt_cọc ( tuỳ từng thị_trường người lao_động đi ) , nếu không có tiền_mặt , người lao_động có_thể thế_chấp sổ_đỏ , tài_sản .
+245	Khi đặt_chân lên tàu , tiền ( tài_sản ) đặt_cọc sẽ được trả lại ngay cho thân_nhân ở nhà .
+246	Giám_đốc trung_tâm thuyền_viên thuộc <ORG>Công_ty Hợp_tác lao_động nước_ngoài</ORG> ( <ORG>LOD</ORG> - <ORG>Bộ Giao_thông vận_tải</ORG> ) <PER>Lê Nhật Tân</PER> cho biết <ORG>LOD</ORG> luôn có những đơn hàng với số_lượng lớn , nhưng gần đây lao_động thuyền_viên đã dần giảm đi .
+247	Theo ông <PER>Tân</PER> , nguyên_nhân là vì “ mức lương không được hấp_dẫn lắm ” , chỉ bình_quân từ 180 USD / người / tháng ( đi lần đầu ) - 210 USD / người / tháng ( đi lần hai ) .
+248	Đây chưa phải là mức thu_nhập cao so với những người đi bờ , nhưng so với mặt_bằng chung của người dân nghèo vùng_biển thì khoản tiền đó thật_sự là “ niềm mơ_ước , khát_khao ” của bà_con ngư_dân .
+249	Thời_gian gần đây giá_cả thế_giới biến_động , nhất_là giá xăng_dầu tăng nên các chủ tàu cũng chững lại một thời_gian .
+250	“ Tuy_nhiên đây không phải là yếu_tố quan_trọng .
+251	Sau giai_đoạn này , chắc_chắn nhu_cầu còn tăng cao hơn ” - ông <PER>Tân</PER> nói .
+252	Cuộc_sống của người dân <LOC>Hàn_Quốc</LOC> , <LOC>Đài_Loan</LOC> , <LOC>Nhật_Bản</LOC> ngày_càng cao , lao_động chân_tay như thuyền_viên tại_chỗ của các nước này sẽ dần ít đi , đó là cơ_hội cho lao_động nghèo <LOC>VN</LOC> .
+253	Ở khu_vực nông_thôn <LOC>miền Trung</LOC> , số lao_động nghèo nhiều nên việc đi biển sẽ là hướng đi đúng cho chính những người dân nghèo .
+254	Hiện lao_động thuyền_viên là lĩnh_vực mà người lao_động phải đóng_góp thấp nhất so với các lĩnh_vực khác .
+255	Để được lên tàu đi biển , họ chỉ phải nộp phí môi_giới một tháng lương / năm làm_việc , phí khám sức_khoẻ , giáo_dục định_hướng , một lượt vé máy_bay .
+256	Tổng_cộng khoảng 9 triệu đồng ( chưa kể tiền đặt_cọc , khoản này do mỗi đơn_vị đưa đi qui_định và phụ_thuộc việc thuyền_viên đi lần đầu hay lần hai ) .
+257	Hơn_nữa , người dân vùng_biển lại sẵn có sức_khoẻ , quen với việc đánh_bắt cá nên đi biển là phù_hợp nhất , đem lại hiệu_quả rõ_ràng .
+258	Nhiều người dân nghèo đã và sẽ thoát nghèo từ đây .
+259	Cũng chính vì lý_do này mà hiện <ORG>LOD</ORG> đã đặt trên 10 “ vệ_tinh ” là các chi_nhánh , các trung_tâm xúc_tiến việc_làm tại khu_vực <LOC>Cửa_Lò</LOC> để nhanh_chóng làm thủ_tục , giảm tốn_kém cho người dân , thu_hút nhiều người dân đi để đáp_ứng các đơn hàng ...
+260	Một điều khiến các chuyên_gia xuất_khẩu lao_động , các doanh_nghiệp an_tâm là lao_động thuyền_viên ít có cơ_hội bỏ trốn , phá vỡ hợp_đồng như lao_động ở các lĩnh_vực khác .
+261	Việc đào_tạo nghề cũng nhẹ vì đa_số người dân biển đã quen với sông , với biển , với nghề đánh_cá , đây chính là những lý_do mà ông <PER>Nguyễn Ngọc Quỳnh</PER> cho rằng “ cần tiếp_tục đẩy_mạnh xuất_khẩu thuyền_viên ” .
+262	Ông cũng cho biết để ngày_càng có nhiều người dân đi biển , giúp họ thật_sự thoát nghèo , cơ_quan này đã và tiếp_tục chỉ_đạo các doanh_nghiệp bắt_tay nhau đấu_tranh với các chủ tàu để nâng mức lương thuyền_viên lên .
+263	Thêm vào đó , phải tiến tới giảm dần mức chi_phí đóng_góp cho người lao_động .
+264	Lúc đó thật_sự sẽ có nhiều ngư_dân , lao_động nghèo được đi biển ...
+265	Hôm chúng_tôi đến <ORG>LOD</ORG> gặp giám_đốc <PER>Tân</PER> , tình_cờ gặp thuyền_viên <PER>Võ Hồng Sơn</PER> vừa trở_về <LOC>VN</LOC> ngày hôm trước sau gần 36 tháng liên_tục lênh_đênh trên biển .
+266	Lần này là lần thứ ba <PER>Sơn</PER> đi biển .
+267	Chị <PER>Võ Thị Huế</PER> , vợ anh <PER>Sơn</PER> , ngồi len_lén nhìn chồng , thỉnh_thoảng lại cười tủm_tỉm .
+268	Chị rụt_rè tâm_sự : “ Nhà chúng_tôi nghèo , tôi và anh ấy đành phải hi_sinh , xa nhau cũng mấy năm liền để anh ấy đi làm_ăn lấy tiền nuôi con , xây nhà ... ” .
+269	Nắm chặt tay vợ , <PER>Sơn</PER> bảo chủ tàu đang sơn sửa lại con tàu , chắc hơn tháng nữa là xong .
+270	“ Tôi sẽ lại lên tàu làm chuyến nữa , kiếm thêm ít tiền xây cái nhà đàng_hoàng hơn cho vợ cho con , tiền cho mấy đứa chuẩn_bị đi học ... ” - <PER>Sơn</PER> bảo .
+271	Trận lũ khủng_khiếp vừa_qua đã cướp đi sinh_mạng 15 người dân các huyện <LOC>An_Nhơn</LOC> , <LOC>Tuy_Phước</LOC> , <LOC>Hoài_Ân</LOC> , <LOC>Phù_Cát</LOC> , <LOC>Phù_Mỹ</LOC> ( <LOC>Bình_Định</LOC> ) .
+272	Một_số trường_hợp bị lũ xoáy bất_thần cuốn mất xác như ông <PER>Lưu Văn Phùng</PER> , trưởng_thôn <LOC>Nhân_Ân</LOC> ở <LOC>Phước_Thuận</LOC> , đang lúc hộ_đê , như em bé <PER>Nguyễn Ngọc Trực</PER> - học_sinh lớp 3 ( <LOC>thôn Tân_Hoà</LOC> , <LOC>xã Nhơn_Hoà</LOC> , <LOC>huyện An_Nhơn</LOC> ) đang trên đường đi học về .
+273	Đến sáng 27-10-2005 , lũ bắt_đầu rút , hàng ngàn nông_dân vẫn chưa hết bàng_hoàng khi đang đối_mặt với cảnh màn_trời_chiếu_đất ...
+274	<LOC>Bình_Định</LOC> : tan_hoang , thuỷ phá , cát bồi
+275	Hơn 5.000 căn nhà bị ngập trong nước , gần 100 căn nhà bị sập đổ , một_số nhà bị lũ cuốn trôi giờ_đây chỉ còn trơ lại nền nhà lở_lói và những khu vườn xơ_xác , tan_hoang .
+276	Trên những bờ_rào , khóm tre đây_đó vẫn còn vướng xác gia_cầm , gia_súc .
+277	Một không_khí tang_thương bao_trùm lên hầu_khắp các làng_mạc khu_vực phía đông ven biển các huyện <LOC>Tuy_Phước</LOC> , <LOC>Phù_Cát</LOC> , <LOC>An_Nhơn</LOC> .
+278	Đám_tang người cựu_chiến_binh <PER>Lưu Văn Phùng</PER> , trưởng_thôn <LOC>Nhân_Ân</LOC> , <LOC>xã Phước_Thuận</LOC> , <LOC>huyện Tuy_Phước</LOC> được tiến_hành vội_vã vào sáng 27-10 , ngay sau khi tìm thấy thi_thể .
+279	Bà_con kể : thấy lũ dâng nhanh quá , sắp vỡ đê nên ông vận_động dân_làng ra hộ_đê .
+280	Vừa bị trượt chân , ông bị cuốn phăng vào dòng lũ và mất_hút , dân_làng kêu cứu trong tuyệt_vọng .
+281	Suốt mấy ngày qua , vợ ông cứ lảm_nhảm réo gọi tên chồng ngoài triền đê ...
+282	Riêng tại <LOC>xã Cát_Nhơn</LOC> ( <LOC>huyện Phù_Cát</LOC> ) có 71 ngôi nhà bị ngập_chìm trong nước lũ suốt bốn ngày qua , nhiều nhà đã bị sập đổ hoàn_toàn .
+283	“ Người_lớn ăn quấy_quá gì cũng được , nhưng cái khó bây_giờ là chuyện kiếm chén cơm hằng ngày cho lũ trẻ .
+284	Hàng trăm nhà bị ngập lũ , bị sập đổ , toàn_bộ heo , gà , lúa thóc ngâm trong nước suốt mấy ngày qua nên tình_trạng đói_kém là phổ_biến .
+285	Chưa lúc_nào chén cơm đối_với người dân quê tui quí như lúc này ” - anh <PER>Trần Văn Cư</PER> , phó_chủ_tịch <LOC>xã Cát_Nhơn</LOC> , nói .
+286	Lúa trong nhà thì bị ngập nước , hơn 8.000 ha lúa và hoa_màu ngoài đồng thì bị ngập lũ , hàng vạn người dân nông_thôn <LOC>Bình_Định</LOC> chỉ còn biết ngửa mặt kêu_trời .
+287	Tình_làng_nghĩa_xóm trong hoạn_nạn , bà_con san_sẻ từng bát canh lõng_bõng nấu bằng nước mưa với mì gói chia nhau .
+288	Nhà nào còn gạo thì không nấu cơm mà dành để nấu cháo trắng chia cho lũ trẻ .
+289	Đến sáng 27-10 , tại <LOC>xóm Chợ</LOC> , <LOC>thôn Đại_Lợi</LOC> ( <LOC>xã Cát_Nhơn</LOC> , <LOC>huyện Phù_Cát</LOC> ) , bà_con vẫn chưa hết bàng_hoàng .
+290	“ Còn sống là may rồi chú ơi , làng tui bên <LOC>sông Côn</LOC> thế_này , nước dâng nhanh quá , chỉ vài giờ nên cả làng chạy lũ không kịp , may nhờ anh_em thanh_niên xung_kích <ORG>Chữ_thập_đỏ</ORG> cứu_hộ , di_dời ” - lão_nông <PER>Phạm Bồi</PER> 83 tuổi kể lại .
+291	Cả làng đứng trước nguy_cơ đói_kém , bệnh_tật , nhiều nhà không còn một hạt thóc như nhà cụ <PER>Phạm Bồi</PER> , <PER>Phạm Cho</PER> , <PER>Nguyễn Thị Ký</PER> ...
+292	Những đứa trẻ mặt_mày lem_luốc , đứa thiếu áo , đứa thiếu quần cứ ngằn_ngặt khóc đòi cơm .
+293	Hàng ngàn con_người nhếch_nhác chân_đất đầu trần bị mất nhà_cửa do lũ cuốn , những cánh đồng lúa chín mấy hôm trước chưa kịp gặt giờ chỉ còn trơ lại thân rạ trên chân ruộng bị thuỷ phá , cát bồi là cảnh_tượng bao_trùm .
+294	Trong hai ngày qua , sau khi lũ rút , đám_tang của 15 người chết mới bắt_đầu tiến_hành .
+295	Chị <PER>Tám</PER> - mẹ cháu bé <PER>Nguyễn Ngọc Trực</PER> , 8 tuổi , học_sinh lớp 3 ở <LOC>Nhơn_Hoà</LOC> bị lũ cuốn - cứ khư_khư ôm bọc quần_áo cũ của con khóc không thành tiếng : “ Thằng bé chết trên đường đi học về , trong bụng chưa kịp có chén cơm , tội_tình chi bấy hỡi trời ... ” .
+296	<ORG>UBND tỉnh Bình_Định</ORG> đã quyết_định hỗ_trợ các gia_đình có người thiệt_mạng trong lũ 2 triệu đồng / người , hỗ_trợ người bị_thương 1 - 1,5 triệu đồng / người , các nhà bị sập được hỗ_trợ 3 - 5 triệu đồng / nhà , nhà bị hư_hỏng được 1 - 1,5 triệu đồng / nhà .
+297	Các hộ có nhà bị sập , bị nước lũ cuốn trôi , mất_mát tài_sản được hỗ_trợ ba tháng lương_thực .
+298	<ORG>Hội Chữ_thập_đỏ tỉnh Bình_Định</ORG> đã trích gần 30 triệu đồng mua mì gói , dầu_ăn , chăn màn để cứu_trợ khẩn_cấp cho các vùng bị thiệt_hại nặng .
+299	<ORG>Sở Y_tế</ORG> đã cấp 200 cơ_số thuốc ( trị_giá 180 triệu đồng ) cho tuyến y_tế cơ_sở , đồng_thời phối_hợp với chính_quyền địa_phương triển_khai công_tác vệ_sinh môi_trường , xử_lý nguồn nước để phòng_chống dịch_bệnh có nguy_cơ bùng_phát .
+300	<LOC>Quảng_Ngãi</LOC> : xóm_làng ngổn_ngang
+301	Ở <LOC>Quảng_Ngãi</LOC> , chiều 27-10 , trời hửng nắng và lũ trên những dòng sông rút dần .
+302	Vùng ven <LOC>sông Vệ</LOC> thuộc các xã <LOC>Hành_Tín_Tây</LOC> , <LOC>Hành_Thiện</LOC> ( <LOC>huyện Nghĩa_Hành</LOC> ) , <LOC>Nghĩa_Hiệp</LOC> ( <LOC>huyện Tư_Nghĩa</LOC> ) và <LOC>Đức_Lợi</LOC> ( <LOC>huyện Mộ_Đức</LOC> ) cành tre , chuối ngã đổ ngổn_ngang .
+303	Đi trên con đường làng bùn đất lẹp_nhẹp , ông <PER>Lý Minh Hưng</PER> , cán_bộ <LOC>xã Nghĩa_Hiệp</LOC> , nói : “ Nước <LOC>sông Vệ</LOC> dâng lên nhanh quá .
+304	Nhiều hộ chỉ kịp đưa con_cái đến các nhà kiên_cố tránh lũ .
+305	Bây_giờ lũ rút , ngoài đồng rau_màu nát dập , trong nhà lúa gạo ướt hết ” .
+306	Từ <LOC>Nghĩa_Hiệp</LOC> chúng_tôi về <LOC>Nghĩa_Phương</LOC> .
+307	Trên đường làng cũng bê_bết bùn , anh <PER>Nguyễn Chậm</PER> , xã_đội_phó <LOC>xã Nghĩa_Phương</LOC> , kể : “ 16 giờ hôm_qua ( 26-10 ) , bà_con đưa_tang thằng <PER>Hiệp</PER> đông lắm .
+308	Cái thằng thỉnh_thoảng lên cơn động_kinh đó mà ” .
+309	<PER>Hiệp</PER> bị lũ cuốn lúc 16 giờ ngày 24-10 , khi nước lũ dâng cao .
+310	Anh <PER>Chậm</PER> cùng bà_con chòm_xóm thuê ghe đi tìm .
+311	Đến trưa hôm_sau mới tìm được xác cách nơi bị nước cuốn chừng 600 m .
+312	Trong ngôi nhà nhỏ , bên bàn_thờ nghi_ngút khói_hương , bà <PER>Trần Thị Sa</PER> , mẹ của <PER>Hiệp</PER> ( 20 tuổi ) , kể : “ Anh nó , thằng <PER>Danh</PER> , phải vào <LOC>Nam</LOC> làm đủ nghề kiếm tiền gửi về nuôi vợ_con .
+313	Biết nhà khổ , nó bị bệnh động_kinh nhưng cũng đi học sửa xe , rồi che cái chòi sửa xe_đạp .
+314	Chiều hôm đó nước lũ dâng cao .
+315	Nó đi rồi ... đi luôn ” .
+316	Làng biển <LOC>Định_Tân</LOC> , <LOC>xã Bình_Châu</LOC> , <LOC>huyện Bình_Sơn</LOC> nằm sát cửa_biển <LOC>Sa_Kỳ</LOC> , bị xói_lở dữ_dội .
+317	Chị <PER>Nguyễn Thị Kinh</PER> nói : “ Hết ảnh_hưởng của bão số 6 , rồi bão số 7 và đến cơn áp_thấp này , sóng bổ sạt_lở dữ quá , chịu không thấu ” .
+318	Nhiều năm rồi sóng dữ xô ngã , cuốn trôi 30 ngôi nhà ở hai dãy trước .
+319	Bây_giờ 25 ngôi nhà dãy sau , trong đó có ngôi nhà của chị , đang chấp_chới bên mép biển theo từng cơn sóng dữ .
+320	Anh <PER>Cao Kiện</PER> nhà bị sập , phải che bạt ở tạm trong sân bóng , thở_dài nói : “ Bà_con ở đây sống bằng những chiếc ghe máy nhỏ hành_nghề lưới ba trên đầu ngọn sóng .
+321	Kiếm_ăn từng ngày đã khó nhưng mỗi năm phải bỏ ra 3 - 5 triệu đồng mua bao dồn cát , mua thân cây dương về làm bờ cừ chống_đỡ .
+322	Nhưng chống_đỡ cũng không nổi ” .
+323	Theo thống_kê của <ORG>Ban chỉ_huy phòng_chống lụt bão và tìm_kiếm cứu nạn tỉnh Quảng_Ngãi</ORG> , trong đợt mưa_lũ này toàn tỉnh có hai người chết .
+324	420 ngôi nhà bị sập hoặc ngập , trên 1.500 ha lúa và hoa_màu ngập , 3.145 m kênh mương thuỷ_lợi cùng 65 công_trình trên kênh bị sạt_lở , 21,6 ha hồ tôm bị hư_hỏng nặng .
+325	Nhiều khu dân_cư vùng_biển bị đe_doạ .
+326	Nhiều tuyến đường ở các huyện miền núi bị sạt_lở .
+327	Theo tính_toán ban_đầu , tổng thiệt_hại ở <LOC>Quảng_Ngãi</LOC> trong đợt lũ này lên đến trên 28,2 tỉ đồng .
+328	Làn_sóng phim <LOC>Hàn_Quốc</LOC> tràn vào <LOC>VN</LOC> , những cốt_truyện đơn_giản , quanh_đi_quẩn_lại vẫn là những chuyện tình tay ba , tay tư , những mảnh đời nghiệt_ngã ... nhưng vẫn khiến khán_giả xứ mình chờ_đợi hằng đêm ?
+329	Công_nghệ phim <LOC>Hàn_Quốc</LOC> có khác gì so với công_nghệ làm phim <LOC>VN</LOC> mà sao “ người ăn không hết kẻ lần không ra ” ?
+330	Phóng_viên <ORG>Tuổi_Trẻ</ORG> đã có_mặt ở xứ <LOC>Hàn</LOC> để xem phim của họ từ sau ... “ cánh_gà ” .
+331	Từ <LOC>thành_phố Seoul</LOC> đến phim_trường <LOC>Yangsuri</LOC> ( thuộc <LOC>tỉnh Gyeongy_Ri</LOC> ) khoảng 100 km .
+332	Đây là một trong những phim_trường lớn nhất <LOC>Hàn_Quốc</LOC> ( <LOC>HQ</LOC> ) hiện_nay và còn là một khu du_lịch rất hút du_khách năm châu .
+333	Giá vé cho mỗi khách vào tham_quan là 3.000 won ( khoảng 3 USD ) .
+334	Khám_phá <LOC>Yangsuri</LOC>
+335	Cả đoàn lục_tục lên xe , bác tài_xế <MISC>người Hàn</MISC> mỉm cười thân_thiện , ông bảo : “ Cô muốn gãy chân sao mà đòi đi bộ ? ” , rồi ông đưa tôi xem bản_đồ phim_trường .
+336	Tôi ... choáng .
+337	Ông <PER>Kim Jeong Ho</PER> , quản_lý phim_trường , cho biết : “ Phim_trường <LOC>Yangsuri</LOC> rộng hơn 120 ha , trong đó 28 ha là diện_tích xây_dựng các trụ_sở , toà nhà chính gồm sáu phim_trường nội ( quay nội_cảnh ) theo nhiều diện_tích khác nhau : lớn , vừa , nhỏ và đặc_biệt ( thiết_kế qui_mô nhằm phục_vụ những phim dùng kỹ_xảo , 3D ) ” .
+338	Chỉ nói riêng diện_tích thì phim_trường này lớn hơn cả những đại trang_trại ở <LOC>VN</LOC> , còn phim_trường được xem là lớn nhất <LOC>VN</LOC> trong tương_lai cũng chỉ trên 10 ha vừa được xây_dựng từ ngày 29-10 tại <LOC>Bình_Dương</LOC> do <ORG>Công_ty TVM</ORG> đầu_tư , phim_trường đang sử_dụng được xem là “ đồ_sộ ” nhất hiện_nay thì rộng 8.000 m² của <ORG>Công_ty BHD</ORG> !
+339	Nếu một năm <LOC>HQ</LOC> sản_xuất trên 100 bộ phim thì hơn 60 bộ phim thực_hiện tại phim_trường <LOC>Yangsuri</LOC> .
+340	Tất_cả qui_trình làm phim đều được thực_hiện tại đây từ thiết_bị , phòng thu , âm_thanh , ánh_sáng , hậu_kỳ ... , nói_chung là từ_A_đến_Z .
+341	Xe lăn bánh , tôi bắt_đầu khám_phá một thế_giới khác sau những gì mình đã xem mỏi_mắt trên tivi khi còn ở bên nhà .
+342	Thật_tình ban_đầu tôi đoán có_lẽ phim_trường ở đây cũng sẽ na_ná như <LOC>VN</LOC> , dựng lên với những vật_liệu đơn_giản , bình_thường , hơn chăng là kỹ_thuật quay_phim của họ giỏi nên lên hình trông đẹp hơn , bắt_mắt hơn !
+343	Thế nhưng , xe càng vào sâu cảnh_trí càng ấn_tượng với những khóm hoa nở_rộ mọc hai bên đường đi , những con đường dốc ngoằn_ngoèo , những khu nhà xưa , nhà cổ , nhà hiện_đại được phân_chia theo từng khu riêng_biệt , giống như nhà thật có người đang ở , xa_xa là đồi_núi trập_trùng .
+344	Cô bạn đồng_nghiệp đi cùng tôi thốt lên : “ Đây mới đúng là ... phim_trường , mọi thứ quá hoành_tráng , y_như thật ” .
+345	Mà đúng là hoành_tráng thật .
+346	Vào khu nhà xưa được xây_dựng theo mô_hình triều_đại Choson gọi là khu nhà <LOC>Woon-dang</LOC> , ai cũng phải công_nhận “ giống như thật ” .
+347	Hàng chục dãy nhà được thiết_kế bề_thế .
+348	Nhà quan_lại trang_trọng , tầng_lớp rõ_rệt , từng chi_tiết mái ngói chạm_trổ công_phu , màu_sắc tinh_tế .
+349	Dãy nhà của “ dân_đen ” cũ_kỹ , thô_mộc , đậm_nét cổ_xưa .
+350	Ông <PER>Kim Jeong Ho</PER> rất tự_hào khi nói khu nhà <LOC>Woon-dang</LOC> này được đem nguyên_mẫu từ khu <LOC>Jongno</LOC> thuộc <LOC>thành_phố Seoul</LOC> lên đây , “ vì chúng_tôi muốn mọi thứ giống như thật , từ mái ngói , mái tranh đến tấm ván , cánh cửa lên phim phải thật đẹp , thật giống và cũng để khách sau khi xem phim có dịp đến đây chiêm_ngưỡng nó ” .
+351	<LOC>Yangsuri</LOC> còn tồn_tại hai phim_trường của hai bộ phim nổi_tiếng trước_đây .
+352	Đó là phim Chihwaseon , nói về hoạ_sĩ nổi_tiếng <PER>Jang Seung</PER> của <LOC>HQ</LOC> thế_kỷ 19 , do <PER>Im Kwon Tae</PER> đạo_diễn , đoạt giải đạo_diễn xuất_sắc tại Liên_hoan_phim <LOC>Cannes</LOC> năm 2002 .
+353	Bối_cảnh phim là một ngôi làng cổ , các khu chợ cổ , cũ_kỹ , dài tăm_tắp .
+354	Khi quay các bối_cảnh xưa ở đây , các nhà làm phim có_thể đặt nhiều máy quay để một lúc có_thể lấy được nhiều hình_ảnh từ mọi góc_độ mà không sợ “ dính ” những bối_cảnh rườm_rà của cuộc_sống hiện_đại .
+355	Ngôi nhà của nhân_vật chính trong phim nằm khuất trong một con đường nhỏ , xung_quanh là bức tường rào bằng đất mọc đầy hoa dại .
+356	Mọi vật_dụng trong nhà đều được bài_trí sống_động , tự_nhiên , từ bộ ly bằng đất_nung đến cái chén cũ sau nhà_bếp .
+357	Mọi người tranh_thủ bấm máy lia_lịa như muốn thu vào máy mình tất_cả khung_cảnh tuyệt đẹp .
+358	Tôi đưa ánh mắt tò_mò nhìn quanh , nhìn người phục_vụ tỉ_mỉ sửa lại cánh cửa , chỉnh lại miếng đất có trồng cây bí_đỏ trước nhà .
+359	Cô nói : “ Chúng_tôi chăm_sóc nơi này như chăm_sóc ngôi nhà của mình , nếu bộ phim được dân_chúng yêu thích thì nơi đây là địa_điểm họ thấy tận_mắt bối_cảnh trong phim ” .
+360	Phim_trường thứ hai là của bộ phim đem lại doanh_thu bậc nhất <LOC>HQ</LOC> - JSA ( Khu_vực phi quân_sự - phim đã có DVD tại <LOC>VN</LOC> từ rất lâu ) , kể về cuộc xung_đột Nam - Bắc <LOC>Triều_Tiên</LOC> do diễn_viên <PER>Song Kang Ho</PER> , <PER>Lee Byung Hun</PER> , <PER>Lee Young Ae</PER> đóng .
+361	Tất_cả bối_cảnh trong phim như thế_nào đều được giữ nguyên_vẹn như đài quan_sát của phía <LOC>Hàn_Quốc</LOC> cao chót_vót .
+362	Đồn biên_phòng của <LOC>Cộng_hoà dân_chủ nhân_dân Triều_Tiên</LOC> đậm một màu xanh , im_lìm .
+363	Nhìn toà nhà <LOC>Bàn_Môn_Điếm</LOC> ai_nấy đều thốt lên sao giống quá , qui_mô quá .
+364	Một đoàn khách tham_quan hơn 50 học_sinh chỉ_trỏ , chụp hình và xuýt_xoa : “ Chỗ này anh <PER>Lee Byung Hun</PER> ( diễn_viên trong phim ) đứng nè , anh ấy đọc thơ ở chỗ này , chỗ này anh ấy bị đánh ... ” .
+365	“ Bộ sưu_tập 200.000 tiếng_động ”
+366	Xem cảnh_trí một phim_trường được xây_dựng chỉ để quay cảnh toà_án thôi cũng đủ thấy các nhà làm phim <LOC>HQ</LOC> rất nghiêm_túc , phim_trường giống y_như thật , thậm_chí đẹp hơn , qui_mô hơn cả toà_án thật ngoài đời mà chúng_tôi từng được tham_quan .
+367	Vào khu_vực hậu_kỳ thì phải im_phăng_phắc , không được chụp hình và không được nói_chuyện .
+368	Đi ngang phòng thu tiếng_động ( sound design studio ) , tôi ghé_mắt nhìn vào .
+369	Ngạc_nhiên thấy sao giống đạo_cụ trong phim <LOC>VN</LOC> quá , cũng đủ thứ ngổn_ngang , thau , thùng , cửa , cây , lá khô và cả ... đất , cát ...
+370	Hỏi cô hướng_dẫn_viên <PER>Ahn Me Youn</PER> , cô giải_thích : không phải phòng thu bề_bộn mà đó là những vật_liệu nhân_viên kỹ_thuật sưu_tầm để tạo âm_thanh .
+371	Có khoảng hơn 200.000 tiếng_động khác nhau được sưu_tầm và lưu_giữ trong thư_viện âm_thanh của hệ_thống phòng thu này .
+372	Cô <PER>Youn</PER> còn cho biết thêm : phần_lớn những mô_hình thông_thường như phòng_ốc , nhà_cửa các bộ phim_truyền_hình dài tập đều được dựng sẵn .
+373	Tuỳ theo phim mà thay_đổi cách trang_trí .
+374	Khi cần quay bối_cảnh nào , bộ_phận kỹ_thuật đáp_ứng ngay sau đó chỉ vài phút ( còn ở <LOC>VN</LOC> nhanh lắm cũng 2 - 3 ngày ) .
+375	Nhưng có những cái cần thời_gian thì họ vẫn “ chậm_chạp ” theo thời_gian .
+376	Bộ phim có sự kết_hợp các kỹ_thuật máy_tính và các công_nghệ hiện_đại với kinh_phí 2,6 triệu USD được thực_hiện trong bảy năm .
+377	Khu_vực phim_trường quay ngoại_cảnh của <LOC>Yangsuri</LOC> thì bát_ngát , và nói_chung , muốn sao có vậy với sông_ngòi , núi_non , nhà_cửa ...
+378	Đứng trên đồi cao nhìn xuống là từng khu nhà liên_hợp nối_tiếp nhau , tuỳ từng bối_cảnh phim yêu_cầu để dựng lên .
+379	Siêu_thị , trung_tâm mua_sắm , nhà chờ xe_buýt ... tất_cả đều có sẵn .
+380	Thời_điểm chúng_tôi đến có ba bộ phim đang thực_hiện ngoại_cảnh tại đây .
+381	Từng miếng xốp được quét màu dựng thành ngôi nhà để phục_vụ cho một bộ phim hành_động có cảnh quay cháy nổ .
+382	Hàng chục thân gỗ đang được dựng lên để thành ... rừng cây , phía xa_xa là cánh đồng_cỏ mênh_mông với những ngôi nhà ẩn_hiện sau những ngọn đồi , nhưng ngay phía bên kia là phim_trường cho những cảnh quay về biển - biển nhân_tạo ! ...
+383	Hôm_nay có bộ phim cổ_trang của đạo_diễn <PER>Kim Dae Woo</PER> ( là tác_giả kịch_bản_phim Scandal , đưa tên_tuổi diễn_viên <PER>Bae Jong Joon</PER> lên hàng ngôi_sao phim <LOC>HQ</LOC> ) , chúng_tôi tranh_thủ cơ_hội muốn được nhìn tận_mắt .
+384	Ông <PER>Kim Jeong Ho</PER> sau vài phút suy_nghĩ , gọi điện_thoại cho chủ_nhiệm đoàn phim , và gật đầu đồng_ý .
+385	Nhưng trước khi vào hiện_trường ông dặn_dò rất kỹ : “ Đây là một ngoại_lệ , chưa bao_giờ đạo_diễn cho người lạ vào trong khi đoàn phim đang quay .
+386	Các anh_chị không được chụp hình , quay_phim và trò_chuyện lớn_tiếng ” .
+387	Đáng tiếc diễn_viên chính của phim <PER>Han Suk Kyu</PER> ( diễn_viên trong phim Shiri , rất nổi_tiếng ) hiện đang hoá_trang nên không đồng_ý tiếp_xúc .
+388	Bộ_phận thiết_kế đang bài_trí cảnh quay trong một ngôi nhà gỗ dựng tạm .
+389	Người nào cũng tập_trung chăm_chú cho công_việc .
+390	Do thu âm trực_tiếp nên hiện_trường quay được cách_âm rất kỹ , không hề có một tiếng_động từ bên ngoài lọt vào .
+391	Tranh_thủ lúc đổi cảnh quay , đạo_diễn <PER>Kim Dae Woo</PER> bật_mí về nội_dung và cũng là tiếp_thị phim với chúng_tôi : “ Hấp_dẫn và có nhiều cảnh nóng_bỏng hơn cả Scandal , chỉ riêng cảnh quay này mà có đến ba camera được đặt theo mỗi góc khác nhau để có_thể lấy cận , trung và toàn_cảnh .
+392	Hãy đón xem phim ! ” ...
+393	Cô bạn đồng_nghiệp đến từ <LOC>Thượng_Hải</LOC> , <LOC>Trung_Quốc</LOC> sau hơn hai giờ chen_lấn giữa một rừng vệ_sĩ vừa chui được ra đã vui_sướng hét lên : “ Tôi chụp được ảnh <PER>Kwon Sang Woo</PER> rồi ... ! " , nhưng khi xem ảnh chỉ thấy những cái lưng to_bè của các chàng vệ_sĩ !
+394	Diện_kiến “ sao ” !
+395	Buổi tiệc dành cho khách mời và các nhà làm phim khối <ORG>APEC</ORG> trong khuôn_khổ Liên_hoan_phim quốc_tế <LOC>Pusan</LOC> chẳng khiến chúng_tôi mặn_mà .
+396	Lang_thang trong hành_lang khách_sạn , chúng_tôi phát_hiện một căn phòng có_vẻ rất bí_mật khi có hai , ba vệ_sĩ đứng canh trước cửa phòng .
+397	Mấy phút sau lại có một người hé cửa ra nhìn .
+398	Tò_mò , chúng_tôi đứng lại .
+399	Cô bạn đi cùng giỏi <MISC>tiếng Hàn_Quốc</MISC> ( <LOC>HQ</LOC> ) sau một hồi thăm_dò , đã ồ lên : “ Ngôi_sao điện_ảnh <PER>Kwon Sang Woo</PER> đang trong căn phòng này ! ” .
+400	Hỏi người phụ_trách thông_tin của ngôi_sao này thì lại nhận được lời phủ_nhận : “ Không phải anh ấy , là người khác .
+401	Anh ấy ở lầu 1 , chuẩn_bị cho buổi họp_báo sắp tới .
+402	Các anh_chị xuống đó đi ” .
+403	Nhưng “ tin mật_báo ” khuyên chúng_tôi cứ đứng chờ ...
+404	Cửa phòng bật mở , đích_thị là <PER>Kwon Sang Woo</PER> bước ra , chúng_tôi lật_đật mở máy_ảnh nhưng các vệ_sĩ cao_to của <PER>Kwon Sang Woo</PER> đưa tay lên che ngay : “ Không được chụp ảnh .
+405	Không được chụp ảnh ... ” .
+406	Bốn cận_vệ của <PER>Kwon Sang Woo</PER> xếp thành một hàng đón anh vào ... nhà_vệ_sinh và “ bọc_lót ” anh trở_lại căn phòng cũ rồi đóng cửa im_lìm .
+407	Không chịu_thua , chúng_tôi “ túm ” được anh quản_lý của <PER>Kwon Sang Woo</PER> nhưng anh này cũng lắc_đầu từ_chối : “ Ở <LOC>HQ</LOC> có qui_tắc nếu nhà_báo muốn phỏng_vấn các ngôi_sao phải thông_qua người quản_lý , có hẹn trước và gửi câu hỏi trước .
+408	Dù chúng_tôi biết bạn là nhà_báo <LOC>VN</LOC> sang nhưng cũng không_thể khác hơn .
+409	Hẹn gặp lại tại buổi họp_báo lúc 8 g ... ” .
+410	Chúng_tôi quay trở_lại tiền_sảnh khách_sạn .
+411	Trời ạ , trước_mắt tôi là bốn hàng người hầu_hết là phóng_viên trong và ngoài nước , ước_chừng khoảng gần 500 người , xếp_hàng từ 6 g chiều để vào phòng họp_báo ra_mắt bộ phim Running wild của đạo_diễn <PER>Kim Soong Soo</PER> ( kinh_phí 8 triệu USD ) với sự tham_gia của <PER>Kwon Sang Woo</PER> và <PER>Yoo Ji Tae</PER> ( diễn_viên trong phim Old boy ) .
+412	Tôi nghĩ nếu xếp_hàng thì mình thua .
+413	Thế_là tôi quyết_định “ đi đường tắt ” , len_lỏi giả_vờ đến chụp hình cái poster gần cửa phòng họp_báo .
+414	Đúng lúc cửa phòng mở ra tôi lẻn vào trước_tiên .
+415	Chưa kịp đứng yên thì cánh nhà_báo dồn_ép nhau tới_tấp .
+416	Lưng tôi đau_nhói vì thân chiếc máy_quay_phim đập mạnh vào .
+417	Anh bạn <ORG>Đài_truyền_hình MBC</ORG> càu_nhàu khi nhìn thấy cái máy chụp hình bé_tí trên tay tôi .
+418	Liếc cái máy_quay_phim to_đùng , tôi hiểu anh ta nghĩ gì nên đưa ngay thẻ báo_chí của mình cho anh ta xem , lúc đó anh ta mới chịu ngưng không đẩy tôi mạnh_bạo nữa , “ đồng_nghiệp mà ! ” .
+419	Đèn flash chớp liên_tục dù <PER>Kwon Sang Woo</PER> chưa xuất_hiện .
+420	Rồi sự chờ_đợi cũng được đáp trả , nhiều tiếng hò_reo “ <PER>Kwon Sang Woo</PER> ” .
+421	Và kia , đạo_diễn <PER>Kim Soong Soo</PER> , <PER>Kwon Sang Woo</PER> và <PER>Yoo Ji Tae</PER> cùng các diễn_viên đi từ cánh_gà bước ra sân_khấu .
+422	Xung_quanh là các cận_vệ xếp thành hàng dài .
+423	Tuy phim sẽ ra_mắt vào tháng mười_hai nhưng nhân_dịp liên_hoan_phim nhà sản_xuất đã tận_dụng ngay cơ_hội để quảng_bá , dù trước đó lúc bộ phim mới khởi quay đã được bán cho <ORG>Hãng Amuse Entertaiment</ORG> <LOC>Nhật_Bản</LOC> tại Liên_hoan_phim <LOC>Cannes</LOC> với giá rất cao mà đến giờ nhà sản_xuất vẫn chưa tiết_lộ cho báo_giới biết .
+424	Nhưng có_thể nói đây là bộ phim thứ ba của <LOC>HQ</LOC> bán cho nước_ngoài với giá cao như_vậy sau Spring day và Duelist .
+425	Buổi ra_mắt bộ phim đơn_giản , ngắn_gọn , các diễn_viên phát_biểu cũng rất ngắn , chủ_yếu giới_thiệu các vai diễn trong phim , làm_dáng cho nhà_báo chụp hình trước poster phim và ... rút_lui .
+426	Các ngôi_sao lại biến đi nhanh_chóng làm nhiều người , nhất_là giới phóng_viên nước_ngoài , ồ lên thất_vọng .
+427	Tôi nhủ thầm : “ Ngẫm ra diễn_viên <LOC>VN</LOC> của mình sao dễ_thương quá , gần_gũi với người hâm_mộ quá , hay tại họ chưa trở_thành sao đích_thực ! ” .
+428	“ Giá ” của tài_tử <LOC>Hàn</LOC> ?
+429	Tính đến tháng 10-2005 đã có 194 bộ phim <LOC>HQ</LOC> xuất_khẩu trong năm nay , đạt doanh_thu 58 triệu USD , tăng 88% so với 200.000 USD của 15 bộ phim năm 1995 .
+430	Một trong những bí_quyết thành_công của phim <LOC>HQ</LOC> là sự quan_tâm đặc_biệt của chính_phủ dành cho điện_ảnh như đầu_tư 260 triệu USD cho điện_ảnh , chi_phí hỗ_trợ 70% các phim_trường , trường đào_tạo , nhiều chính_sách mở đối_với sản_xuất phim_ảnh , duy_trì 106 ngày / năm chiếu_phim trong nước , thành_lập uỷ_ban phim_ảnh để giúp sản_xuất và quảng_bá , phân_phối phim <LOC>Hàn</LOC> ...
+431	Đi theo chúng_tôi trong suốt những ngày ở <LOC>HQ</LOC> , anh_chàng hướng_dẫn_viên du_lịch <PER>Melvin Kim</PER> luôn tự_hào khi nhắc đến phim <LOC>HQ</LOC> cũng như các diễn_viên xứ <LOC>Hàn</LOC> .
+432	<PER>Kim</PER> kể rành_rọt câu_chuyện diễn_viên <PER>Bae Jong Joon</PER> ký được hợp_đồng quảng_cáo trị_giá 1 triệu USD với <ORG>Công_ty Sony</ORG> của <LOC>Nhật</LOC> ngay trên đất <LOC>Nhật</LOC> , cao hơn cả <PER>Tom Cruise</PER> khi quảng_cáo cho sản_phẩm này trước đây ở <LOC>Mỹ</LOC> .
+433	Có_thể nói <PER>Bae</PER> là một trường_hợp ngoại_lệ và đầu_tiên bởi <ORG>Công_ty Sony</ORG> <LOC>Nhật</LOC> chưa bao_giờ sử_dụng hình_ảnh người nước_ngoài quảng_bá cho sản_phẩm của mình ngay trên xứ_sở <LOC>Phù_Tang</LOC> .
+434	Và dĩ_nhiên hợp_đồng được ký khi công_ty đánh_hơi được tầm ảnh_hưởng của <PER>Bae</PER> sau khi bộ phim Chuyện tình mùa đông phát_sóng tại <LOC>Nhật</LOC> và hút được một làn_sóng hâm_mộ khổng_lồ của giới trẻ <LOC>Nhật</LOC> .
+435	Không_những vậy <PER>Bae</PER> còn đem lại cho ngành du_lịch <LOC>HQ</LOC> khoảng 1 tỉ USD .
+436	Bởi sau khi bộ phim Chuyện tình mùa đông của anh phát_sóng tại <LOC>Nhật</LOC> , lượng khách bay từ <LOC>Nhật</LOC> sang <LOC>Hàn</LOC> tăng 30% , hằng ngày trung_bình có khoảng 800 du_khách <LOC>Nhật</LOC> bay đến <LOC>đảo Nami</LOC> nơi được chọn làm bối_cảnh trong bộ phim Chuyện tình mùa đông để tham_quan và chụp ảnh lưu_niệm !
+437	Nếu so_sánh mức lương trung_bình hằng tháng của dân xứ <LOC>Hàn</LOC> khoảng trên_dưới 1,5 triệu won ( tương_đương 1.500 USD ) thì cũng hiểu thu_nhập của giới điện_ảnh không_thể thấp hơn , nhất_là thời_kỳ phim_ảnh <LOC>HQ</LOC> đang nở_rộ , sự cạnh_tranh là quyết_liệt .
+438	Tuy_nhiên giới điện_ảnh <LOC>HQ</LOC> cho biết : tuỳ từng cấp_độ diễn_viên , từ thường_thường bậc trung đến có chút tên_tuổi thì catsê khoảng 1 - 10 triệu won cho một tập phim_truyền_hình .
+439	Còn diễn_viên hạng “ siêu_sao ” như <PER>Kwon Sang Woo</PER> , <PER>Kim Nam Joo</PER> , <PER>Kim Hee Sun</PER> , <PER>Moon Geun Young</PER> , <PER>So Ji Sub</PER> , <PER>Lee Young Ae</PER> , <PER>Kim Hyun Joo</PER> ... thì trên_dưới 20 triệu won / tập .
+440	<PER>Bae Jong Joon</PER> trước đây cũng chỉ được trả vài chục triệu cho một tập phim , nhưng từ sau bộ phim Chuyện tình mùa đông thu_hút được khán_giả <LOC>châu Á</LOC> thì đối_với giới bầu show , không có lý_do gì không cho “ sao ” này lên dàn phóng “ hoả_tiễn catsê ” , đỉnh_điểm đến lúc này là bộ phim anh vừa tham_gia Thái_vương_tứ_thần_ký dài 40 tập , catsê một tập là 100 triệu won .
+441	Đó là chưa tính tổng hoa_hồng doanh_thu ăn_theo phim , quảng_cáo theo phim ...
+442	Nếu tính nhẩm , sau khi bộ phim công_chiếu thì số tiền <PER>Bae</PER> có được sơ_sơ gần 5 tỉ won ( tương_đương khoảng 790 tỉ đồng <LOC>VN</LOC> ! ) .
+443	Chưa kể việc <PER>Bae</PER> còn có lợi_nhuận từ <ORG>Công_ty giải_trí BOSP</ORG> do anh làm_chủ .
+444	Đó mới chỉ là việc đóng phim , chưa tính đến việc các ngôi_sao làm quảng_cáo .
+445	Đứng đầu phái_đẹp về quảng_cáo hiện_nay là ngôi_sao trẻ <PER>Moon Geun Young</PER> .
+446	Cô đang được xem là nữ_hoàng quảng_cáo của xứ_sở kim_chi .
+447	Ngay từ <LOC>sân_bay Incheon</LOC> , nụ cười xinh_xắn , điệu nhảy trẻ_trung và khuôn_mặt thiên_thần của cô đã kéo ánh mắt của hàng ngàn du_khách đến với nhãn_hiệu điện_thoại <ORG>Samsung</ORG> trên khắp các màn_hình lớn ở sân_bay .
+448	Ngoài đường_phố <LOC>Pusan</LOC> hay <LOC>Seoul</LOC> đều giăng đầy ápphích quảng_cáo của cô cho nhiều nhãn_hiệu sản_phẩm thời_trang , mỹ_phẩm .
+449	Còn <PER>Kwon Sang Woo</PER> thì bận_rộn với hàng_loạt hợp_đồng quảng_cáo tới_tấp mấy tháng qua với doanh_thu không dưới con_số 2 tỉ won .
+450	Dĩ_nhiên để có thu_nhập như “ sao ” và để trở_thành “ sao ” không phải là chuyện đơn_giản .
+451	Mấy_ai biết trước đây <PER>Bae</PER> chỉ là người cầm đèn trong đài_truyền_hình hay <PER>Kwon Sang Woo</PER> , <PER>Won Bin</PER> chỉ là những chàng trai xuất_thân từ tỉnh_lẻ .
+452	Trong cuộc gặp_gỡ với giới báo_chí <LOC>VN</LOC> tại <ORG>Bộ Văn_hoá - du_lịch HQ</ORG> , ông <PER>Park Yang Woo</PER> , cục_trưởng <ORG>Cục Công_nghiệp phát_triển văn_hoá HQ</ORG> , cho biết : “ Điện_ảnh vẫn là một kênh quan_trọng trong chiến_lược quảng_bá hình_ảnh của đất_nước chúng_tôi .
+453	Sự cảm_nhận của mọi người trên thế_giới về <LOC>HQ</LOC> qua điện_ảnh khiến chúng_tôi phải tìm hướng đi đúng và thiết_thực .
+454	Chúng_tôi sẽ có những chính_sách thích_hợp cho chiến_lược dài_hạn về điện_ảnh .
+455	Những chính_sách bảo_hộ , luật điện_ảnh , hỗ_trợ nguồn nhân_lực ... ” .
+456	Báo vừa đăng tin ông <PER>Trần Kim Long</PER> - chủ_tịch <ORG>UBND Q. Gò_Vấp</ORG> ( <LOC>TP. HCM</LOC> ) - bị bắt , tôi liền nhận được mấy cú điện_thoại của các bác hưu_trí <LOC>P. 3</LOC> , <LOC>Gò_Vấp</LOC> : “ Vậy là thành_công được một_nửa rồi , nhà_báo ạ ... ” .
+457	Đã hơn ba năm kể từ khi tôi đến khu ao cá ( <LOC>P. 3</LOC> , <LOC>Gò_Vấp</LOC> ) thực_hiện một_số bài viết theo yêu_cầu bạn_đọc về việc UBND quận phá vỡ qui_hoạch , cũng là hơn ba năm tôi được các bác kể cho nghe từng sự_kiện , từng bước_tiến , bước lùi của quá_trình đấu_tranh , khiếu_nại .
+458	Cuộc đấu_tranh của các bác đã bắt_đầu trước đó nhiều năm , từ 1999 .
+459	Ở nhà mỗi người , đơn khiếu_nại , tài_liệu chồng từng xấp dày ...
+460	Chuyện kể của bà <PER>Huỳnh Thị Thống</PER>
+461	Năm 1999 - 2000 .
+462	Thấy mấy người đến đo đo , vẽ vẽ bên con hẻm sát nhà , chắc là sắp tiến_hành mở_rộng , không biết nhà mình có bị đụng_chạm gì , có phải dời sân , thu_hẹp nhà không ...
+463	Té_ra lại là chuyện lớn , không phải nhà mình bị thu vào để mở_rộng hẻm mà là con hẻm bị người khác đổ gạch đá xây thành nhà .
+464	Hỏi , họ đưa giấy_tờ mua_bán đã được phường xác_nhận .
+465	Sao lại như_thế được ?
+466	Con hẻm là lối đi của cả tổ 95 này , không chỉ là tiện_lợi mà_còn là lối thoát hiểm nữa .
+467	Hẻm chung , đất công , sao gia_đình ông hàng_xóm lại đứng ra bán được , sao uỷ_ban phường lại xác_nhận được ?
+468	Vô_lý quá .
+469	Bà_con cả tổ đều đồng_lòng ký_tên vào đơn khiếu_nại .
+470	UBND phường khăng_khăng với quan_điểm : đây không phải hẻm chung mà là đất thuộc sở_hữu của nhà ông hàng_xóm .
+471	Không_thể chấp_nhận được .

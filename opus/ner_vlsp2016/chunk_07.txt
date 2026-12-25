@@ -1,0 +1,236 @@
+1652	Năm đó tôi thắng lớn , hai vụ mỗi năm tôi thu khoảng 4 - 5 tấn / ha .
+1653	Tội_nghiệp mấy ảnh , nhiều người ở luôn từ đó đến giờ ” ...
+1654	Tôi còn nhớ ông <PER>Năm Khương</PER> , bạn tôi , còn thách_đố nếu làm được hai vụ lúa mỗi năm thì ổng sẽ làm_thịt con trâu cày của ổng để đãi bà_con ăn_mừng .
+1655	Lúc đó bà_con ở đây đâu ai tin là sẽ làm được hai vụ lúa trên đất này .
+1656	Vậy_mà mấy chú làm thiệt và thắng thiệt với hai vụ trên đất phèn .
+1657	Không chỉ ông <PER>Năm Khương</PER> , mà_còn cả tôi cũng quyết mất con trâu cho cả làng vì mừng quá .
+1658	Không mừng sao được , vì vậy là ở đất này không sợ đói nữa ! ” .
+1659	Gieo những hạt_giống mới
+1660	Hai_mươi năm , một khoảng thời_gian không phải là dài trước những đổi_thay của <LOC>vùng Đồng_Tháp_Mười</LOC> .
+1661	Nhưng trong chừng ấy năm , đã có không ít những công_trình , đề_tài nghiên_cứu khoa_học phát_triển cây lúa tại địa_phương đã được đưa vào phục_vụ sản_xuất .
+1662	Trong số đó , nổi_bật là những đề_tài nghiên_cứu về các giống lúa như “ Nghiên_cứu chọn_lọc và phát_triển các giống lúa mới ” với hàng trăm giống lúa trong và ngoài nước được trung_tâm nghiên_cứu chọn_lọc có giá_trị kinh_tế cao , phù_hợp với môi_trường đất <LOC>vùng Đồng_Tháp_Mười</LOC> , điển_hình là bộ giống lúa ngắn ngày có giá_trị xuất_khẩu như IR60A , IR64 , IR66 và giống IR59606 được công_nhận là giống lúa quốc_gia ...
+1663	Nói như bác nông_dân <PER>Nguyễn Tâm Ninh</PER> thì chính các cán_bộ của trung_tâm đã gieo những hạt_giống tốt vào cánh đồng phèn_chua cỏ cháy của <LOC>vùng Đồng_Tháp_Mười</LOC> này .
+1664	Còn bác <PER>Út Ni</PER> thì phấn_khởi ra_mặt : “ Nói thật , bây_giờ chỉ cần làm 2 mẫu ruộng thôi đã thu_hoạch bằng nhà tôi hồi đó làm 15 mẫu .
+1665	Ngay cả bản_thân tôi cũng thấy lo khi mấy chú ở trung_tâm đưa ra cái việc trồng hai vụ .
+1666	Mà cũng đúng thôi , từ đời ông nội rồi đến đời cha , rồi tới đời tôi , có thấy cái việc này bao_giờ đâu ” .
+1667	Để có được những thành_quả như hôm_nay các anh đã phải đánh_đổi bằng nhiều thứ , trong đó có cả tuổi thanh_xuân của mình .
+1668	<LOC>Đồng_Tháp_Mười</LOC> giờ_đây đã có đường_nhựa .
+1669	Điện_lưới quốc_gia đến với các hộ gia_đình .
+1670	Nhưng chiều về trên <LOC>Đồng_Tháp_Mười</LOC> vẫn mênh_mông .
+1671	Mùa nước nổi những cánh đồng <LOC>Đồng_Tháp_Mười</LOC> vẫn trắng_xoá .
+1672	Chúng_tôi chợt nhớ đến câu_chuyện của kỹ_sư <PER>Phạm Đình Sô</PER> : “ Hồi ấy , lúc mới về đây , chiều đến mà được nghe tiếng khóc của trẻ_con là sướng lắm , vì mình lọt_thỏm vào một chốn hoang_vu ! ” .
+1673	Giờ <LOC>Đồng_Tháp_Mười</LOC> không còn là chốn hoang_vu , nhưng ở trung_tâm của các anh thì vẫn vắng_vẻ .
+1674	Tiến_sĩ <PER>Nguyễn Văn Thạc</PER> cho biết : “ Biên_chế của trung_tâm được 30 người , vậy_mà hiện_nay trung_tâm cũng chỉ có 25 cán_bộ khoa_học .
+1675	Tìm mãi vẫn không ra người , cứ nghe nói vô <LOC>Đồng_Tháp_Mười</LOC> là nhiều người đã lắc_đầu !
+1676	Những người trẻ bây_giờ vẫn còn cái nhìn <LOC>Đồng_Tháp_Mười</LOC> như hồi chúng_tôi mới vào .
+1677	Mà nghĩ_lại họ ngại cũng đúng , vì thật_ra các chế_độ đãi_ngộ chưa tạo được lực hấp_dẫn đối_với các bạn trí_thức trẻ ” .
+1678	Vì_thế một trong những nỗi lo của các anh ở trung_tâm là lo về đội_ngũ kế_thừa ...
+1679	Không_thể tìm thấy một người thứ hai như cô <PER>Như Mai</PER> .
+1680	Không chỉ là người phụ_nữ vô_địch bóng_bàn <LOC>VN</LOC> đầu_tiên , cô còn là người phụ_nữ <LOC>VN</LOC> đầu_tiên vô_địch đua xe_đạp , xe_gắn_máy , đua xe_hơi , lái máy_bay ... và nổi_danh ở cả lĩnh_vực sân_khấu ! 55 năm trước ...
+1681	Cách đây đúng 55 năm , vào ngày 11-11-1950 , đoạn ven <LOC>sông Sài_Gòn</LOC> từ <LOC>cầu Tân_Thuận</LOC> đến <LOC>bến Bạch_Đằng</LOC> đông_nghịt người hâm_mộ .
+1682	Người_ta đến để xem cuộc thi bơi 3.000 m trên sông .
+1683	Kỳ_thú hơn , cuộc thi không chỉ dành cho nam_giới , mà lần đầu_tiên có cả giới nữ tham_gia .
+1684	Dĩ_nhiên , số vận_động_viên ( VĐV ) nữ không nhiều , chỉ trên chục người và phần_lớn là người nước_ngoài .
+1685	Trong số rất ít phụ_nữ <LOC>VN</LOC> tham_gia , cô <PER>Như Mai</PER> là ứng_cử_viên số một .
+1686	Cuộc thi xuất_phát tại một sà_lan đặt trên <LOC>sông Sài_Gòn</LOC> khúc <LOC>cầu Tân_Thuận</LOC> .
+1687	Các VĐV bơi đến trước <LOC>khách_sạn Cửu_Long</LOC> bây_giờ và quay về .
+1688	<PER>Như Mai</PER> không chỉ về nhất phía nữ mà_còn qua_mặt vô_số các đấng nam_nhi !
+1689	Nhờ thế , cô được <ORG>Tổng_cuộc Bơi_lội Pháp - Việt</ORG> cấp một giấy chứng_nhận đã hoàn_thành cự_ly bơi ở sự_kiện đầu_tiên này .
+1690	Chuyện bơi không chỉ cho vui , cho khoẻ mà là một nghề kiếm sống của <PER>Như Mai</PER> .
+1691	Ngoài giờ đi làm trợ_lý cho một dược_sĩ , cô còn dạy thêm bơi_lội .
+1692	Lịch_sử bơi_lội <LOC>VN</LOC> không chỉ ghi tên <PER>Như Mai</PER> như là người đầu_tiên bơi vượt sông , mà năm 1964 cô còn được cử sang <LOC>Nhật</LOC> học một lớp đào_tạo huấn_luyện_viên ( HLV ) bơi_lội quốc_tế , nhân_dịp nước này tổ_chức Olympic 1964 .
+1693	Năm 1965 , cô tham_dự SEAP Games 3 tại <LOC>Malaysia</LOC> với tư_cách là HLV đội bơi <LOC>VN</LOC> .
+1694	Hiện cô vẫn còn giữ chiếc bằng HLV bơi_lội quốc_tế do <ORG>Uỷ_ban Olympic Nhật</ORG> cấp .
+1695	Chưa hết , trong ngày lễ khánh_thành <LOC>hồ bơi An_Đông</LOC> , cô đã làm mọi người tròn mắt ngạc_nhiên bằng màn biểu_diễn ... nhảy cầu ở vị_trí cao nhất !
+1696	Chỉ né bóng_đá và quyền_anh !
+1697	Nào chỉ có bóng_bàn , bơi_lội , nhảy_cầu , cô <PER>Như Mai</PER> còn tham_gia đua xe_đạp , xe_gắn_máy ( các loại <ORG>Mobylette</ORG> , <ORG>Solex</ORG> ) và đều qua_mặt tây đầm để đoạt giải nhất .
+1698	Cô cho tôi xem một loạt ảnh chụp ở một cuộc thi xe_đạp vào năm 1950 mà vạch xuất_phát lẫn đích đến đều ở trước Nhà_hát thành_phố bây_giờ .
+1699	Trong ấy , tôi đặc_biệt thích tấm ảnh cô <PER>Mai</PER> về nhất “ một mình một ngựa ” , và cạnh đó là một ông tây đang ra_sức phất chiếc cờ ô vuông đen - trắng .
+1700	Dù chỉ là kẻ hậu_sinh , không được chứng_kiến cảnh ấy , nhưng sao trong tôi vẫn trào_dâng một cảm_xúc bồi_hồi khó tả .
+1701	Chả trách sao nhiều độc_giả lớn tuổi khi xem_lại những tấm ảnh cũ_kỹ , nhoè_nhoẹt trong loạt bài “ Đấu_trường vinh_quang - ngày ấy & bây_giờ ” đều gọi điện cho biết không cầm được nước_mắt .
+1702	Trở_lại cuộc đua xe_đạp của cô <PER>Mai</PER> , thật thích_thú khi được nghe chuyện ban tổ_chức ngày ấy muốn các nữ VĐV vẫn phải giữ được cái duyên con_gái , bằng cách cứ đua đến trước cổng <LOC>Sở thú</LOC> ( <LOC>Thảo_cầm_viên</LOC> bây_giờ ) là phải dừng xe lại , có người phát cho một cây kim và sợi chỉ .
+1703	VĐV phải xỏ kim xong mới được leo lên xe chạy tiếp !
+1704	Cô <PER>Mai</PER> cười_ngất kể : “ Tụi tôi đua tất_cả 12 vòng ( tổng_cộng 30 km ) , nghĩa_là phải qua 12 lần xỏ kim .
+1705	Mấy vòng đầu còn đỡ , đến mấy vòng cuối quá mệt nên tay cứ run bần_bật , xỏ mãi mới được .
+1706	Nhưng cũng nhờ cái trò này mà tôi mới thắng được mấy bà đầm .
+1707	Họ đạp khoẻ lắm , nhưng đến lúc xỏ kim là lóng_nga_lóng_ngóng làm mãi không xong ” .
+1708	Vẫn chưa hết , cô <PER>Mai</PER> còn chơi luôn cả xe_hơi .
+1709	Nhờ ngày ấy đi làm cho các hãng dược , rồi đi dạy bơi , tiền_bạc cũng rủng_rẻng , cô bèn mua một chiếc xe_hơi để đi làm .
+1710	Năm 1954 , <ORG>Tổng_cuộc Xe_hơi VN</ORG> tổ_chức một cuộc đua xuất_phát từ <LOC>Sài_Gòn</LOC> lên <LOC>Đà_Lạt</LOC> , xuống <LOC>Nha_Trang</LOC> , quay trở_lại <LOC>Đà_Lạt</LOC> rồi về <LOC>Sài_Gòn</LOC> với tổng chiều dài 1.040 km .
+1711	Có trên 100 người tham_gia cuộc tranh tài , và không chỉ có <LOC>VN</LOC> mà rất nhiều khách quốc_tế cùng dự .
+1712	<PER>Như Mai</PER> ở cuộc đua ấy sử_dụng chiếc <ORG>Fregat</ORG> mang biển số NBF342 , và số xe dự thi là 24 .
+1713	Thân gái dặm_trường qua <LOC>Prenn</LOC> , xuống rồi lên <LOC>Ngoạn_Mục</LOC> và về đến <LOC>Sài_Gòn</LOC> an_toàn .
+1714	Trên đường đi , có một lần xe cô suýt rơi xuống vực ở <LOC>đèo Ngoạn_Mục</LOC> .
+1715	Ban tổ_chức đã hoảng_hốt lao đến hỏi có rút_lui không ?
+1716	Lạnh_lùng lắc_đầu , cô cùng người thợ_máy hì_hụi cứu chiếc xe đã xìa một bánh xuống bờ vực , sau đó lên ôm vôlăng chạy tiếp !
+1717	Dĩ_nhiên , <PER>Mai</PER> đã đứng nhất phía nữ và trên không ít phái nam ở cuộc đua xe_hơi đầu_tiên tại <LOC>VN</LOC> ấy .
+1718	Cũng nhờ lần thử_thách xe_hơi này thành_công , <PER>Như Mai</PER> xin và được giới_thiệu đi học lái máy_bay nhỏ .
+1719	Cô đã từng điều_khiển máy_bay trên ba giờ liên_tục , nhưng cuối_cùng phải bỏ vì ông_bà thân_sinh sợ phải đi nhận tiền_tuất !
+1720	Bà lão gần bát tuần ngồi trước mặt tôi cười lớn bảo : “ Sự_nghiệp thể_thao của tôi chỉ còn thiếu mỗi bóng_đá và quyền_anh .
+1721	Hai thứ đó thì tôi không dám đụng đến vì sợ vẹo mũi , xấu chết ! ” .
+1722	Sứ_giả <LOC>Việt</LOC> - <LOC>Nhật</LOC>
+1723	Mạnh_mẽ , táo_bạo , yêu_thích khám_phá những điều mới_mẻ - đó là đặc_tính của cô <PER>Như Mai</PER> .
+1724	Bên cạnh đó , trong cô còn có tính_cách của một người nghệ_sĩ .
+1725	Đã vậy , cô còn được má <PER>Bảy Phùng Há</PER> coi như con trong nhà ( vì chơi thân với người con má là bà <PER>Lý Bửu Trân</PER> - tự <PER>Bửu Chánh</PER> ) , nên trong cô <PER>Mai</PER> luôn có chỗ rất lớn dành cho sân_khấu , không kém thể_thao .
+1726	Nghiệp nghệ_sĩ của cô thì các báo lĩnh_vực sân_khấu đã nói rất nhiều , khi cùng người bạn tri_kỷ <PER>Kim Hoàng</PER> ( một cô đào_thương có tiếng của <ORG>gánh Năm Phỉ</ORG> lừng_danh ) lập nên <ORG>Đoàn ca_kịch Kim Hoàng - Như Mai</ORG> một thời vang bóng .
+1727	Và ngay_cả khi bước chân vào lĩnh_vực nghệ_thuật , cô <PER>Như Mai</PER> vẫn thể_hiện mạnh_mẽ lòng khao_khát khám_phá những chân_trời mới .
+1728	Như năm 1956 , cô <PER>Như Mai</PER> được tham_gia đoàn danh_thủ bóng_bàn <LOC>VN</LOC> đi thi_đấu , biểu_diễn tại <LOC>Philippines</LOC> .
+1729	Trong chuyến đi này , cô đào_thương <PER>Kim Hoàng</PER> cũng tháp_tùng để biểu_diễn văn_nghệ .
+1730	Sau đó , trong khi các danh_thủ bóng_bàn về nước thì hai cô gái trẻ tách đi sang <LOC>Nhật</LOC> .
+1731	Họ đã có những sô biểu_diễn được hoan_nghênh tại <LOC>Tokyo</LOC> .
+1732	Có một điều rất thú_vị , rất tự_hào ở chuyến đi này là sau khi thu_hình cả hai , đài_truyền_hình <LOC>Nhật</LOC> đã đưa họ một phong_bì tiền dày_cộp .
+1733	Nhận xong , hôm sau cả hai tìm đến giao cho chủ_bút tờ báo <ORG>Mainichi Daily News</ORG> là ông <PER>Tatsuo Shibata</PER> nhờ tặng <ORG>Hội Chữ_thập_đỏ</ORG> .
+1734	Trên báo ấy ra ngày 9-8-1956 đã đăng tin này và ảnh của cả hai cô .
+1735	Cũng trong dịp đi <LOC>Nhật</LOC> , hai cô đã học vũ_đạo <LOC>Nhật_Bản</LOC> , và mười năm sau họ đoạt HCV đại nhạc hội tại <LOC>miền Nam</LOC> bằng điệu vũ này .
+1736	Tờ <ORG>Mainichi</ORG> ngày 19-7-1966 cũng đã đăng tin này kèm theo hình_ảnh của cả hai trong điệu múa “ Sara_Odori ” .
+1737	<MISC>Người Nhật</MISC> đã xem <PER>Như Mai</PER> - <PER>Kim Hoàng</PER> như những sứ_giả bắc cầu nối tình giao_hảo của hai nước <LOC>Việt</LOC> - <LOC>Nhật</LOC> .
+1738	Nghe chuyện đời cô <PER>Như Mai</PER> , chúng_tôi chẳng biết làm gì hơn là kính_cẩn nghiêng_mình cảm_phục .
+1739	Đã nghe nói nhiều về những ngôi làng nói_trạng , làng cười ... , nhưng ngôi làng làm người_ta phải phát ... cáu thì chúng_tôi chỉ mới nghe lần đầu !
+1740	Một người bạn ở <LOC>Hà_Nội</LOC> cam_đoan với chúng_tôi : “ Đến đó mà không thốt lên câu : ông cáu lắm rồi ! ... thì tôi xin đi bằng đầu ! ” .
+1741	Tức đến “ no ” !
+1742	Đó là một ngôi làng cổ_kính , hiền_hoà nằm e_ấp sau những luỹ tre ven bờ <LOC>sông Thương</LOC> thuộc <LOC>xã Lãng_Sơn</LOC> , <LOC>huyện Yên_Dũng</LOC> , <LOC>tỉnh Bắc_Giang</LOC> .
+1743	Người_ta đồn rằng từ đứa trẻ lên năm lên sáu đến các cụ gần_đất_xa_trời đều có_thể làm khách “ lộn_ruột , lộn_gan ” và người_ta gọi đó là nghệ_thuật “ nói_tức ” ! ...
+1744	Chúng_tôi tìm đến một bô_lão nổi_tiếng trong làng về biệt_tài “ nói_tức ” để xin được “ thọ_giáo ” vài ngón_nghề .
+1745	Cụ ông chỉ cười mà rằng : “ Ối giời , nói cho người_ta phải tức , phải cáu chứ có phải chuyện cổ_tích đâu mà kể .
+1746	Các chú cứ đi một vòng quanh làng thì chắc_hẳn sẽ học được nhiều điều lắm đấy ! ... ” .
+1747	Chợ là hồn của làng - nghĩ thế , chúng_tôi rảo ra <LOC>chợ Đông_Loan</LOC> .
+1748	Phiên chợ sáng nay thật là đông vui , người_người í_ới mua_bán náo_nhiệt .
+1749	Một chị bán bánh_đa cười tươi_rói , chúng_tôi bước đến hỏi : “ Bao_nhiêu cái hả chị ? ” .
+1750	Vừa lận tiền vào lưng quần , chị_ta thủng_thẳng đáp : “ Chú không biết đếm à ? ” .
+1751	“ À không , giá bao_nhiêu một cái ? ” .
+1752	“ Hai nghìn ! ” .
+1753	“ Sao bánh của chị ngồi kia to hơn mà chỉ có một nghìn ? ... ” .
+1754	Chị bán bánh_đa bình_thản : “ Chú tinh mắt nhỉ ...
+1755	Chị kia đang ngồi mà chú cũng thấy được là to hơn của tôi đang đứng đấy ! ” .
+1756	Tiếng cười khúc_khích vang lên làm chúng_tôi đỏ mặt bỏ đi .
+1757	Lối vào chợ hẹp , một cụ bà đứng giữa đường mua hàng , chúng_tôi lên_tiếng lễ_phép : “ Cho cháu đi nhờ cái cụ ơi ... ” .
+1758	Bà_cụ dễ cũng đến 80 tuổi lụ_khụ vậy_mà cũng quay sang phán rằng : “ Chợ này là chợ của Nhà_nước , tôi có quyền gì mà anh xin , anh nhờ .
+1759	Vậy hoá_ra tôi tư_lợi à ? ” .
+1760	Trời ạ !
+1761	Chỉ mới “ đụng ” cô bán bánh và cụ bà mà “ cục giận ” trong bụng chúng_tôi đã sôi lên nhưng không_thể nói được gì !
+1762	Tạt qua hàng gà , tự dặn lòng mình là phải uốn lưỡi nhiều hơn trước khi xuất ngôn .
+1763	Nhắm một anh trung_niên có khuôn_mặt đáng “ tin_cậy ” , chúng_tôi rụt_rè hỏi : “ Con này bao_nhiêu hả anh ? ” .
+1764	“ Ba_nhăm nghìn ” .
+1765	Thấy yên_tâm vì đã không hớ_hênh để người <LOC>Đông_Loan</LOC> có_thể tấn_công , chúng_tôi hỏi tiếp : “ Con này đẻ mấy lứa rồi ? ” .
+1766	Chỉ đơn_giản thế mà đã “ vào_tròng ” anh hàng gà : bình_thản nhả một ngụm khói thuốc_lào , anh đốp ngay : “ Rách_việc , tôi có đẻ được đâu mà biết .
+1767	Anh cứ hỏi con gà ấy xem nó đẻ mấy lứa rồi ... ” .
+1768	Tức không chịu được , chỉ cần nói hớ
+1769	<LOC>Thương</LOC> lững_lờ trôi , thấy một anh nông_dân đang rửa chân ven sông , chúng_tôi buột_miệng hỏi : “ Sông có sâu không hả anh ? ” .
+1770	Vậy_mà cũng “ dính chấu ” : “ Hỏi gì vớ_vẩn thế !
+1771	Đến đỉa còn không có nữa_là sâu ... ” .
+1772	Đó là một nền văn_hoá tồn_tại hàng ngàn năm ở <LOC>vùng Kinh_Bắc</LOC> cổ_kính .
+1773	Cũng như 49 ngôi làng quan_họ cổ , làng rối_nước <LOC>Đào_Thục</LOC> , làng tranh <LOC>Đông_Hồ</LOC> , làng giấy_dó <LOC>Phong_Khê</LOC> , làng nói_phét <LOC>Bắc_Ninh</LOC> , làng chạm_khắc nghệ_thuật <LOC>Đồng_Kỵ</LOC> ... , ngôi làng “ nói_tức ” <LOC>Đông_Loan</LOC> tồn_tại và phát_triển qua nhiều năm_tháng do chính sự đa_dạng của nền văn_hoá phi vật_thể của <MISC>người Việt</MISC> cổ .
+1774	Cả buổi chiều không dám đi đâu , chỉ còn biết ra quán đầu làng nghe người <LOC>làng Đông_Loan</LOC> trổ_tài “ nói_tức ” với nhau .
+1775	Thấy chúng_tôi không phải là người làng , anh <PER>Tuấn</PER> ngồi bàn bên bắt_chuyện : “ Anh từ <LOC>Hà_Nội</LOC> đến chơi làng à ? ” .
+1776	“ Sao anh biết ? ” .
+1777	Anh <PER>Tuấn</PER> cười một_cách tự_tin : “ Nghe hơi anh thở là tôi biết không phải người ở làng rồi ... ” .
+1778	Chúng_tôi tủm_tỉm cười rồi hỏi ngược_lại : “ Anh là người <LOC>làng Đông_Loan</LOC> ? ” .
+1779	“ Sao anh biết ? ” .
+1780	“ Thì nghe anh nói là chúng_tôi ... muốn nổi_cáu rồi đấy ! ” .
+1781	Thấy chúng_tôi đã “ học ” được “ nghề ” của người <LOC>Đông_Loan</LOC> , anh <PER>Tuấn</PER> cười khà_khà : “ Khá lắm , khá lắm ... ” .
+1782	Biết chúng_tôi muốn tìm_hiểu về “ nghệ_thuật ” làm người_ta nổi_cáu , anh <PER>Tuấn</PER> gật_gù : “ Ai có thần_kinh thép mới dám về <LOC>Đông_Loan</LOC> lấy vợ , lấy chồng .
+1783	Nhưng phải hiểu hết ý_nghĩa của câu nói , thật_ra nó mang tính khôi_hài hơn là làm người_ta nổi_cáu .
+1784	Mới_đây xóm trên có một cặp , vợ người <LOC>Đông_Loan</LOC> , chồng dân xứ khác .
+1785	Một hôm anh chồng nổi xung_thiên rượt đánh vợ .
+1786	Chị vợ vốn là “ bậc thầy ” , vừa chạy vừa nói : “ Ông chạy nhanh chân lên tôi chờ , chân ông bé nên chạy chậm nhỉ ? ” .
+1787	Anh chồng tức quá lấy đá ném theo .
+1788	Chị vợ lại thủng_thẳng trêu : “ Đại_bác ông hàng_xóm bắn còn chưa tới huống_gì súng_lục bé_tẻo_bé_teo như ông ! ” ...
+1789	Phải “ tập_thể_dục ” bộ_não !
+1790	Anh <PER>Hoàng Anh Chủ</PER> - cán_bộ thôn và là một bậc thầy “ nói_tức ” của làng - cho biết : nói cho người khác tức mà không giận mới là truyền_thống của làng này .
+1791	Thậm_chí nói cho người_ta tức trong tình_thế dầu_sôi_lửa_bỏng mà không_thể nói gì hơn là phì_cười mới gọi là tài_tình .
+1792	Anh nói : “ Thật_ra nó cũng có luật_chơi đàng_hoàng .
+1793	Nói_chung , nói cho người khác tức nhưng phải dựa trên cách chiết_tự , tạo sự bất_ngờ ở người đối_thoại , nghệ_thuật cao là không được dông_dài , nói mà người khác “ đốp ” lại được là chưa phải cao_tay .
+1794	Chỉ cần nói ra một câu mà người đối_diện cứng_họng mới gọi là tài_tình .
+1795	Phải “ tập_thể_dục bộ_não ” đấy các anh ạ ” .
+1796	Đúng như_vậy , người nông_dân <LOC>Đông_Loan</LOC> có những cách để “ tập_thể_dục bộ_não ” của họ .
+1797	Chỉ riêng ở <LOC>thôn Đông_Thượng</LOC> đã có cả một thư_viện thôn với hàng ngàn đầu_sách chứ đừng nói tới thư_viện xã còn qui_mô hơn nhiều .
+1798	Người <LOC>Đông_Loan</LOC> quí sách lắm , đó là truyền_thống từ xa_xưa của họ , chỉ là thư_viện của thôn mà ở đây có đầy_đủ các danh_mục sách từ triết_học , xã_hội_học cho đến kinh_tế , chính_trị ...
+1799	Hôm chúng_tôi đến thư_viện , thấy phòng đọc nhỏ_bé và vắng người , chị thủ_thư giải_thích : “ Bà_con <LOC>Đông_Loan</LOC> không có thói_quen đọc ở thư_viện , nó tù_túng , không thoải_mái , chỉ mượn sách mang về nhà đọc .
+1800	Dân nơi này đọc sách như mọt ấy .
+1801	Đi cày đi cấy cũng mang sách theo đọc ... ” .
+1802	Hôm chúng_tôi về làng , các bậc cao_niên trong xã đang tổ_chức hội_thao .
+1803	Nhìn các cụ áo_quần chỉnh_tề , tươm_tất đưa những động_tác đều_đặn , thuần_thục của bài tập dưỡng_sinh , tôi không_thể tin được ở một vùng quê xa_xôi mà nét sinh_hoạt văn_hoá lại sôi_động đến thế .
+1804	Khi nhắc đến chuyện nói_tức làng mình , cụ <PER>Bùi Thị Trầm</PER> đã 84 tuổi nói trong tình_trạng bị “ hở hơi ” do răng đã thưa : “ Hồi còn con_gái chúng_tôi nói_tức ác_chiến lắm .
+1805	Con_trai làng khác phải khổ_sở lắm mới đối_đáp lại bọn con_gái chúng_tôi .
+1806	Động_não ghê lắm , chúng_tôi tập_luyện như mấy chú trên phố cứ hay đi tập ten-nít ấy mà ... ” .
+1807	Khi rời <LOC>Đông_Loan</LOC> , vừa đến cổng làng gặp một lão_nông đã móm_mém lắm rồi , chúng_tôi bước đến hỏi đường : “ Thưa cụ , về <LOC>Hà_Nội</LOC> còn mấy cây nữa ạ ? ” .
+1808	Cụ từ_từ bỏ cây cuốc trên vai xuống rồi thư_thả đáp : “ Tội quá chú ơi , cây_cối nhiều thế làm_sao tôi đếm được bao_nhiêu cây hả chú ? ... ” .
+1809	Trời ạ , chúng_tôi đã tin lời đồn về <LOC>Đông_Loan</LOC> : đến Thượng_đế về đây cũng phải phát cáu !
+1810	Sau SEA Games lần 3 - 1965 tại <LOC>Malaysia</LOC> , bất_cứ một giải judo nào trong khu_vực , các võ_sĩ hạng cân 70 kg cũng đều lảng_vảng đến đoàn <LOC>VN</LOC> ( <LOC>miền Nam</LOC> ) chỉ để hỏi một câu : “ Có ông <PER>Có</PER> tham_dự không ? ” !
+1811	Khi nhận được cái lắc_đầu , anh nào cũng thở_phào nhẹ_nhõm ...
+1812	Mở_cửa ... có vàng !
+1813	Judo là một trong những môn có_mặt tại đại_hội thể_thao <LOC>Đông_Nam_Á</LOC> ( SEA Games ) lần đầu_tiên .
+1814	Nhưng ở <LOC>VN</LOC> lúc ấy môn này lại chưa mạnh nên phải đến năm 1965 tại SEA Games 3 - <LOC>Kuala_Lumpur</LOC> , <LOC>VN</LOC> mới có_mặt với hai võ_sĩ <PER>Huỳnh Văn Có</PER> ( hạng 70 kg ) và <PER>Trương Văn Xuân</PER> ( hạng cân bán_trung ) .
+1815	Trên thảm đấu , dù võ_sĩ <PER>Có</PER> không có đối_thủ trong nước ở hạng cân của mình , nhưng cho đến ngày lên_đường vẫn không ai tin judo <LOC>VN</LOC> kiếm được huy_chương .
+1816	Đơn_giản vì ông <PER>Có</PER> lúc ấy đã là một người đàn_ông trung_niên , gánh nặng một gia_đình với vợ và ba con trên vai !
+1817	Ông nhớ lại : “ Ai cũng cười khi biết tụi tôi tham_dự và nói vui rằng mấy ông qua đó mà đấu gì , có nước lột áo về sớm .
+1818	Nghe cũng ngán ! ” .
+1819	Mà ông <PER>Có</PER> ngán là đúng bởi_vì đây là chuyến xuất_ngoại đầu_tiên , không hề được đi tập_huấn các nước như bây_giờ và cũng chưa hề được tham_gia một giải đấu quốc_tế nào .
+1820	Ông <PER>Có</PER> sinh ngày 8-1-1935 tại <LOC>Phú_Xuân_Hội</LOC> , <LOC>Gia_Định</LOC> , là con thứ tư trong một gia_đình có bảy anh_em trai .
+1821	Ông đến với judo khá trễ khi năm 19 tuổi mới bắt_đầu theo học dưới sự hướng_dẫn của ông thầy <PER>Yvert</PER> ( <LOC>Pháp</LOC> ) , trước khi học thêm ở các HLV <LOC>VN</LOC> khác như <PER>Phan Đăng Cao</PER> , <PER>Dương Quang Ba</PER> .
+1822	Bắt_đầu thi_đấu chính_thức vào năm 1956 , ông <PER>Có</PER> thường_xuyên giành chiến_thắng , nhất_là trong đợt thi_tuyển giành quyền tham_dự SEAP Games lần 3 - 1965 .
+1823	Ông cũng là một trong hai võ_sĩ <LOC>VN</LOC> đầu_tiên đạt chuẩn đai đen quốc_tế ( do thi_đấu chung với các võ_sĩ nước_ngoài đang tập tại <LOC>VN</LOC> ) hồi năm 1961 cùng với võ_sĩ <PER>Hoàng Xuân Dần</PER> , do <LOC>Nhật_Bản</LOC> tổ_chức .
+1824	Đây là kỳ thi rất khó khi có đông người thi và lẽ_ra ông đã không đạt yêu_cầu khi chỉ thắng liên_tục bốn trận ( tiêu_chuẩn là sáu ) ; nhưng do thể_hiện phong_độ quá xuất_sắc nên ông đã được các ông thầy <MISC>người Nhật</MISC> chấm đậu .
+1825	Sau khi trở_về từ <LOC>Malaysia</LOC> với tấm HCV cùng tuyệt_chiêu siết cổ “ vang danh thiên_hạ ” và hoàn_thành lớp HLV , ông <PER>Có</PER> nhận được lời mời đi dạy nhiều nơi như <ORG>CLB Nguyễn Du</ORG> ( <LOC>Q. 1</LOC> ) , <ORG>CLB võ_thuật Trường trung_học Sư_phạm</ORG> trước khi giã_từ thảm đấu vào năm 1984 .
+1826	Đây cũng là thời_gian ông và vợ bắt_đầu mở quán bán thức_ăn chay trên <LOC>đường Lý Thái Tổ</LOC> trước khi dời về bán ngay tại nhà trên <LOC>đường Trương Quyền</LOC> cho đến nay .
+1827	Do chỉ có năm võ_sĩ tham_dự ở hạng cân 70 kg nên các võ_sĩ thi_đấu vòng_tròn tính điểm ; mỗi trận thi_đấu năm phút , nếu hoà sẽ đấu tiếp hai phút để xác_định người vô_địch .
+1828	Ở trận đầu_tiên gặp đối_thủ <MISC>người Singapore</MISC> - <PER>Hoong</PER> , cả hai đã giằng_co đến tận phút thứ tư rồi mà vẫn không ghi được điểm .
+1829	Đến lúc này , mặc_cảm tự_ti dường_như đã biến mất khi ông <PER>Có</PER> tung đòn vật ngã <PER>Hoong</PER> , nhưng không may lại bị phản đòn phải nằm dưới và bị đối_phương thực_hiện đòn đè .
+1830	Nhưng đó cũng là lúc tuyệt_chiêu của ông <PER>Có</PER> xuất_hiện khi đòn siết cổ ( dùng chân kẹp chặt cổ , hai bàn_tay vặn cổ áo và siết mạnh ) đã khiến đối_phương bất_tỉnh mà chưa kịp đập tay xuống thảm xin thua .
+1831	Phấn_khởi trước chiến_thắng , ông <PER>Có</PER> thêm phần tự_tin và tự_nhủ : “ Được rồi , không sao đâu ” khi vào đối_đầu với võ_sĩ rất mạnh của <LOC>Thái_Lan</LOC> lúc bấy_giờ là <PER>Bulloh</PER> ; song do đã mất nhiều sức ở trận đầu trong khi đối_thủ lại được miễn nên ông đành chịu_thua sít_sao .
+1832	Khó_khăn như_thế càng khiến tuyệt_chiêu của ông được phát_huy cao nhất , khi một lần nữa cáng thương lại phải được đưa vào sân trong trận thứ ba đấu với võ_sĩ <MISC>người Malaysia</MISC> - <PER>Harry Law</PER> , bởi cú siết cổ quá hiểm của ông lại khiến đối_thủ bất_tỉnh .
+1833	Hai lần chứng_kiến cú ra đòn thần sầu đó và cảnh cáng thương phải vào sân đã khiến võ_sĩ <PER>Latt Mint</PER> ( <LOC>Myanmar</LOC> ) không còn tâm_trí nào khi đối_đầu cùng ông trong trận cuối và chịu thất_bại .
+1834	Chiến_thắng thứ ba này đã giúp ông <PER>Có</PER> vượt qua <PER>Bulloh</PER> để đăng_quang ngôi vô_địch .
+1835	Thành_công của ông <PER>Có</PER> và judo <LOC>VN</LOC> trong lần đầu_tiên tham_dự SEAP Games càng tuyệt_vời hơn khi <PER>Trương Văn Xuân</PER> cũng xuất_sắc đoạt HCB ở hạng bán trung sau đó .
+1836	Tuy_nhiên , ông <PER>Có</PER> đã không có dịp tiếp_tục làm cho các đối_thủ trong khu_vực thêm lần nữa khiếp_vía bởi ngay sau đó ông đã được cử theo học lớp HLV .
+1837	Đây quả là điều đáng tiếc cho judo <LOC>VN</LOC> bởi phải chờ đến năm 1969 chúng_ta mới có HCV trở_lại do công của võ_sĩ <PER>Nguyễn Xuân Kháng</PER> ( 60 kg ) và 22 năm sau , năm 1991 , mới có HCV tiếp_theo tại SEA_Games 16 .
+1838	Còn chiếc HCV đầu_tiên đã được ông <PER>Có</PER> tặng <ORG>Bảo_tàng TP. HCM</ORG> khi nơi này tổ_chức triển_lãm chuyên_đề “ <LOC>VN</LOC> qua các kỳ SEA Games ” nhân_dịp SEA Games 22 - 2003 trên sân_nhà .
+1839	Tuyệt_chiêu từ khổ_luyện
+1840	Tìm đến một nhân_vật rất nổi_tiếng và hiện_tại là phó_chủ_tịch <ORG>Liên_đoàn Judo VN</ORG> - ông <PER>Nguyễn Hữu Huy</PER> - để hỏi về ông <PER>Có</PER> lẫn tuyệt_chiêu thần sầu này , chúng_tôi đã không khỏi “ rùng_mình ” với những gì nghe được .
+1841	Ông <PER>Huy</PER> , về vai_vế là đàn_em do tập sau ông <PER>Có</PER> năm năm , kể : “ Có_thể nói anh <PER>Có</PER> là võ_sĩ đầu_tiên của <LOC>VN</LOC> cũng như khu_vực sử_dụng đòn siết cổ và phát_triển nó lên thành tuyệt_chiêu lợi_hại cho riêng mình .
+1842	Đòn siết cổ này có hai cách : một là siết ở bên hông cổ khiến máu không_thể lên não được , làm đối_thủ lâng_lâng và không làm_chủ được mình để đập tay xin thua , dẫn đến bất_tỉnh ; còn kiểu siết thứ hai là ngay yết_hầu khiến không thở được và phải xin hàng .
+1843	Chính vì_vậy mà ở các giải đấu trong nước , hay như đợt thi tuyển_chọn đi SEAP Games lần 3 - 1965 , bằng đòn sở_trường này anh <PER>Có</PER> đã khiến một loạt đối_thủ bất_tỉnh .
+1844	Không chỉ các võ_sĩ trong nước phải thúc_thủ vì tuyệt_chiêu độc_đáo này , anh <PER>Có</PER> còn khiến các đối_thủ trong khu_vực phải bất_ngờ qua kỳ tranh tài tại <LOC>Malaysia</LOC> khi đó .
+1845	Nói đâu xa , tôi vốn mạnh về đòn dưới đất ( đè , bẻ tay và siết cổ ) nhưng có lần cũng bị anh <PER>Có</PER> hạ bởi chiêu này trong một trận giao_hữu .
+1846	Có_điều là không đến_nỗi bất_tỉnh mà thôi ” .
+1847	Vậy đâu là lý_do để ông <PER>Có</PER> có được một tuyệt_chiêu khiến nhiều người phải e_dè đến thế ?
+1848	Ông <PER>Huy</PER> cho biết : “ Lợi_thế đầu_tiên là anh <PER>Có</PER> có được đôi bàn_tay và cánh_tay rất to khoẻ .
+1849	Chưa kể anh còn tập_luyện rất nhiều để biến nó thành một cặp sắt nguội ; đối_thủ cho_dù có vùng_vẫy cỡ nào , đôi bàn_tay anh vẫn như gọng kềm giữ chặt không cho thoát ” .
+1850	Sự khổ_luyện của ông <PER>Có</PER> được khá đông người trong giới kể rằng ông thường_xuyên cầm nguyên bó đũa để vặn mỗi khi rảnh_rỗi cho chắc cổ_tay , thậm_chí khi lên máy_bay đi <LOC>Malaysia</LOC> , trong khi mọi người tranh_thủ chợp mắt , ông cũng tranh_thủ ngồi vặn bó vải thô dày .
+1851	Còn ông chỉ cười_cười khi nghe chúng_tôi kể lại những gì người_ta nói , rồi bảo : “ Sự_thật thì cũng đúng như_vậy , nhưng đó chỉ là những gì họ thấy được .
+1852	Chứ tối nào trước khi đi ngủ tôi cũng nằm co chân , choàng áo võ vào đầu_gối để tập siết cổ .
+1853	Lúc siết rồi ngả người ra sau tôi phải nín thở để dồn tất_cả khí_lực vào đòn .
+1854	Lúc đầu , tôi nín thở khoảng 20 giây , về sau lâu dần đến 1 phút .
+1855	Còn trước khi dự SEAP Games lần 3 - 1965 , có đêm tôi luyện đến 1 - 2 giờ khuya ” .
+1856	Sự khổ_luyện đáng kinh_ngạc đó đã giúp ông nổi_danh với tuyệt_chiêu siết cổ không_thể ấn_tượng hơn .
+1857	Ấn_tượng với chính đối_thủ của mình , với những đàn_em đi sau và cả những người hâm_mộ .
+1858	Cứ vào dịp cuối tuần từ thứ_sáu đến chủ_nhật người_ta nô_nức kéo nhau sang bên kia biên_giới để sát_phạt , tỉ_thí ở một trường đá gà qui_mô lớn .
+1859	Hàng trăm con_người phấn_khích hò_hét vang trời , mặc cho lông gà , máu gà bay tứ_tung .
+1860	Dân_chơi “ trường gà ” này phần_lớn đến từ <LOC>VN</LOC> ...
+1861	Tại đấu_trường : sợ thật !
+1862	Tôi đến trường gà xuyên Á <LOC>Bavet</LOC> trên đất <LOC>Campuchia</LOC> - cách <LOC>cửa_khẩu Mộc_Bài</LOC> , <LOC>Tây_Ninh</LOC> khoảng 1 km - sau hai ngày bế_mạc hội_nghị quốc_tế về dịch cúm_gia_cầm tại <LOC>Geneva</LOC> .
+1863	11 g trường gà mới mở_cửa nhưng từ sớm tinh_mơ đã có hàng trăm tay_chơi tụ_tập bàn_tán xôm_tụ ở những quán cà_phê bên ngoài .
+1864	Đúng giờ_G , cả trăm con_người háo_hức chen nhau vào “ đấu_trường ” được thiết_kế vòng_tròn bậc thang khá chuyên_nghiệp .
+1865	Mặt_mày ai cũng tươi_rói như chuẩn_bị vào <LOC>sân Mỹ_Đình</LOC> xem <ORG>U-23 VN</ORG> đá với <LOC>Thái_Lan</LOC> !
+1866	Dạo một vòng trong bãi giữ xe , ngoài số xe_gắn_máy mang biển số <LOC>Campuchia</LOC> , một_vài chiếc xe_khách chở cả hội cổ_động_viên , tôi đếm được hơn 30 chiếc xe_máy mang biển số <LOC>Tây_Ninh</LOC> , vài chiếc mang biển số <LOC>Long_An</LOC> và có cả một chiếc mang biển số <LOC>Huế</LOC> !
+1867	Khi nghe tôi hỏi có bao_nhiêu chiếc xe đến từ <LOC>VN</LOC> , ông giữ xe kêu : “ Ối !
+1868	<MISC>Người Việt</MISC> không thôi , cả trường gà đều nói <MISC>tiếng Việt</MISC> mà ! ” .
+1869	Cả “ đấu_trường ” ồn_ào , nhốn_nháo bỗng im_phăng_phắc khi hai chú “ hùng kê ” xuất_hiện cùng chủ của nó .
+1870	Hai “ kê sĩ ” lần_lượt được đưa lên bàn cân mà theo lời quảng_cáo của một tay_chơi thì “ chính_xác đến từng phân ” .
+1871	Sau màn so cân , hai chú “ hùng kê ” chuẩn_bị làm nóng thì “ đấu_trường ” lại vỡ oà tiếng reo_hò , thách_thức , ra giá , đặt kèo ...
+1872	Tay nài gà cẩn_thận lên cựa , vuốt lại lông_lá cho gà và ghé răng cắn nhẹ “ tít ” gà như một liều thuốc kích_thích .
+1873	Trận chiến bắt_đầu , chỉ sau vài cú “ song_phi ” , “ kê sĩ ” lông đỏ bị dính cựa , máu rơi lã_chã xuống sàn làm đấu_trường càng hăng_máu hơn .
+1874	Nhưng “ kê sĩ ” vẫn không chịu đầu_hàng và lao vào quấn lấy đấu_thủ quyết_liệt hơn .
+1875	Khán_giả la rần trời làm trọng_tài phải ra_hiệu cho hai ông chủ kéo gà ra “ giải_lao ” .
+1876	Vừa ôm con gà bị_thương ra , anh chủ liền đưa ngay cái mồng bị rách toác vào miệng và ... hút chụt_chụt rồi nhổ ra một đống máu đỏ tươi .
+1877	Nhổ xong , anh nhe răng cười với cái miệng đỏ_lòm máu gà ra_chiều muốn nói “ con này còn chơi được , chưa sao ... ” .
+1878	Trong tích_tắc , hai chú gà được thả lại sân .
+1879	Choạch ... !
+1880	Choạch ... !
+1881	Chỉ sau vài cú “ song_phi ” của gà đen , chú gà đỏ nằm lăn_quay ra sàn ximăng .
+1882	Anh chủ gà lại kê miệng vào mỏ gà “ hô_hấp nhân_tạo ” .
+1883	Máu gà lại tuôn đỏ cả miệng anh .
+1884	Trường gà lại sôi_động với những cặp đấu mới .
+1885	Máu của các “ kê sĩ ” lại phun ra .
+1886	Lông gà lại bay tứ_tung trong tiếng reo_hò , cổ_vũ .
+1887	Những tay nài gà lại ngậm_miệng hút máu gà ...

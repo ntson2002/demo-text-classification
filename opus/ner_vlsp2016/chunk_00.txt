@@ -1,0 +1,236 @@
+0	Chị <PER>Minh</PER> ôm đứa con_gái mới hơn hai tháng rưỡi tuổi nấc lên từng tiếng thảm_thiết khi kể lại cho chúng_tôi nghe về cái chết của chồng .
+1	Từ đôi mắt thâm_quầng mệt_mỏi , những giọt nước_mắt nối_tiếp chảy tràn trên khuôn_mặt người quả_phụ trẻ , từng giọt lệ mặn_chát nhỏ xuống người đứa bé còn đỏ_hỏn chị đang ôm trước ngực ...
+2	Không chỉ nước_mắt , mồ_hôi và máu của các thuyền_viên đổ trên sàn tàu , họ đã phải trả_giá cho cuộc “ thoát nghèo ” bằng chính tính_mạng của mình .
+3	Chỉ riêng <LOC>xã Cương_Gián</LOC> ( <LOC>Hà_Tĩnh</LOC> ) đã có 10 thuyền_viên tử_nạn giữa trùng_dương bao_la .
+4	Ở <LOC>Nghi_Hải</LOC> ( <LOC>Nghệ_An</LOC> ) cũng có những thuyền_viên bỏ_xác nơi biển khơi xa_xôi ...
+5	Những đứa con không biết mặt cha .
+6	Chiều cuối thu , trời vùng_biển <LOC>Nghi_Xuân</LOC> ảm_đạm .
+7	Tiếng người vợ trẻ khóc thương chồng theo gió biển đi sâu hơn vào phía trong xóm .
+8	Cả làng , cả xã như đượm màu u_ám trước cảnh bi_ai , tang_tóc của gia_đình chị <PER>Hoàng Thị Minh</PER> ( 25 tuổi , <LOC>thôn Bắc_Sơn</LOC> , <LOC>xã Cương_Gián</LOC> , <LOC>Hà_Tĩnh</LOC> ) .
+9	Người vợ trẻ vẫn nấc lên từng tiếng não_nề , thảm_thiết .
+10	Trên tay chị , bé <PER>Thuỷ</PER> cũng khóc ngằn_ngặt đòi bú nghe não ruột , nát gan .
+11	“ Một tuần nay , khi biết tin chồng chết biển , o ( cô ) <PER>Minh</PER> có thiết ăn_uống gì đâu , làm_gì mà còn sữa nuôi con_bé ” - bà hàng_xóm tên <PER>Ngân</PER> sụt_sùi lau ngang dòng lệ .
+12	Ngoài_trời mưa lâm_thâm , cảnh_vật quanh nhà vắng_vẻ , hiu_quạnh càng làm tăng thêm nỗi buồn người thiếu_phụ .
+13	Một buổi chiều cuối tháng chín , chị <PER>Minh</PER> như sụp_đổ khi nhận được hung tin chồng mình là <PER>Nguyễn Văn Thanh</PER> ( 28 tuổi ) đã chết khi đi đánh_cá trên bờ biển <LOC>Nam_Mỹ</LOC> ( anh <PER>Thanh</PER> là thuyền_viên <LOC>VN</LOC> mới nhất tử_nạn ) .
+14	Theo thông_báo của công_ty gửi về , <PER>Thanh</PER> mất ngày 19-8-2005 , khi đang làm_việc trên tàu đánh_cá ở vùng_biển gần <LOC>Argentina</LOC> nhưng mãi đến hơn tháng sau cả nhà mới biết tin .
+15	Chị <PER>Minh</PER> nghẹn_ngào : “ Cả nhà không muốn anh ấy đi chuyến này vì em bụng_mang_dạ_chửa được gần ba tháng .
+16	Nhưng anh cứ nằng_nặc đòi đi kiếm tiền trả món nợ của mấy chuyến đi trước và để_dành tiền cho đứa con đầu_lòng sắp ra_đời .
+17	Ai_ngờ ...
+18	Anh chết mà chẳng biết mặt con , con chẳng biết mặt bố ...
+19	Trời ơi là trời ! ” .
+20	Anh <PER>Cường</PER> , anh_trai của <PER>Thanh</PER> , cũng từng là thuyền_viên nay phải ở nhà vì bị gãy chân trong một lần ướp cá trong hầm bị phên đá ướp cá xô vào , không giấu được đau_đớn kể : “ Hắn ( anh <PER>Thanh</PER> ) đi biển chuyến này là chuyến thứ ba .
+21	Sau chuyến đầu_tiên đi <LOC>Hàn_Quốc</LOC> 13 tháng về thì hắn cưới vợ ( 28-5-2002 ) , cưới được hơn tháng thì đầu tháng 7-2002 phải lên_đường đi chuyến thứ hai , hi_vọng sẽ dành_dụm được chút_ít nhưng nào_ngờ chuyến này chỉ kéo_dài bảy tháng thì chủ tàu bị phá_sản ...
+22	Tội_nghiệp hắn mang_tiếng đi biển hai chuyến nhưng gộp cả hai chuyến hắn vẫn còn mang nợ gần 40 triệu đồng ... ” .
+23	Giữa tháng 1-2005 anh <PER>Thanh</PER> lên chiếc tàu Aurova 2 của <LOC>Hàn_Quốc</LOC> sang vùng_biển <LOC>Nam_Mỹ</LOC> đánh_cá .
+24	Hơn bảy tháng sau anh bị tai_nạn .
+25	<PER>Cường</PER> bảo chẳng biết em_trai chết thế_nào , chỉ nghe người ở công_ty kể lại con tàu lọt vào cơn bão mà không kịp tránh .
+26	<PER>Thanh</PER> bò ra boong định kéo cái tời và đám lưới bị sóng và gió đánh bung ra , không may tàu lắc_lư mạnh đã xô anh ngã vào máy tời kéo lưới .
+27	Cú ngã mạnh này đã không cho anh có ngày trở_về với vợ , nhìn mặt đứa con đầu_lòng mà gần ba năm trời anh mong_ngóng .
+28	Hơn một tháng sau , <ORG>Công_ty Inmasco</ORG> ( thuộc <ORG>Tổng_công_ty Xây_dựng công_trình giao_thông 1</ORG> , đơn_vị ký hợp_đồng đưa anh đi biển ) thông_báo hung tin này cho gia_đình .
+29	Cả nhà đau_đớn khi nhận lại nhúm tóc , vài cái móng tay , móng chân của <PER>Thanh</PER> .
+30	“ Vợ hắn ngã gục , ngất đi ngất lại không biết bao lần .
+31	Ngay cả đến tôi cũng không_thể tin rằng em tôi đã chết ... ” - anh <PER>Cường</PER> sụt_sùi nói .
+32	Cách đó không xa , trong <LOC>thôn Đông_Tây</LOC> , chị <PER>Phạm Thị Hoa</PER> cám_cảnh nghĩ_lại tình_cảnh của mình sáu năm về trước : “ Hồi đó tôi cũng chẳng khác_gì o <PER>Minh</PER> hôm_nay .
+33	Đau_đớn lắm , chồng tôi mất cũng vào năm 29 tuổi , con tôi lúc đó vẫn còn ẵm_ngửa ( 11 tháng tuổi ) ” .
+34	Chị <PER>Hoa</PER> ngậm_ngùi mở túi hình_ảnh khâm_liệm và hoả_táng của chồng lấy ra từng tấm cho chúng_tôi xem .
+35	Anh <PER>Thanh</PER> chết , ước_mong trả nợ , xây nhà mới có_thể được thực_hiện vì vợ_con anh đã nhận được 240 triệu đồng tiền bảo_hiểm , trợ_cấp của chủ tàu .
+36	Nhưng “ nhận món tiền này thật đau_đớn lòng .
+37	Vì nghèo , cần tiền mà hắn chết .
+38	Tiền có_thể kiếm được và tiêu sẽ hết , chứ hắn chết là hết tất_cả , mai này vợ_con hắn bấu_víu vào ai ” - anh <PER>Cường</PER> nói .
+39	Chị <PER>Hoa</PER> , chị <PER>Thắm</PER> còn may_mắn khi nhận được bình tro thiêu xác người_thân mình .
+40	Còn chị <PER>Minh</PER> , ngoài nhúm tóc , cái móng tay , chị không hề nhận được hình_ảnh cuối_cùng nào của người chồng thân_yêu , ngoài mấy tấm hình nấm mồ mới của chồng nơi đất_khách_quê_người .
+41	Đó là một ngôi mộ mới phủ đầy hoa đỏ , hoa vàng hình cờ Tổ_quốc .
+42	Mộ anh nằm cùng với những người xấu_số chết khi đi biển ở khu nghĩa_trang <LOC>Stanley</LOC> , trên <LOC>đảo Falkland</LOC> ( vùng_biển <LOC>Argentina</LOC> ) .
+43	Và chỉ mình anh là <MISC>người Việt</MISC> duy_nhất nằm tại khu nghĩa_địa “ liên_hiệp_quốc ” này .
+44	Anh <PER>Cường</PER> không_thể biết đến bao_giờ anh cùng vợ_con <PER>Thanh</PER> mới được đến khu nghĩa_địa này để một lần viếng_thăm và chuyển <PER>Thanh</PER> về với quê_cha_đất_mẹ .
+45	Chồng chị <PER>Hoa</PER> là anh <PER>Trần Đức Biên</PER> ( sinh 1970 ) cũng là một ngư_dân nghèo , vì thương vợ , thương con anh chạy_vạy khắp_nơi vay tiền để xuất_ngoại đi biển .
+46	Năm 1995 , <PER>Biên</PER> là một trong những người đầu_tiên ở <LOC>Cương_Gián</LOC> đi biển .
+47	Đến cuối năm 1998 , anh lại đi chuyến thứ hai cùng một_số anh_em đồng_hương <LOC>VN</LOC> làm_việc trên các tàu cá của chủ <LOC>Hàn_Quốc</LOC> lênh_đênh hàng chục tháng trời trên các vùng_biển <LOC>Nam_Mỹ</LOC> .
+48	Tàu của anh <PER>Biên</PER> gặp nạn cuối tháng 4-1999 tại vùng_biển <LOC>Argentina</LOC> , tàu đắm , năm người chết , trong đó có duy_nhất một <MISC>người VN</MISC> là anh <PER>Biên</PER> .
+49	“ Tôi lúc đó cũng chỉ 25 tuổi , như o <PER>Minh</PER> bây_giờ , hay tin chồng chết mà choáng_váng , không thể_nào tin là sự_thật ” - giọng chị chùng xuống , những giọt nước_mắt lại lăn dài trên khuôn_mặt lam_lũ .
+50	“ Khi anh <PER>Biên</PER> đi , cô con_gái đầu mới hơn 3 tuổi , thằng út được sáu tháng .
+51	Năm tháng sau anh mất , bọn chúng vẫn còn quá nhỏ , chỉ biết mặt bố qua mấy tấm ảnh này ” .
+52	Chị vừa nói vừa mân_mê ngắm_nghía mấy tấm hình ố nhoè cuối_cùng của anh .
+53	“ Mỗi lần nhìn lại những ảnh này , tôi vẫn không_thể tin anh đã chết .
+54	Bọn trẻ cũng nhìn các ảnh này quen rồi ” .
+55	Chỉ có năm tấm ảnh do những đồng_nghiệp , chủ tàu chụp : cảnh mọi người đang bó cái xác cứng_đờ của anh , cảnh khâm_liệm , cảnh đưa thi_hài anh vào lò thiêu ...
+56	“ Hoạ_vô_đơn_chí ” , em_gái chị <PER>Hoa</PER> là <PER>Phạm Thị Thắm</PER> ở ngay thôn bên cạnh cũng thành quả_phụ chỉ sau chị mình chưa đầy hai năm ( 2001 ) .
+57	Chồng <PER>Thắm</PER> là <PER>Hoàng Văn Tuấn</PER> bị chết trên tàu <LOC>Hàn_Quốc</LOC> khi đang ở vùng_biển <LOC>Nam_Phi</LOC> , trong một vụ nổ bình gas trên tàu .
+58	Bỏ lại quê nhà người mẹ già , người vợ trẻ và hai đứa con nhỏ_dại , một đứa 7 tuổi và một đứa chỉ mới hơn 3 tuổi ...
+59	Trở_về từ cõi chết .
+60	Ngày 21-11 , anh <PER>Nguyễn Văn Mỹ</PER> ( 43 tuổi , <LOC>Nghi_Hải</LOC> , <LOC>Nghệ_An</LOC> ) vẫn thường mời bạn_bè về ngồi uống rượu mừng ngày thoát chết .
+61	Ngày này đã được anh và mọi người gọi là ngày giỗ sống anh .
+62	Chiều_tối của cái ngày định_mệnh hai năm về trước ( năm 2003 ) , con tàu của anh lọt vào luồng cá_thu và cá_vược trên vùng_biển phía đông <LOC>Đài_Loan</LOC> .
+63	Cá nhiều vô_kể , thuyền_trưởng và mọi thuyền_viên vui_vẻ khôn siết .
+64	Đến nửa_đêm , gió lớn nổi lên , tàu đã khẳm cá tròng_trành .
+65	Khoảng 2 giờ sáng , không chịu nổi sức gió con tàu vỡ toác , nước tràn vào , toàn_bộ con tàu cùng hơn 30 thuyền_viên từ_từ chìm xuống biển .
+66	Trong hoảng_loạn , <PER>Mỹ</PER> cố bám_víu vào những gì có_thể bám được .
+67	Túm được cái áo_phao , anh bập_bềnh liên_tục trong nước_biển lạnh cóng suốt gần 10 tiếng đồng_hồ .
+68	Quần_áo rách tả_tơi , giấy_tờ , tiền_bạc ... mất hết , đến gần trưa thì anh may_mắn được tàu cứu_hộ tìm ra và đưa lên tàu .
+69	Anh nằm <ORG>Bệnh_viện Đài_Bắc</ORG> ba ngày liền truyền dịch và sau chuyến đi đó anh về nhà nghỉ luôn bốn tháng để dưỡng_sức .
+70	“ Tôi còn may_mắn hơn mấy thuyền_viên <LOC>Trung_Quốc</LOC> mất_mạng hôm đó ” .
+71	Trở_về sau chuyến làm_việc liên_tục 36 tháng , <PER>Võ Hồng Sơn</PER> , 31 tuổi , quê ở <LOC>xã Hàm_Ninh</LOC> , <LOC>Quảng_Ninh</LOC> ( <LOC>Quảng_Bình</LOC> ) chắc sẽ chẳng bao_giờ quên được khi trong một đêm tàu của anh cứu sống được 60 thuyền_viên , trong đó có sáu đồng_hương người <LOC>Hà_Tĩnh</LOC> , <LOC>Nghệ_An</LOC> .
+72	Đó là một đêm tháng 6-2005 , con tàu Koar 101 nhận được tín_hiệu cấp_cứu từ một chiếc tàu lạ trên vùng_biển <LOC>Senegal</LOC> ( <LOC>châu Phi</LOC> ) , mất gần cả giờ đồng_hồ mới đến nơi .
+73	Chẳng còn gì ngoài những vật_dụng bập_bềnh , phao cứu_sinh ... và hàng mấy chục con_người vật_vờ dập_dềnh trên sóng biển .
+74	Suốt mấy tiếng liên_tục mới vớt hết 60 thuỷ_thủ của chiếc tàu không may , tất_cả mọi người đều quần_áo tả_tơi , người tím_tái , cứng_đờ ...
+75	Hơn một ngày sau tàu cứu_viện mới tới và phải mất thêm sáu ngày nữa những thuỷ_thủ không may kia mới được đưa vào bờ tĩnh_dưỡng .
+76	“ Chậm thêm một_chút chắc họ chẳng còn sức bám vào phao , sóng và gió hôm đó lớn lắm , tàu chúng_tôi to hơn tàu họ mà còn chao_đảo tròng_trành liên_tục ” - <PER>Sơn</PER> nhớ lại .
+77	Nếu <LOC>Nam_Ninh</LOC> ( <LOC>tỉnh Quảng_Tây</LOC> ) đang trở_thành địa_chỉ mua_sắm giá rẻ cuốn_hút khách du_lịch từ khắp_nơi trên thế_giới với ... “ hàng_hiệu siêu_giả ” thì <LOC>Quảng_Châu</LOC> ( <LOC>tỉnh Quảng_Đông</LOC> ) còn “ hoành_tráng ” hơn vì được xem là chợ đồ nhái sầm_uất nhất <LOC>Trung_Quốc</LOC> .
+78	“ Mình đang tính mở một cửa_hiệu bán quà lưu_niệm , giày_dép , túi_xách , áo_quần như bà chị ở <LOC>Hà_Nội</LOC> đang làm .
+79	Bà ấy toàn đánh hàng ở <LOC>Quảng_Châu</LOC> nên bây_giờ mình sang đấy xem hàng thế_nào ” , lời rủ_rê của một người bạn đã đưa tôi đến chợ <LOC>Quảng_Châu</LOC> .
+80	Lò sản_xuất quần_áo “ liên_hiệp_quốc ”
+81	<PER>Chu Tiến Minh</PER> - <MISC>người Trung_Quốc</MISC> nói <MISC>tiếng Việt</MISC> sõi như ... <MISC>người Việt</MISC> - được một người bạn giới_thiệu đưa chúng_tôi dạo chợ <LOC>Quảng_Châu</LOC> .
+82	Làm công_việc đưa người từ <LOC>VN</LOC> sang đi mua hàng được bốn năm nay , khách của <PER>Minh</PER> chủ_yếu ở <LOC>Hà_Nội</LOC> và <LOC>TP. HCM</LOC> .
+83	Nơi đầu_tiên <PER>Minh</PER> đưa chúng_tôi đến là chợ quần_áo <LOC>Bạc_Má</LOC> , “ chợ bán quần_áo sầm_uất nhất , đông khách nhất ở khu_vực <LOC>Đông_Sơn</LOC> của <LOC>thành_phố Quảng_Châu</LOC> ” .
+84	Mới bước vào bên trong tôi đã ... hết_hồn : cửa_hiệu san_sát , quần_áo treo la_liệt .
+85	<PER>Dương</PER> là một chủ cửa_hàng lâu năm ở <LOC>Hà_Nội</LOC> .
+86	<PER>Dương</PER> cho biết : các chủ bên này chỉ việc ngồi nhà xem catalogue phía chủ bên kia ( <LOC>Trung_Quốc</LOC> ) gửi sang , quyết_định mẫu_mã , muốn túi xiên thì xiên , túi chéo thì chéo , đính mác nào thì đính ...
+87	Thông_thường sau sáu ngày thì có hàng .
+88	<PER>Dương</PER> cho hay “ hàng siêu_giả ” vẫn có_thể bị “ đánh ” vào trong các đại_lý lớn và trộn lẫn với hàng thật .
+89	Các đại_lý bán quần_áo hay mỹ_phẩm đều bày hàng theo kiểu nguyên cả một ngăn để tạo hiệu_ứng tâm_lý cho người mua , chỉ cần nhân_viên bán hàng và quản_lý thông_đồng với nhau , trong chớp_mắt “ hàng siêu_giả ” sẽ bay vào nằm cạnh hàng thật .
+90	Đó là chưa kể đến chuyện có những chủ đại_lý chủ_trương trộn hàng nhái vào bán để giàu nhanh .
+91	Hàng nào tử_tế thì độn một_vài cái , hàng nào tham thì nhắm_mắt cái gì cũng trộn , không biết_đâu mà lường !
+92	Cầu_thang cuốn đưa lên tầng một và quang_cảnh “ hoành_tráng ” hiện ra trước_mắt : dọc hành_lang đi chung , các cô bán hàng đứng tràn ra cả lối đi , âm_thanh của tiếng gọi mời hỗn_độn , trên người các cô là những bộ_đồ đắt nhất của cửa_hiệu mình .
+93	Ai đi qua cũng bị lôi tay mời nhìn , khách có_thể nhìn các cô thoải_mái , thậm_chí ... sờ luôn cả áo , váy .
+94	“ Mua đi , veste này may kiểu mới nhất của <ORG>Valentino</ORG> đấy ” - <PER>Minh</PER> phiên_dịch theo lời của cô bán hàng đứng làm mẫu .
+95	Gian_hàng này chuyên bán đồ veste nữ ( dạng công_sở ) , “ người_mẫu ” đứng bán là ba cô gái ra_sức quay tới quay lui làm_dáng .
+96	Tôi lật thử bên trong thấy đường may rất sắc_sảo , miếng vải lớp túi lót in mờ tên “ <ORG>Valentino</ORG> ” , các tem size , bảng hướng_dẫn giặt , nút dự_phòng ... đều đầy_đủ các đặc_điểm mà thương_hiệu này hay sử_dụng .
+97	Đâu chỉ <ORG>Valentino</ORG> , từ các thương_hiệu nổi_tiếng như <ORG>Mango</ORG> , <ORG>Milano</ORG> , <ORG>Versace</ORG> ... đến những thương_hiệu nội_địa đang nổi ở <LOC>Trung_Quốc</LOC> đều có_mặt ở chợ này .
+98	Tôi thừ người ra khi nhìn thấy cái áo sơmi hiệu <ORG>Tommy</ORG> treo trên giá , người bán ra giá chắc_nịch : “ Mua 20 cái trở_lên 60 tệ / áo ” ( khoảng 120.000 đồng ) , mua_lẻ 170 tệ ] áo ” , trong khi ở <LOC>Bắc_Kinh</LOC> cũng cái áo ấy trong cửa_hàng hiệu là ... 350 tệ / áo !
+99	Cả buổi sáng chúng_tôi chỉ đi hết tầng một , mà phải bỏ bớt nhiều gian_hàng vì không đủ sức .
+100	Với diện_tích mỗi gian_hàng 8 - 12 m² , một hành_lang có hơn 50 gian_hàng mà chợ này có đến sáu tầng , mỗi tầng 5 - 6 hành_lang , tính ra số gian_hàng vượt cả ngàn !
+101	Mê_cung hàng siêu_giả
+102	<LOC>Chợ Kim_Triệu</LOC> chuyên bán túi_xách và da các loại trên <LOC>đường Quý_Hoa_Cương</LOC> ( cũng thuộc <LOC>khu Đông_Sơn</LOC> ) là một cao_ốc sang_trọng , sạch_sẽ .
+103	Bên trong khu nhà_trệt , hàng_loạt các panô hào_nhoáng treo phía cao trên tường , liệt_kê đầy_đủ các thương_hiệu thời_trang nổi_tiếng , từ <ORG>Louis Vuitton</ORG> , <ORG>Gucci</ORG> , <ORG>Burberry</ORG> ... đến <ORG>Versace</ORG> , <ORG>Prada</ORG> , <ORG>CK</ORG> ...
+104	“ Cửa_hàng ở đây là đại_lý của các hãng nổi_tiếng ? ” - tôi hỏi <PER>Minh</PER> và được đáp : “ Ồ , thích treo gì chẳng được !
+105	Muốn hiệu nào có hiệu đó , có khó gì ! ” .
+106	Chúng_tôi ghé vào gian_hàng chuyên bán các loại cặp da hiệu <ORG>Prada</ORG> , loá_mắt trước một chiếc cặp có khoá mạ vàng óng_ả , toàn_bộ cặp được làm bằng da nguyên_chất , mềm_mại , bề_mặt căng bóng , nồng mùi da .
+107	Nhờ <PER>Minh</PER> hỏi giá , tôi giật_thót cả tim khi được biết loại này chỉ bán_sỉ , phải đặt_hàng từ 50 cái trở_lên , giá chỉ 170 tệ cái !
+108	Vì mới tuần trước cũng cái cặp này ở một siêu_thị tại <LOC>TP. HCM</LOC> , tôi thấy bảng treo 1,85 triệu đồng , đắt gần bảy lần !
+109	Còn dây nịt <ORG>Louis Vuitton</ORG> giá sỉ 80 tệ / dây , mua_lẻ 120 tệ / dây vẫn không thấy ... đứt_ruột vì ở <LOC>TP. HCM</LOC> hiệu dây nổi_tiếng này ít nhất cũng trên 1,5 triệu đồng / dây .
+110	Khách nước_ngoài đến chợ khá đông .
+111	Tôi lẻn vào một gian_hàng trưng nhãn <ORG>Joyce</ORG> vì trông thấy hai người nước_ngoài đang xem mẫu .
+112	Cả hai cầm một hộp đựng danh_thiếp , một bóp ( ví ) nam và một hộp đựng thuốc_lá săm_soi thật kỹ .
+113	Tôi cũng lấy một hộp lên xem .
+114	Bên ngoài bọc da thật đẹp với đường may rất kỹ , gọng inox hai bên nắp hộp mạ sáng_loáng mỗi khi mở , trên đầu nắp hộp không một vết nhăn da mỗi khi đóng hay mở với hiệu <ORG>Joyce</ORG> được khắc sắc_sảo .
+115	Giá sỉ rẻ đến mức tôi phải hỏi_đi_hỏi_lại những bốn lần vì sợ nghe nhầm : 12 tệ / cái ( 24.000 đồng ) , còn mua_lẻ 16 tệ / cái ( 32.000 đồng ) .
+116	Cũng loại hộp này cùng hiệu , ở khu_vực <LOC>đường Nguyễn Trãi</LOC> , nơi được mệnh_danh là chuyên bán đồ hiệu ở <LOC>TP. HCM</LOC> , được bán giá 380.000 đồng / hộp vì người bán nói rằng “ hàng nhập 100% của <LOC>Mỹ</LOC> đó ! ” .
+117	Khi tôi ra ngoài cũng là lúc chủ tiệm sai nhân_viên bỏ hộp , đóng_thùng cho hai vị khách nước_ngoài kia .
+118	Tôi hơi ngạc_nhiên khi thấy toàn_bộ hộp mà hai vị khách chọn mua đều không đóng mác <ORG>Joyce</ORG> , nhưng vỡ_lẽ khi gặp lại hai vị khách dưới tầng trệt , nơi có một gian_hàng đặc_biệt : chuyên cung_cấp logo , dấu cho mọi nhãn_hiệu , có_thể “ cộp ” lên dù món hàng làm bằng bất_kỳ nguyên_liệu nào !
+119	“ Đừng mơ đang xài đồ hiệu ”
+120	Về nước , đến một trong những nơi mua_sắm được mệnh_danh là sang_trọng và đắt_giá nhất <LOC>TP. HCM</LOC> hiện_nay .
+121	Chọn gian_hàng hiệu <ORG>Charriol</ORG> của <LOC>Geneva</LOC> , tôi đề_nghị cô nhân_viên bán hàng cho xem hộp của chiếc thắt_lưng đang được trưng_bày ở khu_vực “ hàng mới về ” , vì mẫu dây thắt_lưng chưng trong tủ kính chẳng khác gì chiếc thắt_lưng tôi đã xem trong gian_hàng <ORG>Charriol</ORG> ở ... <LOC>chợ Kim_Triệu</LOC> nên tôi muốn xem cái hộp có khác hay không .
+122	Cô bán hàng mời : “ Dây nịt không có bảo_hành .
+123	Hàng tụi tôi nhập từ <LOC>Singapore</LOC> .
+124	Nếu có vấn_đề gì thì cứ mang ra chỗ này là được ! ” .
+125	Mắt tôi bị hoa lên khi thấy giá ghi 1,61 triệu đồng , gấp bảy lần giá ở <LOC>Kim_Triệu</LOC> !
+126	Vòng sang gian_hàng <ORG>Bonia</ORG> , một tâm_trạng rối_bời lại xuất_hiện khi chiếc xắc tay bảng giá ghi 2,96 triệu đồng cũng chẳng khác gì chiếc có giá 170 tệ ( 340.000 đồng ) ở <LOC>Quảng_Châu</LOC> .
+127	Cô bán hàng nói đây là hàng được sản_xuất tại ... <LOC>Malaysia</LOC> và cũng không có bảo_hành .
+128	Xem thêm một loạt các thương_hiệu nổi_tiếng khác như <ORG>Braun_Buffel</ORG> , <ORG>Guy_Laroche</ORG> , <ORG>Guess</ORG> ... , hầu_hết sản_phẩm túi_xách , bóp , cặp đi làm ... ở đây đều rất đắt , thấp nhất cũng trên 1 triệu đồng / món .
+129	Càng giật_mình hơn khi xem qua bộ_đồ veste hiệu <ORG>Ungaro</ORG> của nam , chủ cửa_hàng “ hét ” 8,08 triệu đồng / bộ .
+130	Cũng bộ veste này , cũng chất_liệu vải này , đường chỉ may này , ở <LOC>chợ Bạc_Má</LOC> hàng “ siêu_đẹp ” cũng chỉ độ 400 tệ / bộ !
+131	Khi quay lưng bước đi , tôi chỉ ước giá_như mình chưa từng biết đến một ngôi chợ “ siêu_nhái ” như_thế ở <LOC>Kim_Triệu</LOC> , để lòng thôi dậy lên nỗi tiếc của khi lời của người bạn đi cùng ở <LOC>Quảng_Châu</LOC> cứ lảng_vảng bên tai : “ Từ nay về sau đừng có mơ là mình đang được xài đồ hiệu nhé ! ” .
+132	Nhóm thanh_niên cưỡi những “ con ” xe xịn Jupiter , Spacy , Dream ... chậm_rãi trên con đường làng rồi đỗ xịch trước ngôi nhà ba tầng treo biển “ <ORG>Cà_phê Internet Trang Nhung</ORG> ” ngay đầu <LOC>chợ Cương_Gián</LOC> .
+133	Họ thảnh_thơi nhâm_nhi cà_phê , phả khói thuốc dày_đặc lên không_trung , vài chàng bận online “ chít_chát ” , nhóm còn lại chuyện_trò rôm_rả trong tiếng nhạc xập_xình ...
+134	Thấy ánh mắt ngạc_nhiên của chúng_tôi , chị <PER>Linh</PER> bán bánh_đa ngay đầu chợ tươi_cười giải_thích : “ Bọn hắn vừa đi biển về đấy , đang đợi đi chuyến sau nên ngày nào chẳng ra đây ngồi suốt ” .
+135	“ Làng <LOC>Hàn_Quốc</LOC> ”
+136	Đó là cách gọi trân_trọng , đầy thán_phục của người dân <LOC>Hà_Tĩnh</LOC> và cả <LOC>Nghệ_An</LOC> dành cho <LOC>Cương_Gián</LOC> ( <LOC>huyện Nghi_Xuân</LOC> , <LOC>Hà_Tĩnh</LOC> ) , một xã nằm ngay dưới chân dãy <LOC>núi Hồng_Lĩnh</LOC> .
+137	<LOC>Cương_Gián</LOC> 7 - 8 năm về trước vẫn nằm trong diện đặc_biệt khó_khăn với trên 45 % hộ nghèo .
+138	Vậy_mà nhờ đi biển , đi bờ ( đi lao_động xuất_khẩu trên bờ ) , <LOC>Cương_Gián</LOC> hôm_nay đã khoác lên mình một chiếc áo mới , trở_thành một “ làng <LOC>Hàn_Quốc</LOC> ” nhộn_nhịp , đông vui , sầm_uất nhất <LOC>huyện Nghi_Xuân</LOC> .
+139	Đi từ đầu xã đã nhìn thấy những ngôi nhà hai , ba tầng san_sát mọc cạnh nhau .
+140	Đi sâu hơn vào các thôn , những ngôi nhà mới mọc lên ngày_càng nhiều , từ nhà mái bằng , nhà kiểu biệt_thự <LOC>châu Âu</LOC> , đến kiểu nhà chóp đậm chất <LOC>Á_Đông</LOC> với muôn màu xanh , hồng , vàng , trắng ẩn_hiện .
+141	Từ 1995 đến nay , đã có trên 4.000 lượt người <LOC>Cương_Gián</LOC> đi XKLĐ , trong đó hơn 30% là đi biển .
+142	Những năm 1995 - 2000 , mỗi năm dân đi làm_việc ở nước_ngoài chuyển về xã 38 - 40 tỉ đồng .
+143	Con_số này từ năm 2000 trở_lại đây đã tăng lên 55 - 65 tỉ đồng / năm .
+144	Hiện có trên 1.800 công_dân <LOC>Cương_Gián</LOC> vẫn đang làm_việc ở nước_ngoài .
+145	Thu_nhập bình_quân đầu người của <LOC>Cương_Gián</LOC> năm 2004 là 6,5 triệu đồng / người / năm và dự_kiến năm 2005 sẽ là 7,5 triệu đồng ...
+146	Nhờ có tiền của con_em trong xã gửi về , cơ_sở_hạ_tầng của xã đã khác .
+147	Hệ_thống điện , đường , trường , trạm đã hoàn_chỉnh .
+148	Trên 3.500 học_sinh của xã giờ đã yên_tâm “ học chỉ một ca ” trong tám ngôi trường hai tầng , “ không lo mưa_nắng nữa ” .
+149	Năm 1995 xã bắt_đầu xây trường và sau 10 năm xây_dựng , <LOC>Cương_Gián</LOC> đã có bốn trường tiểu_học , hai trường THCS , hai trường mẫu_giáo .
+150	Tất_cả đều khang_trang , nhà hai tầng bêtông kiên_cố .
+151	Ông <PER>Chánh</PER> tự_hào “ chỉ có hai trường được xây bằng vốn ODA , sáu trường còn lại xây hết trên 5 tỉ đồng thì tiền ngân_sách trên cho chỉ 1,5 tỉ .
+152	Còn lại đều là tiền của dân và quĩ phúc_lợi của xã ” .
+153	Xã cũng đã đầu_tư gần 2 tỉ đồng để hoàn_thành mạng_lưới điện , đưa điện đến từng đầu ngõ cho dân .
+154	Cũng từ nguồn vốn XKLĐ , nhiều hộ gia_đình ở <LOC>Cương_Gián</LOC> đã mạnh_dạn đầu_tư làm kinh_tế , mở nông_trại , đầu_tư nuôi_trồng thuỷ_hải_sản , nuôi ba_ba ... qui_mô từ chục tỉ đồng trở_lên .
+155	Kinh_tế khá_giả , hầu_hết trẻ_em đều được đến trường , người già được nghỉ_ngơi , được chính_quyền và con_cái quan_tâm hơn ...
+156	Đường làng ngõ xóm đã trải nhựa , đổ bêtông gần hết .
+157	Trụ_sở xã , trạm y_tế , năm ngôi trường_học và cả trường mầm_non đều đã được xây mới 2 - 3 tầng lừng_lững , khang_trang .
+158	Dọc hai bên đường liên xã và cả các đường liên_thôn , quán hàng mọc lên như nấm .
+159	Từ cửa_hàng vàng_bạc , thu đổi ngoại_tệ , bán quần_áo thời_thượng đến cửa_hàng mỹ_phẩm , tạp_hoá đủ loại .
+160	Rồi nhà_hàng máy_lạnh , cơm phở bình_dân , quán karaoke , cà_phê giải_khát , Internet ... đều đã hiện_diện ở cái nơi mà gần chục năm trước vẫn được gọi là xã đặc_biệt khó_khăn , hiu_hắt “ chẳng ma nào ngó tới ” .
+161	Trước sự ngỡ_ngàng của khách , chị <PER>Linh</PER> tự_hào khoe : “ Không chỉ các chú đâu , đến cả chồng tôi sau khi đi biển hai , ba năm giờ về còn choáng nữa_là khách lạ lần đầu đến ... ” .
+162	Đã hơn 9 giờ sáng , anh <PER>Hồ Xuân Đức</PER> ( chồng chị <PER>Linh</PER> ) vẫn chưa ra khỏi nhà , anh nằm vắt_vẻo trên ghế salon trong phòng khách , mơ_màng thưởng_thức điệu múa của mấy cô ca_sĩ trên màn_hình siêu phẳng 29 inch cùng âm_thanh chát_chúa từ bộ_dàn hiệu <ORG>Sony</ORG> mà anh vừa sắm .
+163	Ngôi nhà mái bằng “ hơn trăm triệu ” mà vợ_chồng anh <PER>Đức</PER> vừa xây khiêm_tốn nằm lọt_thỏm trong khu nhà hàng_xóm xung_quanh , nhà nào nhà nấy đều khang_trang hai , ba tầng nguy_nga , lộng_lẫy .
+164	Dù_vậy , trong ngôi nhà , những đồ_dùng thiết_yếu cho đôi vợ_chồng trẻ đều đầy_đủ và là “ hàng xịn ” , từ chiếc tủ_lạnh <ORG>Samsung</ORG> , tivi , đầu_máy <ORG>Sony</ORG> , xe_máy Jupiter mới_coóng ...
+165	<PER>Đức</PER> nhún_vai : “ Nhà tôi chỉ là hạng thường_thường thôi .
+166	Anh thấy cả làng này có bao_nhiêu nhà như nhà tôi đâu .
+167	Họ đi về toàn xây hai , ba tầng bề_thế , hoành_tráng gấp mấy lần nhà tôi .
+168	Ở xã này giờ có đến vài trăm ngôi nhà như_thế , nhà tôi bõ_bèn gì ” .
+169	<PER>Đức</PER> nói cũng phải .
+170	Ở “ làng <LOC>Hàn_Quốc</LOC> ” , nhà đẹp và hoành_tráng nhất phải kể đến nhà của cựu thuyền_viên <PER>Nguyễn Xuân Việt</PER> ngay đầu lối vào <LOC>thôn Cầu_Đá</LOC> .
+171	Sau mấy chuyến đi biển biền_biệt hàng chục tháng trời , lần nào <PER>Việt</PER> cũng mang về vài chục “ tờ ” .
+172	Còn năm nay trở_về sau chuyến đi biển thứ tư , anh bù_đắp cho cô vợ đang mang bầu một ngôi nhà hai tầng xây gần 400 triệu đồng với bao_nhiêu là tiện_nghi đắt tiền , trong phòng khách có hẳn dàn karaoke , tivi <ORG>Panasonic</ORG> màn_hình phẳng như tờ giấy , một bộ salon bằng gỗ to_đùng bóng_lộn dưới ánh_sáng từ chùm đèn treo trên trần ...
+173	“ Chỉ riêng tiền gỗ cho các bộ cửa đã mất đứt hơn 100 triệu , còn mấy thứ này cũng vừa lên <LOC>Vinh</LOC> mua về đấy ” - <PER>Việt</PER> nói với vẻ hãnh_diện .
+174	Có tiền , <PER>Việt</PER> mua hẳn cho em_trai một chiếc xe công_nông đi chở vật_liệu xây_dựng cho hàng chục căn nhà đang xây mới trong thôn .
+175	“ Đợi bà_xã sinh xong , nhìn được mặt con là tôi lại đi biển ” - <PER>Việt</PER> nói với vẻ phấn_chấn .
+176	Niềm vui của người lãnh_đạo
+177	Nhìn cơ_ngơi khá_giả của cả xã , có_lẽ người vui hơn tất_cả là ông <PER>Nguyễn Thế Chánh</PER> , phó_chủ_tịch xã 20 năm “ dân vẫn không cho nghỉ ” .
+178	Chính ông là người đã trăn_trở vì sự nghèo_khó của người dân quê mình , là lãnh_đạo xã đầu_tiên và duy_nhất cho đến bây_giờ phải lặn_lội , mày_mò tìm cách thoát nghèo cho dân .
+179	Kể lại chuyện thoát nghèo , ông <PER>Chánh</PER> cười sảng_khoái : “ Để thoát nghèo , dân có cuộc_sống như hôm_nay , chúng_tôi đã “ lừa ” cả bên ngân_hàng suốt bốn , năm năm trời ” ...
+180	Những năm 1995 về trước , <LOC>Cương_Gián</LOC> nghèo ghê_gớm .
+181	Cả xã gần 12.000 dân , với gần 7.000 lao_động chính mà quĩ đất canh_tác chỉ có 364 ha , trong đó chỉ có 180 ha đất có_thể trồng lúa mà chỉ trồng được một vụ , vụ còn lại chỉ trồng được khoai , đậu , lạc .
+182	Hằng năm xã có đến một_nửa số lao_động chính thất_nghiệp .
+183	8 km bờ biển của xã cùng nghề làm nước_mắm “ gia_truyền ” cũng không giúp cuộc_sống người dân no_đủ .
+184	Trên 1.000 ngư_dân luôn sống trong cảnh “ bữa đói , bữa no ” phụ_thuộc ông trời .
+185	Dân nghèo , lao_động dư_thừa nhiều , năm 1994 xã đã phải đưa hơn 230 hộ ( trên 1.000 nhân_khẩu ) đi xây_dựng kinh_tế mới ở <LOC>Quì_Châu</LOC> ( <LOC>Nghệ_An</LOC> ) , <LOC>Kontum</LOC> , <LOC>Đắc_Lắc</LOC> .
+186	Nhưng “ cũng chẳng ăn_thua , cuộc_sống người dân vẫn cơ_cực , bần_hàn ” .
+187	Khi biết có chủ_trương đưa lao_động ra nước_ngoài làm_việc , chẳng biết ngô khoai thế_nào , phó_chủ_tịch <PER>Chánh</PER> vẫn tay_xách_nách_mang lặn_lội lên <LOC>Hà_Nội</LOC> .
+188	Ông đến <ORG>Bộ Lao_động - thương_binh & xã_hội</ORG> , qua <ORG>Cục Quản_lý lao_động ngoài nước</ORG> gặp các lãnh_đạo để dò_hỏi , tìm_hiểu .
+189	“ Anh <PER>Hằng</PER> ( <PER>Nguyễn Văn Hằng</PER> , nguyên cục_trưởng <ORG>Cục Quản_lý lao_động ngoài nước</ORG> khi đó - NV ) và các anh lãnh_đạo cục ngỡ_ngàng khi thấy một nông_dân như tôi lặn_lội đến tận nơi tìm_hiểu .
+190	Chính vì_thế các anh đã giới_thiệu tôi đến các công_ty xuất_khẩu lao_động ( XKLĐ ) ” .
+191	Tìm được hướng đi rồi , về nhà ông <PER>Chánh</PER> bắt_đầu chiến_dịch tuyên_truyền , vận_động , thuyết_phục người dân .
+192	Nhưng khổ_nỗi , người dân ai cũng muốn đi nhưng biết lấy đâu ra tiền .
+193	Lại thêm một cái khó .
+194	Có_lẽ vì khó mà ông <PER>Chánh</PER> làm liều , ông chỉ_đạo quĩ_tín_dụng nhân_dân cho người dân vay vốn để đi XKLĐ .
+195	“ Lúc đó làm_gì có chính_sách cho dân vay vốn để đi XKLĐ .
+196	Vì bí quá nên tôi làm liều thôi , cũng mục_tiêu xoá_đói_giảm_nghèo mà ” .
+197	Rồi ông cứ làm như_thế , người đi trước vay vốn , khi đi làm có tiền gửi về trả nợ thì quĩ_tín_dụng lại tiếp_tục cho người khác vay .
+198	Đến năm 1999 , ngành ngân_hàng mới biết và “ trách ” ông <PER>Chánh</PER> và chính_quyền <LOC>Cương_Gián</LOC> làm liều .
+199	“ Anh <PER>Giàu</PER> ( ông <PER>Trần Văn Giàu</PER> , nguyên phó thống_đốc <ORG>Ngân_hàng Nhà_nước</ORG> - NV ) về thanh_tra , thấy sai nguyên_tắc nhưng mang lại hiệu_quả nên đã đặc_cách cho <LOC>Cương_Gián</LOC> được duy_trì cách làm như_thế .
+200	Bây_giờ chúng_tôi không làm liều như_thế nữa .
+201	Từ năm 2000 , chúng_tôi đã lập hẳn quĩ hỗ_trợ XKLĐ , nguồn vốn của quĩ giờ là 12 tỉ đồng ” .
+202	Có quĩ này , hơn 4.000 lượt dân_nghèo <LOC>Cương_Gián</LOC> đã được đi bờ , đi biển và đã thoát hẳn cái nghèo .
+203	Hơn thế , <LOC>Cương_Gián</LOC> luôn là điển_hình được đi báo_cáo ba lần ở trung_ương , lãnh_đạo xã còn được các tỉnh tận <LOC>đồng_bằng sông Cửu_Long</LOC> mời vào giới_thiệu mô_hình .
+204	Ngay thời_điểm ngồi nói_chuyện với chúng_tôi thì tại Đại_hội thi_đua yêu nước toàn_quốc ( ngày 5-10 ) , đại_diện lãnh_đạo <LOC>xã Cương_Gián</LOC> cũng đang tham_dự với tư_cách đại_biểu chính_thức ...
+205	Xuất_khẩu thuyền_viên sẽ vẫn là một trong những “ hướng đi thoát nghèo ” của người dân nghèo vùng_biển <LOC>miền Trung</LOC> .
+206	Bí_thư <ORG>Đảng_uỷ phường Nghi_Hải</ORG> ( <LOC>Cửa_Lò</LOC> , <LOC>Nghệ_An</LOC> ) <PER>Nguyễn Văn Bích</PER> đã quả_quyết với chúng_tôi như_vậy .
+207	Ông <PER>Nguyễn Thanh Hoà</PER> , cục_trưởng <ORG>Cục Quản_lý lao_động ngoài nước</ORG> ( <ORG>Bộ Lao_động - thương_binh & xã_hội</ORG> ) , cũng chung quan_điểm này ...
+208	Đi biển đã và vẫn sẽ là con đường ngắn nhất , giản_đơn nhất để những người dân nghèo vươn lên cuộc_sống sung_túc .
+209	Chuyện bình_thường ở phường “ đi biển ”
+210	Trong ngôi nhà mái bằng năm gian rộng thênh_thang , nhâm_nhi cùng khách ly rượu “ đẻn ” ( một loài rắn biển ) , cựu_thuyền_viên <PER>Nguyễn Khắc Dũng</PER> ( 39 tuổi , <LOC>phường Nghi_Hải</LOC> , <LOC>Cửa_Lò</LOC> ) nuối_tiếc : “ Tôi mà trẻ đi năm , ba tuổi nữa chắc_chắn sẽ đi tiếp ít nhất một chuyến nữa rồi ” .
+211	Sự nuối_tiếc như tăng thêm bởi các con <PER>Dũng</PER> “ toàn thị_mẹt ” , không_thể đi biển được .
+212	Anh <PER>Dũng</PER> là một trong những người đầu_tiên ở <LOC>Nghi_Hải</LOC> đi biển ( năm 1994 ) và cũng là người giữ kỷ_lục đi bốn chuyến liên_tiếp từ 1994 - 2001 dọc_ngang một thời từ những vùng_biển lạnh_giá ở <LOC>Nga</LOC> , đến vùng_biển nóng ấm tràn_đầy ánh nắng ở <LOC>Nam_Mỹ</LOC> .
+213	Đi liên_tục , làm tốt và có tín_nhiệm nên anh chỉ làm cho một chủ tàu ; chủ - thợ đã quen tên , biết việc nên anh cảm_thấy “ việc đi biển cũng thường ” như đi biển ở nhà .
+214	Mỗi chuyến anh <PER>Dũng</PER> đi đằng_đẵng 17 - 23 tháng trời , vợ_con anh ở nhà nhận lương “ ròng ” mỗi tháng 2,7 triệu đồng .
+215	Đó là chưa kể “ có chuyến tôi còn mang về thêm được 29 tờ ” ( 2.900 USD ) do làm thêm , được thưởng .
+216	Cuộc_sống của vợ_chồng anh và bốn đứa con đã ngày_càng sung_túc , khá_giả hơn .
+217	Nhà đã đầy_đủ tiện_nghi , con_cái lại được học_hành tử_tế , không như anh chỉ “ a , bê , xê biết đọc , biết viết ” .
+218	Tiếp chúng_tôi tại trụ_sở mới xây ba tầng khang_trang , bí_thư <ORG>Đảng_uỷ phường Nghi_Hải</ORG> <PER>Nguyễn Văn Bích</PER> vui_vẻ cho biết cảnh sung_túc , khá_giả như gia_đình anh <PER>Dũng</PER> giờ khá phổ_biến , là “ chuyện bình_thường ở phường ấy mà ” .
+219	Không cần tra sổ_sách , bí_thư <PER>Bích</PER> vẫn nói “ làu_làu như cháo chảy ” : cả phường hiện có 1.300 người đi xuất_khẩu lao_động , “ quá nửa số này là đi biển ” .
+220	Những năm đầu chỉ 30 - 40 người đi / năm , từ 1995 - 1999 khoảng 350 - 400 người / năm .
+221	Sau những năm 2000 , số người dân đi biển đã tăng lên con_số 550 - 600 người / năm .
+222	Theo ông <PER>Bích</PER> , lượng ngoại_tệ từ riêng những người đi biển chuyển về nhà mỗi năm là rất lớn đối_với vùng quê biển nghèo_khó như <LOC>Nghi_Hải</LOC> .
+223	Tính bình_quân mỗi tháng thân_nhân của họ ở nhà nhận 2,7 triệu đồng tháng .
+224	Một năm sẽ là trên 32 triệu đồng và cả phường có trên 600 thuyền_viên .
+225	Như_vậy cũng đến 2 tỉ đồng / năm .
+226	Đó là chưa tính tiền thưởng , tiền làm thêm giờ của thuyền_viên ở trên tàu .
+227	Số tiền này cũng xấp_xỉ tiền_lương “ cứng ” và các thuyền_viên vẫn đều_đặn 3 - 6 tháng lại gửi về nhà một lần .
+228	Cộng với số tiền mà từng ấy người “ đi bờ ” chuyển về , người dân <LOC>Nghi_Hải</LOC> hôm_nay đã dần có cuộc_sống đàng_hoàng hơn .
+229	Ông <PER>Bích</PER> hào_hứng khoe : “ Nếu các anh đi dọc đường từ <LOC>Cửa_Hội</LOC> đến đây ( trụ_sở phường , khoảng 2,5 km ) sẽ đếm không hết nhà hai , ba tầng đâu .
+230	Toàn nhà làm từ tiền đi biển cả , có nhiều nhà xây hết 400 - 500 triệu đồng đấy chứ đùa à ” .
+231	Theo ông <PER>Bích</PER> , tỉ_lệ hộ nghèo năm 1995 của phường là 40% , chỉ sau chưa đầy chục năm tỉ_lệ này theo chuẩn mới vừa ban_hành thì cả phường chỉ còn 0,7% hộ nghèo .
+232	Cả phường đã có trên 30 chiếc ôtô lớn , nhỏ .
+233	100% nhà dân đã “ ngói hoá ” , trong đó 65% là nhà mái bằng , bêtông , 30% nhà từ hai tầng trở_lên .
+234	Thực_tế này đã làm <LOC>Nghi_Hải</LOC> “ nhà_nhà đi biển , người_người đi biển , đi bờ ” .
+235	Khát_khao làm_giàu cứ lan_truyền khắp xã , khắp phường , cứ người này đi về , người khác lại đi .

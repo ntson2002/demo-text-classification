@@ -1,0 +1,236 @@
+1180	Sân_vận_động của các quốc_gia và vùng lãnh_thổ như : <LOC>Thái_Lan</LOC> , <LOC>Nhật_Bản</LOC> , <LOC>Hong_Kong</LOC> , <LOC>Malaysia</LOC> , <LOC>Singapore</LOC> , <LOC>Hàn_Quốc</LOC> , <LOC>Israel</LOC> , <LOC>Lào</LOC> , <LOC>Campuchia</LOC> ... từng in đậm dấu giày của các tuyển_thủ bóng_đá <LOC>miền Nam</LOC> <LOC>VN</LOC> , trong đó có “ lưỡng_thủ vạn_năng ” <PER>Phạm Văn Rạng</PER> , nhưng theo lời ông thì ấn_tượng đậm nhất trong đời cầu_thủ chính là trận thắng tuyển <LOC>Israel</LOC> 2 - 0 ở lượt_về vòng_loại Olympic thế_giới năm 1963 ngay tại thủ_đô <LOC>Tel Aviv</LOC> : “ Trận lượt_đi , <LOC>Israel</LOC> thắng 1 - 0 tại sân <LOC>Cộng_Hoà</LOC> ( nay là sân <LOC>Thống_Nhất</LOC> ) , do_vậy khi tuyển <LOC>miền Nam</LOC> sang đá trận lượt_về , khán_giả chọc_quê bằng cách đưa 10 ngón tay ám_chỉ rằng trận này đội khách sẽ thua chục quả !
+1181	Nhưng chỉ 15 phút đầu của trận lượt_về , hai tiền_đạo <PER>Nguyễn Văn Quang</PER> và <PER>Nguyễn Văn Ngôn</PER> đã ghi được hai bàn thắng bằng cú xỉa mũi giày cận_thành và một quả sút phạt trực_tiếp từ 40 m .
+1182	75 phút còn lại , chúng_tôi bị họ “ tra_tấn ” dữ_dội bằng những đợt công_phá liên_tục .
+1183	Tôi không còn nhớ mình đã bay người cứu nguy bao_nhiêu lần .
+1184	Chỉ biết rằng đôi chân không_thể nhấc lên được còn bụng thì vọp_bẻ khi ra xe_buýt về khách_sạn .
+1185	Hai trung_vệ cự_phách là <PER>Tam Lang</PER> và <PER>Phan Dương Cẩm</PER> ( tự <PER>Hiển</PER> ) thì vọp_bẻ ngay trên sân vì đuối sức .
+1186	Tuổi thanh_niên mà họ còn chịu không nổi huống_hồ chi lúc đó tôi đã ngoài 30 .
+1187	Thật đúng là một trận đấu để đời ” .
+1188	30 năm và ... món tiền lớn nhất
+1189	Vài hôm sau trận cầu chia_tay “ thế_hệ vàng ” bóng_đá <LOC>VN</LOC> , người thủ_môn già <PER>Phạm Văn Rạng</PER> được mời tới toà_soạn <ORG>báo Tuổi_Trẻ</ORG> để nhận sự hỗ_trợ của <ORG>Tôn Hoa Sen</ORG> và doanh_nghiệp võng xếp <ORG>Duy_Lợi</ORG> .
+1190	Cầm 6 triệu đồng của các nhà mạnh_thường_quân , đôi tay ông run_run còn gương_mặt thì ràn_rụa nước_mắt vì xúc_động .
+1191	Gạt vội giọt lệ , ông nói với giọng xúc_động thật_sự : “ Mấy cậu có biết và có tin rằng đây là số tiền lớn nhất mà tôi cầm được trong tay từ 30 năm qua không ?
+1192	Tôi có còn đóng_góp gì được cho phong_trào nữa đâu mà cũng được các mạnh_thường_quân thương_nhớ để tặng quà ... ” .
+1193	Hôm sau , ông trở_lại toà_soạn để hồ_hởi khoe rằng : “ Tôi vừa gửi cho bà_xã 2 triệu , sắm được một đầu_máy và tivi cũ hết hơn 1 triệu .
+1194	Còn lại để độ_nhật và dành thuốc_thang lúc trái_gió_trở_trời .
+1195	Tuổi già ao_ước một chiếc tivi và một đầu_máy từ lâu , nay mới toại_nguyện ” .
+1196	Đã quá tuổi thất_thập_cổ_lai_hi , con_người lừng_lẫy một thời nay trở_thành một ông lão hom_hem với dáng đi liêu_xiêu , run_rẩy .
+1197	Hơn 40 năm trước , trong một trận đấu trên sân <LOC>Cộng_Hoà</LOC> , cú vào bóng cực mạnh của tiền_đạo <PER>Nguyễn Văn Chiêu</PER> ( tác_giả bàn thắng duy_nhất ở trận chung_kết với <LOC>Myanmar</LOC> , mang về cho bóng_đá <LOC>miền Nam</LOC> chiếc HCV ở giải Merdeka 1966 ) khiến đầu_gối phải của thủ_môn <PER>Phạm Văn Rạng</PER> ( <ORG>Quan_Thuế</ORG> ) bị chấn_thương nặng .
+1198	Y_học thể_thao ngày ấy chưa phát_triển nên chấn_thương ấy để lại di_chứng ngày_nay với “ lưỡng_thủ vạn_năng ” là di_chuyển hết_sức khó_nhọc khi lên xuống cầu_thang và gây đau nhức mỗi lúc trở mùa .
+1199	Nhắc lại nguồn_cơn chấn_thương ngày ấy , ông chẳng một lời oán_trách mà chỉ nhẹ_nhàng kể lại những giây_phút cuối đời và đám_tang của đồng_nghiệp <PER>Nguyễn Văn Chiêu</PER> hơn chục năm trước .
+1200	Ông nói : “ Có gì đâu mà giận_hờn .
+1201	Đó là rủi_ro của tôi chứ anh <PER>Bảy Chiêu</PER> nào cố_ý làm thế đâu ” .
+1202	Bản_tính chân_chất , chịu_thương_chịu_khó khiến ông <PER>Rạng</PER> luôn thảnh_thơi ở tuổi xế_chiều , dẫu rằng chiếc ví của ông luôn xẹp_lép .
+1203	Suốt 30 năm qua , ông rày_đây_mai_đó để mưu_sinh trong vai_trò HLV các đội phong_trào từ cấp phường , trường_học , xí_nghiệp cho đến tỉnh_thành xa_xôi .
+1204	Thậm_chí có những lúc từng là bảo_vệ về đêm cho doanh_nghiệp nước_ngoài nhờ ông nói được <MISC>tiếng Pháp</MISC> .
+1205	Từ đầu năm tới nay , ông mới trở_lại với nghiệp HLV cho đội bóng phong_trào của <ORG>Công_ty bảo_hiểm AIA</ORG> .
+1206	Thu_nhập hằng tháng khoảng 1 triệu đồng cũng tạm đủ để độ_nhật qua_ngày .
+1207	Ông nói : “ Năm người con của tôi đều yên_bề_gia_thất .
+1208	Cả năm đứa đều chẳng mấy khá_giả , hơn_nữa tôi không muốn trở_thành gánh nặng cho con nên luôn rong_ruổi đó_đây để mưu_sinh và ở_riêng cho gọn .
+1209	Các con đều muốn tôi về ở chung , nhưng bản_tính thích tự_do nên tôi khó dừng chân lâu với chúng_nó .
+1210	Nói mãi mà tôi không chịu , thế_là mỗi tháng các con hùn lại để trả tiền thuê nhà cho cha .
+1211	Vậy cũng ấm lòng lắm rồi ” .
+1212	Cố danh_thủ <PER>Trương Tấn Bửu</PER> không chỉ nổi_tiếng với danh_hiệu “ Trung_ứng vách sắt ” của bóng_đá <LOC>Nam_kỳ</LOC> trong thập_niên 1930 , mà_còn là cựu danh_thủ duy_nhất của <LOC>VN</LOC> được <ORG>FIFA</ORG> trao kỷ_niệm_chương 100 năm nhờ những công_lao của ông với bóng_đá nước_nhà .
+1213	Tiếp bước theo thành_công của cha , người con_trai cả <PER>Trương Tấn Nghĩa</PER> cũng là một cầu_thủ nổi_tiếng trong màu áo <ORG>Thể_Công</ORG> và ĐTQG trong khoảng thời_gian 1955 - 1965 ...
+1214	Hổ_phụ_sinh_hổ_tử
+1215	Ông <PER>Trương Tấn Nghĩa</PER> sinh ngày 26-2-1935 tại <LOC>Cần_Giuộc</LOC> , <LOC>Chợ Lớn</LOC> ( nay thuộc <LOC>tỉnh Long_An</LOC> ) .
+1216	Từ nhỏ cậu bé <PER>Nghĩa</PER> đã quấn_quít với quả bóng suốt ngày không biết chán .
+1217	Năm 15 tuổi , cậu bắt_đầu chơi bóng một_cách “ chính_qui ” cho đội <ORG>Xóm_Củi</ORG> , rồi sau đó là <ORG>Trường Gia_Định</ORG> , trước khi vào <LOC>chiến_khu D</LOC> và trở_thành chiến_sĩ .
+1218	Vào rừng , không có khoảng trống nhiều để chơi bóng nhưng ông và các đồng_đội vẫn duy_trì niềm đam_mê của mình mỗi khi có_thể .
+1219	Chỉ đến năm 1954 , cùng cha tập_kết ra <LOC>Bắc</LOC> , ông mới được “ thoả_chí_tang_bồng ” khi gia_nhập đội bóng <ORG>Thể_Công</ORG> mới vừa được thành_lập ; và hai năm sau được gọi vào ĐTQG .
+1220	Khi bố <PER>Bửu</PER> vẫn còn thi_đấu , cả hai cha con đã chơi cực_kỳ ăn_ý và góp công nhiều vào những thắng_lợi của đội nhà .
+1221	Ông thuộc_làu những quả “ chặt ” của bố để luôn lao tới đúng lúc và bắt vôlê ghi_bàn khiến người hâm_mộ phải tấm_tắc : “ Đúng là hổ_phụ_sinh_hổ_tử ” .
+1222	Dù chơi khác vị_trí của bố ( trung_phong so với trung_ứng ) nhưng ông giống bố một_cách kỳ_lạ về quả đánh_đầu theo cách bật cao dùng trán mổ bóng .
+1223	Ngoài_ra , sở_trường của ông còn là bật vọt nhanh , tốc_độ vài chục mét với bóng trong chân vào loại siêu , vừa chạy vừa sút mạnh và chuẩn .
+1224	Với sự xông_xáo dũng_mãnh , ông luôn đi bóng trong sự đuổi theo bất_lực của đối_thủ và khi sút là ghi_bàn .
+1225	Chính vì_vậy mà trong đội hình <ORG>Thể_Công</ORG> hay ĐTQG dọc_ngang trên các sân_cỏ trong nước và quốc_tế , ông vẫn là một mũi_nhọn sắc_sảo và đáng gờm cho mọi đối_thủ .
+1226	Chẳng_hạn như trong trận đá trên sân <ORG>CLB Bresob</ORG> rất mạnh của <LOC>Tiệp_Khắc</LOC> hồi năm 1964 , có đến năm tuyển_thủ quốc_gia của nước này , ông đã làm điều thần_kỳ khi được tung vào sân ( do yêu_cầu chiến_thuật nên không được thi_đấu ngay từ đầu ) .
+1227	Điều đáng nói là trước trận đấu , khi đội_tuyển <LOC>VN</LOC> tặng kỷ_niệm_chương , đối_thủ đã tự_cao nói để khi thắng 7 - 0 rồi nhận luôn .
+1228	Tuy_nhiên , thực_tế trận đấu đã gây bất_ngờ cho <ORG>Bresob</ORG> bởi đối_thủ chỉ có_thể ghi được bàn mở tỉ_số từ khá sớm và chơi chủ_yếu trên phần sân đội_tuyển <LOC>VN</LOC> nhưng vẫn không_thể ghi thêm một bàn nào nữa .
+1229	Phút 85 , khi được bố đồng_thời cũng là HLV tung vào sân , ngay_lập_tức ông <PER>Nghĩa</PER> đã ghi_bàn và lập luôn hat-trick để thắng ngược đối_thủ 3 - 1 .
+1230	Để có_thể có cái nhìn rõ hơn về ông , hãy nghe những nhận_xét của cựu danh_thủ thi_đấu cùng thời - <PER>Ngô Xuân Quýnh</PER> đã viết trong hồi_ký của mình : “ Nhìn_chung , <PER>Nghĩa</PER> thi_đấu tự_tin , quả_cảm , thoải_mái và trung_thực .
+1231	Bị đá đau thì có , còn chủ_động đá đau người khác thì không bao_giờ .
+1232	Không ít lần đối_mặt với thủ_môn , thấy nguy_hiểm cho bạn , <PER>Nghĩa</PER> đều nhảy tránh .
+1233	Năm 1958 , trong một trận thi_đấu tại <LOC>Đức</LOC> , sân trơn , thủ_môn nhào ra phá bóng .
+1234	<PER>Nghĩa</PER> đang chạy tốc_độ cao thuận đà xông tới .
+1235	Mọi người nín thở .
+1236	Nhưng <PER>Nghĩa</PER> đã ghìm đà , co chân nhảy qua người thủ_môn .
+1237	Khán_giả đồng_loạt đứng dậy vỗ_tay ” .
+1238	Người được vinh_dự gặp Bác <PER>Hồ</PER> đến ba lần
+1239	Dù được gặp Bác nhiều như vậy nhưng đó đều là những dịp tình_cờ và hiếm có mà chàng cầu_thủ có được .
+1240	Lần đầu_tiên ông gặp được Bác là vào năm 1956 khi vừa thi_đấu ở <LOC>Trung_Quốc</LOC> về , nhân_dịp mừng quốc_khánh <LOC>Hungary</LOC> được tổ_chức ngay tại đại_sứ_quán nước này .
+1241	Lẽ_ra người được đi dự buổi gặp_mặt này là bố <PER>Bửu</PER> , được mời do vừa đại_diện sinh_viên <LOC>miền Nam</LOC> đi dự Đại_hội Sinh_viên thế_giới , nhưng không hiểu sao bố đã đưa ông đi thay .
+1242	Lần thứ hai , ông không chỉ được gặp mà_còn vinh_dự tặng hoa Bác trong một trận giao_hữu : <ORG>Thể_Công</ORG> đá thắng đội <ORG>Công_An CHDCND Triều_Tiên</ORG> 1 - 0 dịp kỷ_niệm ngày thành_lập <ORG>QĐNDVN</ORG> 22-12-1958 .
+1243	Về lại <LOC>TP. HCM</LOC> năm 1975 , ông <PER>Trương Tấn Nghĩa</PER> đảm_nhận chức_vụ chủ_nhiệm sân bóng_đá <LOC>Hoa_Lư</LOC> cho đến năm 1980 thì nghỉ hưu .
+1244	Quãng thời_gian sau đó với ông thật đẹp vì ông vẫn còn tiếp_tục niềm vui với trái bóng tròn khi cùng đội lão_tướng <LOC>TP. HCM</LOC> đi đá giao_hữu nhiều nơi .
+1245	Dù không có cuộc_sống quá khó_khăn như những cựu danh_thủ khác sau khi giải_nghệ , nhưng ông cũng không_thể nằm ngoài qui_luật bệnh_tật của tuổi già : căn_bệnh thấp_khớp đã “ quật ngã ” ông cách đây gần 10 năm .
+1246	Đến nhà ông tại lô D1 chung_cư 1A-1B <LOC>Nguyễn Đình Chiểu</LOC> ( <LOC>Q 1</LOC> ) , chúng_tôi đã hào_hứng nghe ông kể về chuyện ngày_xưa , về thời trai_trẻ của ông .
+1247	Ông kể say_sưa như chuyện chỉ mới xảy ra ngày hôm_qua , dù những ngón tay đã run_run khi giở lại những bức ảnh lịch_sử của gia_đình cho chúng_tôi xem .
+1248	Ông đã 70 tuổi .
+1249	Con_người tài_năng và đào_hoa đó giờ dù có hơi bị ảnh_hưởng của bệnh_tật , nhưng ông đang có một cuộc_sống thật hạnh_phúc với gia_đình nhỏ_bé của mình và tiệm tạp_hoá nhỏ của người vợ .
+1250	Trước trận đấu , sau khi cầm hoa của mình tặng khán_giả xong , ông bỗng được đồng_đội <PER>Ngô Xuân Quýnh</PER> gọi lại trao bó hoa và nói : “ <PER>Nghĩa</PER> .
+1251	<PER>Nghĩa</PER> , tặng hoa Bác ” .
+1252	Vốn là tổ_trưởng tổ <ORG>Đảng</ORG> trong đội , ông <PER>Quýnh</PER> sẽ là người tặng hoa Bác ; nhưng có_lẽ thấy <PER>Nghĩa</PER> là cầu_thủ trẻ xuất_sắc nhất lúc bấy_giờ , tặng hoa sẽ có ý_nghĩa hơn nên ông đã nhường cho đồng_đội .
+1253	Nhưng lần thứ ba gặp Bác vào năm 1965 , nhân_dịp đoàn <LOC>Quảng_Đông</LOC> qua biểu_diễn các môn thể_dục cho <LOC>VN</LOC> học_tập , còn để lại cho ông kỷ_niệm đáng nhớ hơn nữa .
+1254	Khi đó , ông đại_diện cho trường huấn_luyện ở tận <LOC>Nhổn</LOC> nên phải dậy từ sớm để về <LOC>Hà_Nội</LOC> cho kịp .
+1255	Không may là trời lạnh quá khiến chiếc Mobylette không_tài_nào nổ máy được , hì_hục sửa hoài không được , cuối_cùng phải đẩy mãi máy mới nổ .
+1256	Đến nơi thì mọi người chỉ còn chờ có mỗi mình ông , và chỉ còn mỗi chiếc ghế trống ngồi đối_diện với Bác <PER>Hồ</PER> .
+1257	<PER>Nghĩa</PER> ngồi vào đó và nhìn Bác ... cười suốt .
+1258	Ông tâm_sự : “ Mấy người lớn_tuổi gặp Bác cứ khóc , nhưng tôi không hiểu sao cứ gặp Bác là cảm_thấy sung_sướng nên cười suốt .
+1259	Nghĩ_lại , cứ thấy mỗi lần Bác đi cổ_vũ là cảm_thấy vinh_dự sao đó , chưa kể là y_như_rằng chúng_tôi đều giành chiến_thắng .
+1260	Nhưng không chỉ có Bác , chúng_tôi còn được sự quan_tâm của nhiều vị lãnh_đạo khác nữa .
+1261	Nhiều khi đang họp <ORG>Bộ Chính_trị</ORG> , đại_tướng <PER>Nguyễn Chí Thanh</PER> ( khi đó là chủ_nhiệm <ORG>Tổng_cục Chính_trị</ORG> của <ORG>QĐNDVN</ORG> ) đã đề_nghị Bác cho đi xem đội đá .
+1262	Thấy vinh_dự và hãnh_diện lắm ” .
+1263	Con_người đào_hoa
+1264	Cứ mỗi lần họp_mặt truyền_thống nhân ngày thành_lập đội bóng_đá <ORG>Thể_Công</ORG> , ông luôn bị mấy sếp ghẹo rằng : “ Thằng <PER>Nghĩa</PER> hồi xưa đào_hoa thiệt đó nghen , mấy cô <LOC>Hà_Nội</LOC> cứ theo_đuổi hoài ” .
+1265	Đó thật_sự không phải là lời_nói đùa .
+1266	Đẹp_trai , đá bóng giỏi nên ông được rất nhiều cô gái <LOC>Hà_thành</LOC> hâm_mộ và theo_đuổi trong những năm_tháng ở <LOC>Hà_Nội</LOC> .
+1267	Trong số các cô gái hâm_mộ đó , ông quen khá thân với nghệ_sĩ <PER>Trà Giang</PER> , khi đó đang học tại <ORG>Trường Sân_khấu - điện_ảnh Hà_Nội</ORG> .
+1268	<PER>Trà Giang</PER> là con_gái một người bạn thân của bố <PER>Bửu</PER> và cả hai ông bố đã dự_định sẽ cho hai người đến với nhau .
+1269	Nhưng khi bố <PER>Bửu</PER> dắt con_trai sang <ORG>Trường Sân_khấu - điện_ảnh</ORG> để làm_quen với con_gái của bạn thì mới té_ngửa khi cả hai đã quen nhau thân từ hồi nào .
+1270	Tuy_nhiên , vì nhiều lý_do , cả hai không đến được với nhau như người_lớn đã dự_định .
+1271	Hỏi vui ông rằng còn giữ tấm hình nào của cô <PER>Trà Giang</PER> không , ông tủm_tỉm cười đáp : “ Làm_gì mà còn , mấy cô khác xé hết rồi còn đâu ” .
+1272	Ông kể : “ Mấy cô thường hay đến chỗ tôi chơi và xem album , khi có tấm hình của đối_tượng cùng phái nào lạ là mấy cô xé ngay , không kịp để tôi phản_ứng .
+1273	Nhưng cũng chưa cực bằng việc tôi phải khó xử khi cùng một lúc mấy cô ra cả ga xe_lửa để tiễn tôi đi thi_đấu nước_ngoài .
+1274	Lúc đó , tôi phải ma_lanh nhờ mấy đồng_đội nói_chuyện giùm ( vì đều quen_biết chung với nhau ) và khi tàu chạy thì vẫy tay chung như đang chào chỉ một người để khỏi lộ .
+1275	Thời trai_trẻ ấy mà ” .
+1276	Không chỉ đào_hoa ở đất <LOC>Hà_thành</LOC> , ngày trở_về <LOC>Sài_Gòn</LOC> khi hoà_bình lập lại ông cũng được khá nhiều cô gái theo_đuổi và đến nhà chơi thường_xuyên .
+1277	Nhưng cuối_cùng trái_tim ông lại thuộc về cô <PER>Lê Thị Hồng</PER> - người bạn học chung từ nhỏ và đã đợi_chờ rất lâu từ khi ông tập_kết ra <LOC>Bắc</LOC> .
+1278	Đám_cưới của ông và cô bạn học được tổ_chức vào năm 1976 và cả hai có với nhau một người con_trai .
+1279	Có một câu_chuyện kỳ_lạ nhưng không huyễn_hoặc về một con_người bóng_đá .
+1280	Anh từ_giã sân_cỏ 18 năm về trước với băng đội_trưởng và chiếc cúp vô_địch quốc_gia cùng đội <ORG>Thể_Công</ORG> .
+1281	18 năm sau , anh lại là đội_trưởng của một đội bóng mang tên <ORG>Quân_Đội Nhân_Dân VN</ORG> trên đất <LOC>Đức</LOC> ...
+1282	Một ngày đầu tháng mười ở <LOC>Berlin</LOC> , những cầu_thủ từng một thời vang danh sân_cỏ trong nước gặp nhau trong một trận đấu ăm_ắp tiếng cười .
+1283	Đó là <PER>Đào Hoà Bình</PER> , cựu đội_trưởng đội <ORG>Quân_Khu Thủ_Đô</ORG> , thành_viên tuyển quốc_gia .
+1284	Là <PER>Đinh Văn Tuấn</PER> , người từng giữ cúp vô_địch quốc_gia năm 1987 .
+1285	Là <PER>Vũ Văn Phòng</PER> , tuyển_thủ <ORG>Phòng_Không Không_Quân</ORG> những năm 1976 , 1977 , từng cùng các đồng_đội <ORG>Thể_Công</ORG> đứng trên bục cao nhất của giải Hồng_Hà toàn <LOC>miền Bắc</LOC> .
+1286	Là <PER>Võ Như Tâm</PER> của <ORG>Quân_Khu 4</ORG> ( tiền_thân của <ORG>Sông_Lam Nghệ_An</ORG> ) ngày ấy .
+1287	Là <PER>Đỗ Văn Hậu</PER> một thời lẫy_lừng những năm 1982 ...
+1288	Những người của “ ngày_xưa ” giờ lưu_lạc khắp_nơi ở xứ lạ quê người , kiếm sống bằng đủ mọi nghề khác nhau , đã kéo nhau về , khoác chung màu áo đỏ của đội <ORG>Quân_Đội Nhân_Dân VN</ORG> .
+1289	Họ đến để thi_đấu cùng đội bóng của <MISC>người Việt</MISC> mang tên <ORG>International 1999</ORG> và tập_hợp những cầu_thủ nghiệp_dư trong cộng_đồng dưới màu áo <ORG>Thăng_Long</ORG> .
+1290	Một buổi giao_lưu bóng_đá chưa có tiền_lệ là quà tặng dành riêng cho một người bạn đặc_biệt của tất_cả mọi người : cầu_thủ <PER>Đỗ Văn Phúc</PER> , nhân ngày anh tròn 50 tuổi .
+1291	Câu_chuyện của một niềm đam_mê
+1292	Sinh năm 1955 trong một gia_đình giàu truyền_thống bóng_đá .
+1293	Cha anh , ông <PER>Đỗ Văn Lực</PER> , là chân_sút chủ_lực của đội <ORG>Bưu_Điện</ORG> và tuyển quốc_gia nhiều năm liền .
+1294	15 tuổi , <PER>Đỗ Văn Phúc</PER> đã trở_thành cầu_thủ đội <ORG>Thể_Công</ORG> với quân_hàm binh_nhì .
+1295	Sớm mồ_côi mẹ , cha lại suốt ngày Nam_chinh_Bắc_chiến cùng quả bóng , nên <PER>Phúc</PER> trở_thành trụ_cột của gia_đình , lo_toan cuộc_sống trong_ngoài của mấy anh_em .
+1296	Cái nghiệp_dĩ ấy có_lẽ theo anh đến tận giờ : vẫn cứ mãi lo_toan cho người khác ...
+1297	<PER>Phúc</PER> bảo anh là cầu_thủ cả trên sân_cỏ lẫn ngoài đời thực .
+1298	Quanh_quẩn chỉ trù_tính cho những đường chuyền , dắt bóng để có_thể ghi_bàn .
+1299	Cơ_hội làm_bàn là món quà mà tạo_hoá chỉ dành cho những ai sẵn_sàng và biết nắm giữ .
+1300	Và một đường bóng nhá lên vào năm 1979 , lúc <PER>Phúc</PER> cùng đồng_đội sang <LOC>Cộng_hoà dân_chủ Đức</LOC> tập_huấn bốn tháng .
+1301	Sự cách_biệt về trình_độ , phong_cách chơi lẫn sự chuyên_nghiệp của nước bạn làm anh say_mê .
+1302	Và một đường bóng táo_bạo nhá lên trong đầu .
+1303	Anh bắt_đầu chuẩn_bị cho ngày giã_từ sân_cỏ của mình , dẫu khi đó vẫn đang còn đứng trên đỉnh_cao phong_độ và danh_vọng ...
+1304	17 năm đuổi theo quả bóng , năm lần vào chung_kết giải quốc_gia , ba lần lên bục nhận chức vô_địch và cuối_cùng , khi tròn 33 tuổi , đội_trưởng đội <ORG>Thể_Công</ORG> đành chào khán_giả , rời sân .
+1305	Năm 1988 , <PER>Đỗ Văn Phúc</PER> khoác áo công_nhân sang <LOC>Đức</LOC> lao_động .
+1306	Cảm_giác lúc ấy , quả_thật , đến giờ vẫn còn nguyên_vẹn trong anh : “ Nó không phải là sự vất_vả của công_việc , mà chính là sự ám_ảnh của vinh_quanh ngày_trước .
+1307	Đột_nhiên khi bạn đang là người của công_chúng , lại bước sang một môi_trường hoàn_toàn khác , làm một công_việc hoàn_toàn khác và mọi thứ trở_nên chông_chênh hơn bao_giờ hết ... ” .
+1308	Nhưng đó là quyết_định của anh .
+1309	Vốn quen với những bất_trắc của cuộc_sống từ tấm_bé , anh <PER>Phúc</PER> không quá khó_khăn khi tìm được một việc_làm có đủ thời_gian cho phép mình theo_đuổi giấc mơ bóng_đá .
+1310	Từ năm 1990 , anh chuyển sang làm nhân_viên hướng_dẫn hành_khách của <ORG>Hãng hàng_không Lufthansa</ORG> tại <LOC>Frankfurt am Main</LOC> .
+1311	Tất_cả là do yêu_cầu của việc trở_thành huấn_luyện_viên chuyên_nghiệp : bạn phải có thâm_niên thi_đấu cho một đội bóng nào đó của <LOC>Đức</LOC> và khẳng_định được đẳng_cấp của mình .
+1312	Hai năm liền , ngoài giờ làm_việc là <PER>Phúc</PER> lại khoác áo cầu_thủ , quần_quật với quả bóng cùng những đồng_đội cao_lớn của mình trong đội bóng nghiệp_dư của <ORG>CLB Germany 92</ORG> .
+1313	Mệt_nhọc nhưng anh tin vào mình để tiếp_tục hành_trình làm_việc từ sáng đến chiều và tập bóng cho đến tối_mịt .
+1314	Ba năm , không quá dài nếu đem so với một đời người ...
+1315	Đủ niên_hạn , <PER>Phúc</PER> đề_nghị CLB cử đi học lớp huấn_luyện_viên chuyên_nghiệp hạng B của <ORG>Trung_tâm đào_tạo huấn_luyện_viên bóng_đá Grunberg</ORG> , <LOC>tiểu_bang Hessen</LOC> - trung_tâm của bóng_đá toàn nước <LOC>Đức</LOC> .
+1316	1.100 dmark ( khoảng 11 triệu đồng tiền Việt ) tiền chi_phí sinh_hoạt của khoá học đối_với một công_nhân bình_thường như <PER>Phúc</PER> không phải là số tiền nhỏ , nên anh lại phải tiếp_tục vừa học vừa làm trong suốt thời_gian đào_tạo này .
+1317	“ Đó là năm 1999 , tôi quay về <LOC>Berlin</LOC> và cùng một_số anh_em cầu_thủ quen_biết ngày_xưa lập một đội bóng lấy tên là <ORG>International 1999</ORG> .
+1318	Cái tên ấy là do thành_phần của đội , đủ mọi người từ đủ mọi quốc_gia trên thế_giới .
+1319	Nhưng đến giờ này , phần_nhiều là vì công_việc , chỉ còn mỗi anh_em <LOC>VN</LOC> tham_gia thôi .
+1320	Có_lẽ cuối năm nay là làm thủ_tục chuyển tên đội bóng rồi ... ” - anh <PER>Phúc</PER> nhớ lại .
+1321	Và đội bóng chính là nơi mà anh có_thể thực_hành hết những gì mình học được từ trường đào_tạo huấn_luyện_viên .
+1322	Vì_thế , dẫu cầu_thủ có là anh <PER>Tuấn</PER> quản_lý nhà_hàng , anh <PER>Nam</PER> làm chủ một doanh_nghiệp tư_nhân , anh <PER>Quang</PER> làm luật_sư hay anh <PER>Minh</PER> đang còn là sinh_viên thì đội vẫn cứ lên hạng đều_đặn .
+1323	Từ một đội bóng không tên không tuổi , giờ thì <ORG>International 1999</ORG> đã là đội hạng 5 ở <LOC>Đức</LOC> và hạng 1 <LOC>Berlin</LOC> .
+1324	Và trong khung xếp loại của bóng_đá không chuyên thì không còn hạng nào để mà lên nữa ...
+1325	Anh bảo : “ Đó là một niềm tự_hào .
+1326	Nhớ cái ngày mình vừa ra sân , <MISC>người Đức</MISC> nhìn những thân_hình thấp bé , cười mỉa : chúng_mày mà cũng biết đá bóng à ?
+1327	Đến giờ thì đội nghiệp_dư nào ở đây mà thắng được chúng_tôi là cả một niềm tự_hào đấy ... ” .
+1328	Một ngày đẹp trời nào đấy ...
+1329	Tôi nhìn anh , nhỏ_bé và có_vẻ gầy_gò trong gian phòng chứa đầy những huy_chương , bằng chứng_nhận của một thời oanh_liệt .
+1330	Căn nhà mà vợ_chồng anh cùng hai cô con_gái đang ở chỉ nhỏ bằng cái kẹo giữa thủ_đô <LOC>Berlin</LOC> quá rộng_lớn .
+1331	Anh cười : “ Tôi nghĩ mình là một người thành_đạt trong bóng_đá .
+1332	Còn trong cuộc_sống chỉ là một người bình_thường .
+1333	Nhưng có một điều có_thể tự_hào , đó là những tình_cảm mà mọi người đã dành cho tôi .
+1334	Ngày_xưa cũng như ngày_nay .
+1335	Tôi biết anh_em thương tôi nhiều ... ” .
+1336	Không phải anh nói với tôi lần đầu điều này , mà trước đấy , khi anh_em cầu_thủ mấy mươi năm của <PER>Phúc</PER> tặng anh chiếc cúp kỷ_niệm 50 năm làm người , anh đã nói điều ấy rồi .
+1337	Tôi không biết vợ_chồng anh ky_cóp bao_nhiêu năm và phải làm bao_nhiêu giờ một tuần trong cái nhà_hàng thường_thường bậc trung ấy mới đủ tiền để anh góp cùng những người bạn mở công_ty kinh_doanh thiết_bị thể_thao cho <LOC>VN</LOC> .
+1338	Tôi cũng không biết liệu những chuyến tàu ngược_xuôi trên nước <LOC>Đức</LOC> để tìm cho được một thiết_bị đúng chuẩn quốc_tế nhưng lại phù_hợp với thể_trạng <MISC>người Việt</MISC> , liệu có đem lại cho anh khoản lợi_nhuận khá hơn việc lắc chảo trong nhà_hàng hay không .
+1339	Nhưng có một điều , tôi biết , đó là cả hai anh_chị đang hạnh_phúc vì những gì mình có .
+1340	“ Bóng_đá <LOC>VN</LOC> đã cho tôi tất_cả .
+1341	Và tôi muốn ghi cho mình một bàn thắng thật_sự cho đội nhà ... ” .
+1342	Bàn thắng ấy , nói như cách của anh , có_thể đến vào “ một ngày đẹp trời nào đấy ” .
+1343	“ Một ngày đẹp trời nào đấy , tôi đột_nhiên trúng xổ_số vài chục triệu .
+1344	Thế_là sẽ xây hẳn một trung_tâm thể_thao giống như trong mơ mà tôi vẫn thấy ” .
+1345	“ Một ngày đẹp trời nào đấy , đội bóng lừng_danh nước <LOC>Đức</LOC> <ORG>Olympic Hertha</ORG> sẽ là anh_em của đội <ORG>Thể_Công</ORG> nhà mình .
+1346	Một mối lương_duyên mà tôi từng nhiều lần tìm cách kết_hợp chưa thành ... ” .
+1347	“ Một ngày đẹp trời nào đấy ... ” - anh mơ_màng và bỏ_lửng câu nói .
+1348	Chúng_tôi im_lặng và anh đột_ngột lên_tiếng : “ 50 tuổi , tức_là vẫn còn thời_gian cho mình chờ một ngày đẹp trời nào đấy , phải không ? ” .
+1349	Và anh hẹn cuối năm về nước sẽ giới_thiệu một_cách cụ_thể hơn kế_hoạch thành_lập trung_tâm huấn_luyện bóng_đá của mình .
+1350	Bất_giác tôi phát_hiện anh không mơ , mà một đường bóng đẹp tuyệt_diệu của vũ_điệu sân_cỏ đã được khởi_động và đã có người đồng_ý nhận đường chuyền .
+1351	Không nài_ép , và tôi quyết_định sẽ chờ một ngày để được nhìn thấy bàn_thắng_vàng ấy của anh .
+1352	Trời gần về sáng .
+1353	Anh bảo : “ Thôi .
+1354	Còn phải viết cho xong mấy bài cho <ORG>báo Bóng_Đá</ORG> ” .
+1355	Chưa đến một ngày đẹp trời nào đấy , anh đang cố gửi những tâm_huyết của mình vào trang giấy , như một_chút hơi ấm để thắp tiếp ngọn lửa khát_khao bóng_đá của hàng triệu trái_tim Việt .
+1356	Và tôi biết thêm một điều rằng bài báo của mình lại vẫn dang_dở .
+1357	Sẽ là tôi hoặc ai đó cần viết tiếp chương cuối của bài tường_thuật trận bóng của cầu_thủ <PER>Đỗ Văn Phúc</PER> khi anh ghi được bàn thắng của cuộc_đời mình .
+1358	Tháng 8-1966 , sau 1 giờ 30 phút bay với vô_số phen bị “ quăng lên , quật xuống ” bởi loại máy_bay cổ_lỗ bốn cánh_quạt , đội_tuyển <LOC>miền Nam</LOC> có_mặt ở <LOC>Malaysia</LOC> .
+1359	Bản_doanh của họ không phải khách_sạn mà là tầng lầu của một cư_xá dành cho học_sinh với các phòng chỉ được trang_bị quạt_máy .
+1360	Trước đó họ đã chuẩn_bị cho giải thế_nào ?
+1361	Bài_tính Merdeka
+1362	Nhà vô_địch trẻ nhất - trung_vệ 19 tuổi <PER>Nguyễn Văn Mộng</PER> kể : “ Hồi đó đội_tuyển tập_trung gọn lắm .
+1363	Do cầu_thủ phần_lớn chỉ chơi loanh_quanh cho các đội ở <LOC>Sài_Gòn</LOC> nên anh_em rành_rẽ lối đá của nhau lắm .
+1364	Trước giải , ráp với nhau chừng hai , ba tuần , cao nhất một tháng là đá ngon_lành .
+1365	Chuẩn_bị dự Merdeka 1966 , 17 cầu_thủ được gọi tập_trung cho đội_tuyển .
+1366	Trước khi đi dự Merdeka , <ORG>Hãng Phi_Mã</ORG> cho đội_tuyển 20 bông ( giống phiếu khuyến_mãi bây_giờ - NV ) mua xe <ORG>Vespa</ORG> với giá rẻ ưu_đãi so với thị_trường .
+1367	Thấy vậy , mấy hãng bán quạt_máy , đồ điện ... cũng theo gương <ORG>Phi_Mã</ORG> tặng anh_em bông mua hàng làm_quà cho gia_đình ” .
+1368	Hồi ấy , giải Merdeka ( có người còn gọi là Cúp Độc_lập hay Cúp Quốc_khánh <LOC>Malaysia</LOC> ) nặng_ký hơn nhiều so với SEAP Games ( nay là SEA Games ) bởi nó giống như một giải <LOC>châu Á</LOC> thu nhỏ .
+1369	Merdeka 1966 có 12 đội tham_dự , trong đó có các đội mạnh như <LOC>Hàn_Quốc</LOC> , <LOC>Nhật_Bản</LOC> , <LOC>Ấn_Độ</LOC> , <LOC>Đài_Loan</LOC> , <LOC>Hong_Kong</LOC> ( đội_tuyển trước đó vài năm đã có một thời lừng_lẫy ở <LOC>châu Á</LOC> với “ túc_cầu đại_vương ” <PER>Lý Huệ Đường</PER> ) ...
+1370	Thể_thức thi_đấu của Merdeka 1966 cũng thật lạ_lùng .
+1371	Sau khi bắt_thăm phân cặp , các đội sẽ thi_đấu với nhau và sau đó các đội được chia thành hai bảng theo nguyên_tắc : thắng theo thắng , thua theo thua .
+1372	Hai đội đầu_bảng sẽ vào tranh chung_kết .
+1373	Với thể_thức này , theo tính_toán của ban huấn_luyện , Tuyển <LOC>miền Nam</LOC> đã chủ_động thua chủ nhà <LOC>Malaysia</LOC> với tỉ_số 2 - 5 ở trận đầu_tiên để được xếp vào bảng các đội thua .
+1374	Tính_toán này theo trung_vệ <PER>Nguyễn Văn Mộng</PER> và tiền_vệ <PER>Nguyễn Ngọc Thanh</PER> ... là hợp_lý bởi “ không mất nhiều sức_lực trước các đối_thủ mạnh và tìm được bốn trận thắng trong năm trận ở vòng bảng ( thua một trận duy_nhất trước <LOC>Ấn_Độ</LOC> với tỉ_số 0 - 1 ) .
+1375	Do hơn <LOC>Ấn_Độ</LOC> về hiệu_số bàn thắng_bại nên Tuyển <LOC>miền Nam</LOC> lọt vào chung_kết với <LOC>Miến_Điện</LOC> ( nay là <LOC>Myanmar</LOC> ) .
+1376	Với các tuyển_thủ <LOC>miền Nam</LOC> thập_niên 1960 : “ Ngán nhất là gặp <LOC>Miến_Điện</LOC> ! ” .
+1377	Tuyển <LOC>Miến_Điện</LOC> trong mắt họ ngày ấy là đội bóng có kỹ_thuật , thể_lực và rất giàu ý_chí .
+1378	Theo nhận_định khách_quan của nhiều người thì “ trình_độ của <LOC>Miến_Điện</LOC> ngày ấy 10 , chúng_tôi giỏi lắm chỉ được 8 ” .
+1379	Kém thế hơn , Tuyển <LOC>miền Nam</LOC> còn gặp bất_lợi khi mất <PER>Phạm Văn Lắm</PER> - một trung_vệ cự_phách ở hàng phòng_ngự - vì bị thẻ_đỏ do ẩu_đả trong trận thua <LOC>Ấn_Độ</LOC> .
+1380	Những quân bài chủ_lực
+1381	“ Đội_hình ngày ấy có tuổi bình_quân 24 - 25 và chiều cao trung_bình của hàng phòng_ngự tròm_trèm 1,70 m .
+1382	Đây là một yếu_tố quan_trọng để có_thể đối_đầu với lối tấn_công bão_táp của <LOC>Miến_Điện</LOC> - ông <PER>Mộng</PER> kể - Chúng_tôi có một trụ đồng làm chỗ dựa là trung_vệ <PER>Tam Lang</PER> .
+1383	Ngày ấy anh nổi_danh với tuyệt_kỹ phá bóng từ phía sau mang tên “ bọ_cạp nước ” ( thời đó <MISC>người Nhật</MISC> đã quay_phim ngón độc này của anh để tập_luyện ) .
+1384	Biệt_danh này bắt_nguồn từ chỗ : những cú ra đòn của con bọ_cạp thường rất chính_xác và rất ... độc .
+1385	Vì_vậy anh_em mới dùng hình_ảnh con bọ_cạp để nói về cú bay người “ cạp ” bóng từ phía sau của ảnh .
+1386	Phải nói đây là tuyệt nghệ bởi bay người phá bóng phía sau rất dễ bị phạt lẫn nhận thẻ .
+1387	Nhưng với anh <PER>Tam Lang</PER> , dù chạy sau đối_thủ 3 - 4 m ảnh vẫn thực_hiện những cú bay người chuồi phá bóng chính_xác trong chân đối_phương .
+1388	Không biết bao_nhiêu lần ảnh đã cứu thua cho đội bằng miếng “ bọ_cạp ” này .
+1389	Nhiều tiền_đạo trong và ngoài nước thời đó cũng rất ngán miếng “ cạp ” này của ảnh .
+1390	Có ảnh trong hàng phòng_ngự , chúng_tôi rất vững_lòng ” .
+1391	Một quái_kiệt khác là tiền_vệ <PER>Đỗ Thới Vinh</PER> ( <PER>Vinh</PER> “ đầu sói ” ) .
+1392	Kỹ_thuật điêu_luyện , lối chơi thông_minh của <PER>Vinh</PER> “ sói ” đã làm điên_đảo hầu_hết những đối_thủ từ <LOC>Á</LOC> đến <LOC>Âu</LOC> mà Tuyển <LOC>miền Nam</LOC> đã gặp thời ấy như <LOC>Hàn_Quốc</LOC> , <LOC>Hong_Kong</LOC> , <LOC>Nhật</LOC> , các đội <ORG>Djugaden</ORG> , <ORG>Helsinborg</ORG> ( <LOC>Thụy_Điển</LOC> ) , <ORG>Lask</ORG> ( <LOC>Áo</LOC> ) ...
+1393	<PER>Vinh</PER> “ sói ” còn có cách lấy_lòng khán_giả rất điệu_nghệ .
+1394	Tiền_vệ <PER>Nguyễn Ngọc Thanh</PER> , người cùng <PER>Vinh</PER> “ sói ” trấn_giữ hàng tiền_vệ trong cả hai lần đoạt chức vô_địch ở SEAP_Games 1959 và Merdeka 1966 , nhớ lại : “ Trận gặp <LOC>Malaysia</LOC> , <PER>Vinh</PER> bị một cầu_thủ <LOC>Malaysia</LOC> chơi_xấu lộn mấy vòng trên sân .
+1395	Vừa đứng dậy , <PER>Vinh</PER> lao ngay tới tay cầu_thủ ấy .
+1396	Nói thiệt lúc đó tụi tui sợ xanh mặt vì nghĩ <PER>Vinh</PER> sẽ đánh nhau với tay này .
+1397	Nào đâu , anh lại bắt_tay với cầu_thủ này .
+1398	Quá bất_ngờ , khán_giả <LOC>Malaysia</LOC> vỗ_tay rần_rần ...
+1399	Cũng nhờ điều này mà khán_giả <LOC>Malaysia</LOC> ủng_hộ tụi tui rất nhiều trong trận chung_kết ” .
+1400	Đội_hình tham_dự Merdeka 1966
+1401	Thủ_môn : <PER>Châu</PER> , <PER>Chinh</PER> .
+1402	Hậu_vệ : <PER>Tam Lang</PER> , <PER>Lắm</PER> , <PER>Có</PER> , <PER>Mộng</PER> , <PER>Ngôn</PER> 2 , <PER>Hiển</PER> .
+1403	Tiền_vệ : <PER>Vinh</PER> “ đầu sói ” , <PER>Thanh</PER> , <PER>Hội</PER> .
+1404	Tiền_đạo : <PER>Chánh</PER> , <PER>Đức</PER> , <PER>Phụng</PER> , <PER>Chiêu</PER> ( trung_phong ) , <PER>Xê</PER> , <PER>Ngôn</PER> 1 .
+1405	Đội_hình trận chung_kết
+1406	Thủ_môn : <PER>Châu</PER> .
+1407	Hậu_vệ : <PER>Hiển</PER> , <PER>Có</PER> , <PER>Tam Lang</PER> , <PER>Ngôn</PER> 2 .
+1408	Tiền_vệ : <PER>Thanh</PER> , <PER>Vinh</PER> .
+1409	Tiền_đạo : <PER>Chánh</PER> , <PER>Chiêu</PER> , <PER>Ngôn</PER> 1 , <PER>Phụng</PER> .
+1410	Bàn thắng kỳ_lạ
+1411	Tuyển <LOC>miền Nam</LOC> vào trận chung_kết với đội_hình 1-4-2-4 .
+1412	Thay trung_vệ <PER>Lắm</PER> là lão_tướng 36 tuổi <PER>Huỳnh Văn Có</PER> - cầu_thủ lớn tuổi nhất giải .
+1413	Ngồi ngoài sân trong vai cầu_thủ dự_bị , ông <PER>Mộng</PER> tường_thuật lại trận đấu : Hiệp một , tuy thế_trận giằng_co nhưng <LOC>Miến_Điện</LOC> vẫn trên chân tuyển <LOC>miền Nam</LOC> .
+1414	Tuy kém về thế_trận nhưng may_mắn đã thuộc về chúng_tôi khi có đến ba cú sút của <LOC>Miến_Điện</LOC> tìm đến cột_dọc hoặc xà_ngang .
+1415	Hiệp 2 , khoảng phút 61 , 62 gì đó , <PER>Vinh</PER> “ đầu sói ” chuyền bóng cho trung_phong <PER>Chiêu</PER> .

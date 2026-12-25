@@ -1,0 +1,236 @@
+1416	Đảo người qua một cầu_thủ <LOC>Miến_Điện</LOC> , <PER>Chiêu</PER> bất_ngờ tung cú sút từ cự_li khoảng 25 m .
+1417	Cả đời tôi chưa thấy cú sút thành bàn nào kỳ_lạ đến như thế .
+1418	Nó giống như một cú đánh bida ba băng vậy .
+1419	Cột_dọc thứ nhất bật quả bóng đi một đường ngang thẳng_băng sang cột_dọc thứ hai rồi bật luôn vào lưới trong sự ngơ_ngác của thủ_môn đội <LOC>Miến_Điện</LOC> .
+1420	( Bình_luận về bàn thắng này , trung_phong <PER>Hà Tam</PER> ( tự <PER>Há</PER> ) , người đã cùng tuyển <LOC>miền Nam</LOC> đoạt chức vô_địch SEAP Games 1959 ( SEA Games lần 1 ) tổ_chức ở <LOC>Thái_Lan</LOC> nói : “ Sự kỳ_lạ này xuất_phát từ việc trụ thành thời đó vuông chứ không tròn như bây_giờ .
+1421	Có_lẽ yếu_tố này đã tạo nên đường đi quái_dị của quả bóng - NV )
+1422	Dẫn 1 - 0 .
+1423	Ban huấn_luyện ra_lệnh chuyển đội_hình thành 1-4-3-2-1 để tăng_cường phòng_ngự ở khu_vực giữa sân .
+1424	Ngồi ngoài sân , chúng_tôi bắt_đầu cảm_nhận được một điều : những đồng_đội trên sân đang sắp_sửa chịu_đựng những cơn cuồng_phong <LOC>Miến_Điện</LOC> .
+1425	Thật vậy !
+1426	Nửa sân là tình_trạng của chúng_tôi trong gần 30 phút cuối .
+1427	Có lúc chúng_tôi tưởng_chừng như bị cuốn trôi trước những đợt tấn_công liên_tục của đội <LOC>Miến_Điện</LOC> .
+1428	Trên sân , anh <PER>Tam Lang</PER> khản giọng vì điều_động đồng_đội di_chuyển bịt các lỗ_hổng trong đội_hình .
+1429	Sự lăn_xả cùng một ngày may_mắn với sự trợ_giúp của trụ thành đã giúp những đồng_đội của chúng_tôi trên sân chặn lại bàn thắng của đối_phương .
+1430	Bị ép nhưng thi_thoảng đội vẫn mở được những đợt phản_công nguy_hiểm .
+1431	Nếu tôi nhớ không lầm <PER>Ngôn 1</PER> cũng vài lần bắn bóng bật cột_dọc của <LOC>Miến_Điện</LOC> , và phút 82 <PER>Ngôn 1</PER> trong một đợt phản_công đã đưa bóng vào lưới <LOC>Miến_Điện</LOC> .
+1432	Ngồi ngoài sân , chúng_tôi sướng điên người nhưng niềm vui chợt tắt_ngấm khi trọng_tài không công_nhận bàn thắng vì cho rằng <PER>Ngôn 1</PER> đã việt_vị .
+1433	Thế_là lại tiếp_tục cắn_răng chống_chọi với những đợt vây_hãm mới .
+1434	Tiếp_sức cho mấy anh trong sân , ngoài sân , tôi cứ hét vào : còn 3 phút , 2 phút ... rồi 1 phút .
+1435	Tiếng còi hết giờ vang lên , nhiều đồng_đội của tôi gần như đứng không vững vì kiệt_sức trong lúc những tiếng hô <LOC>Việt_Nam</LOC> , <LOC>Việt_Nam</LOC> ... của khán_giả <LOC>Malaysia</LOC> vang_dội khắp khán_đài .
+1436	23 giờ đêm hôm đó , tin đoạt cúp vô_địch Merdeka được <ORG>Đài_phát_thanh Sài_Gòn</ORG> loan đi trong cảnh <LOC>Sài_Gòn</LOC> chìm trong giấc_ngủ .
+1437	HLV của tuyển <LOC>miền Nam</LOC> ở giải Merdeka 1966 là ai ?
+1438	Đó chính là HLV <MISC>người Đức</MISC> <PER>Karl Heinz Weigang</PER> - người đã đưa đội_tuyển <LOC>VN</LOC> đến chiếc huy_chương bạc SEA Games 18 và huy_chương đồng Tiger Cup 1996 khi trở_lại với bóng_đá <LOC>VN</LOC> lần thứ hai năm 1995 .
+1439	( Thật thú_vị bởi HLV <PER>Weigang</PER> cũng là người mà cố nhà_báo thể_thao <PER>Tường Vy</PER> đã có lời bình sau Tiger Cup 1996 : “ Đây là một con_người chứa trong mình một kho chuyện của bóng_đá <LOC>VN</LOC> ” ) .
+1440	Và đây là “ kho chuyện ” của ông <PER>Weigang</PER> , 39 năm về trước .
+1441	Người thổi hồn cho đội_tuyển
+1442	Năm 1964 , ông <PER>Weigang</PER> đến <LOC>Sài_Gòn</LOC> trong vai một ông giáo dạy nghề ở <ORG>Trường kỹ_thuật Cao_Thắng</ORG> .
+1443	Ông giáo này mê bóng_đá một_cách kỳ_lạ .
+1444	Sau những giờ dạy , ông <PER>Weigang</PER> lại lang_thang đến các sân bóng ở <LOC>Sài_Gòn</LOC> để xem và tìm_kiếm những tài_năng .
+1445	Cũng năm 1964 này , ông được bổ_nhiệm làm HLV dẫn_dắt đội_tuyển thiếu_niên đến năm 1965 .
+1446	Năm 1966 , chuẩn_bị cho Merdeka 1966 , ý_kiến đưa ông <PER>Weigang</PER> làm HLV trưởng đội_tuyển <LOC>miền Nam</LOC> được đưa ra .
+1447	Ban_đầu trong nội_bộ <ORG>Tổng_cuộc Túc_cầu</ORG> cũng có nhiều ý_kiến phản_đối , nhưng sau đó tổng_cuộc đã thuyết_phục được mọi người với lý_do : HLV <PER>Weigang</PER> sẽ dẫn_dắt đội_tuyển ... miễn_phí .
+1448	Đây là một canh_bạc thật_sự , bởi lúc ấy ông <PER>Weigang</PER> chưa có bằng HLV bóng_đá .
+1449	Đây cũng là quyết_định dẫn đến ngã rẽ của cuộc_đời ông <PER>Weigang</PER> bởi sau chiếc cúp vô_địch Merdeka , ông đã giã_từ công_việc của một thầy_giáo dạy nghề để dấn_thân vào bóng_đá nhà_nghề với tấm bằng HLV nhà_nghề của <ORG>FIFA</ORG> mà ông đạt được sau khi chia_tay tuyển <LOC>miền Nam</LOC> năm 1968 .
+1450	Trung_vệ <PER>Nguyễn Văn Mộng</PER> kể : “ Một ông HLV chỉ hơn những cựu_binh trong đội 5 - 7 tuổi , lại không có bằng_cấp , không nói ra nhưng nhiều anh_em ngấm_ngầm tỏ ý không phục .
+1451	7 g 30 tập , anh_em tuy có_mặt đầy_đủ nhưng cứ đủng_đỉnh thay đồ .
+1452	Ông <PER>Weigang</PER> lập_tức tiến về phía chúng_tôi và gí sát đồng_hồ vào mặt từng người : “ Tôi nói các anh 7 g 30 là bắt_đầu vào buổi tập chứ không phải đến giờ này mới bắt_đầu thay đồ , hôm_nay nghỉ tập ! ” .
+1453	Tự_ái vì bị nói nặng , sau đó không ai bảo ai , kỷ_luật cứ răm_rắp .
+1454	<PER>Weigang</PER> dẫn chúng_tôi 1 - 0 .
+1455	Chỉ qua mấy buổi tập , ông <PER>Weigang</PER> đã chấm anh <PER>Tam Lang</PER> làm thủ_quân của đội .
+1456	Cái gốc nhà_giáo đã giúp ông có những tuyệt_chiêu tâm_lý để biến 17 cầu_thủ chúng_tôi thành một khối thống_nhất .
+1457	Thời nào cũng vậy , đội_tuyển của quốc_gia nào cũng vậy , chuyện phe_nhóm hay xích_mích giữa các cá_nhân với nhau là không_thể tránh khỏi .
+1458	Chỉ một thời_gian ngắn , qua những buổi tập , ông <PER>Weigang</PER> đã phát_hiện những nhóm và những cầu_thủ có “ vấn_đề ” với nhau qua những đường chuyền “ chết người ” hay không chuyền bóng để “ xách xe không chạy chơi ” .
+1459	Bài_thuốc ông đưa ra là trò_chơi kéo_co và phân những cầu_thủ “ tay_lái nghịch ” ở cùng một phe .
+1460	Muốn thắng thì phải cùng nhau hợp sức , dăm_ba lần cùng nhau “ chiến_đấu ” hiềm_khích tự_nhiên tiêu_tan .
+1461	Một cái giỏi nữa của ông <PER>Weigang</PER> lúc ấy là chính_sách sử_dụng xoay vòng cầu_thủ .
+1462	17 người của đội luôn được ông ấy sử_dụng trong các trận đấu .
+1463	Ông ấy bảo : “ Bao_giờ các anh cũng đá tốt nhất trong 70% thời_gian của trận đấu .
+1464	Vậy_thì không có lý_do gì tôi phải để một người đá liên_tục trong các trận đấu ” .
+1465	Quan_điểm ấy giúp chúng_tôi giữ được thể_lực , sự tinh_anh cùng sự nỗ_lực cao nhất trong mỗi trận đấu .
+1466	Còn về phía ông <PER>Weigang</PER> , ông_ta luôn có những cầu_thủ dự_bị tốt ” .
+1467	Tiền_vệ <PER>Nguyễn Ngọc Thanh</PER> cũng kể : “ Ông <PER>Weigang</PER> hơn tôi chừng vài_ba tuổi thôi .
+1468	Ổng lanh lắm !
+1469	Mấy động_tác thị_phạm khó , làm không được , ông bắt tôi với <PER>Tam Lang</PER> thực_hiện để khỏi bị quê trước anh_em .
+1470	Nhưng cái hay của ông <PER>Weigang</PER> này là sống hết_mình và hết_lòng chiều_chuộng anh_em cầu_thủ .
+1471	Mà cái tình với anh_em của <PER>Weigang</PER> còn kéo mãi đến mấy chục năm sau
+1472	Cái nhà tôi đang ở nè ( trên <LOC>đường Thích Quảng Đức</LOC> , <LOC>Q. Phú_Nhuận</LOC> , <LOC>TP. HCM</LOC> - NV ) , ổng cho mượn tiền mua lúc ổng sang đây làm HLV đội_tuyển <LOC>VN</LOC> năm 1995 .
+1473	Mấy chục năm xa_cách mà ổng còn đối với tôi như_thế , huống_hồ là hồi xưa ... ” .
+1474	Chúng_tôi tìm đến ông <PER>Trần Văn Ba</PER> , là người từng làm_việc ở văn_phòng “ <ORG>Tổng_cuộc Túc_cầu</ORG> ” trước năm 1975 .
+1475	Ông <PER>Ba</PER> nói : “ Ôi chiến_tranh loạn_lạc , tôi cũng không biết số_phận chiếc cúp đi về đâu .
+1476	Nhưng những gì còn trong văn_phòng tổng_cuộc thì tôi bàn_giao lại hết cho cán_bộ tiếp_quản ” .
+1477	Cán_bộ tiếp_quản các cơ_sở thể_thao lúc ấy là ai ?
+1478	Đó chính là các ông <PER>Lê Bửu</PER> , <PER>Nguyễn Thanh Toàn</PER> , <PER>Năm Xá</PER> ...
+1479	Ông <PER>Bửu</PER> cho biết : “ Chắc là mất cả rồi .
+1480	Nên nhớ vài tháng trước ngày thống_nhất , <LOC>sân Cộng_Hoà</LOC> là nơi quân_đội chế_độ cũ trưng_dụng .
+1481	Rồi sau ngày thống_nhất , nơi này cũng là do bộ_đội ta tiếp_quản đầu_tiên , mãi đến tháng 7-1975 chúng_tôi mới vào <LOC>TP. HCM</LOC> và làm thủ_tục tiếp_nhận .
+1482	Chính tôi là người đề_xuất đặt tên sân này là <LOC>Thống_Nhất</LOC> như hiện_nay .
+1483	Trong khoảng thời_gian quân_đội hai bên sử_dụng đó , các kỷ_vật thể_thao chắc chẳng còn gì .
+1484	Khi tôi vào mang_tiếng là bàn_giao chứ chẳng có gì cả ” .
+1485	Liệu_pháp tâm_lý mang tên <PER>Weigang</PER>
+1486	“ Biết cái “ dớp ” nhiều lần thua trận trước <LOC>Miến_Điện</LOC> nên đêm trước trận chung_kết , ông <PER>Weigang</PER> không đả_động gì đến trận đấu .
+1487	Sáng hôm sau , ông rủ cả đội đi dạo loanh_quanh nơi ở .
+1488	Không có chuyện banh , bóng hay chung_kết gì cả ...
+1489	Buổi đi dạo đó chỉ có những trận cười đã_đời từ những câu_chuyện tếu giữa thầy trò với nhau .
+1490	Nhờ có một cái đầu rỗng từ buổi đi dạo này , chúng_tôi có một giấc_ngủ thật ngon_lành cùng một tâm_trạng sảng_khoái trước trận chung_kết ” - ông <PER>Mộng</PER> hào_hứng kể về những phút_giây cuối_cùng trước khi bước vào trận đấu .
+1491	17 g chiều cả đội lên xe ra sân ( cách nơi ở khoảng 30 phút xe chạy ) .
+1492	Tiếng cười vẫn rộn_rã dù mọi người đang chuẩn_bị bước vào trận đấu cực_kỳ khó_khăn với đối_thủ xương_xẩu là <LOC>Miến_Điện</LOC> .
+1493	“ 18 g cả đội bắt_đầu khởi_động .
+1494	Vẫn chưa thấy gương_mặt ai lo_lắng .
+1495	Đó là một điềm lành mà ông <PER>Weigang</PER> đã đem lại cho chúng_tôi trước trận chung_kết ” - ông <PER>Mộng</PER> kể .
+1496	Ông <PER>Weigang</PER> cùng những học_trò của mình đã có một chiến_thắng thật đẹp trên đất <LOC>Malaysia</LOC> , nhưng chiếc cúp vô_địch có được trong trận kịch_chiến ở <LOC>Kuala_Lumpur</LOC> 39 năm về trước vẫn là nỗi đau cho những chủ_nhân của nó mỗi khi được ai đó hỏi đến ...
+1497	Chiếc cúp vô_địch Merdeka 1966 đang ở đâu ?
+1498	Trong một tấm ảnh mà trung_vệ <PER>Phạm Văn Lắm</PER> còn lưu_giữ , chiếc cúp vô_địch Merdeka 1966 có hình một cầu_thủ đang co chân sút bóng rất đẹp .
+1499	Ông <PER>Lắm</PER> cho biết chiếc cúp có đế bằng gỗ và nặng khoảng 5 kg .
+1500	Sau khi đội trở_về <LOC>Sài_Gòn</LOC> , chiếc cúp được đặt ở trụ_sở <ORG>Tổng_cuộc Túc_cầu</ORG> trong <LOC>sân_vận_động Cộng_Hoà</LOC> ( nay là <LOC>sân Thống_Nhất</LOC> ) .
+1501	Theo thủ_quân <PER>Tam Lang</PER> và các cựu tuyển_thủ , chiếc cúp có_lẽ đã bị thất_lạc trong những ngày <LOC>Sài_Gòn</LOC> giải_phóng .
+1502	Còn theo ông <PER>Mộng</PER> , lần cuối_cùng ông nhìn thấy chiếc cúp này là vào khoảng năm 1976 .
+1503	Ông kể một lần đi qua ngã tư <LOC>Phú_Nhuận</LOC> ( ông <PER>Mộng</PER> vẫn không nhớ được chính_xác ở con đường nào - NV ) , ông tình_cờ bắt_gặp chiếc cúp lăn_lóc trong một hàng lạc_xoong ở lề_đường .
+1504	“ Tôi dừng xe hỏi mua .
+1505	Người bán ra giá 500 đồng .
+1506	Một số tiền quá lớn với tôi hồi ấy ...
+1507	Và thế_là đành đau_lòng chia_tay chiếc cúp mà cả đội đã nỗ_lực hết_mình mới giành được .
+1508	Chiếc cúp đã tuyệt_tích từ đó !
+1509	Nhưng tôi tin nó vẫn còn được một người nào đó lưu_giữ , bởi với số tiền lớn như đã nói ở trên , người nào mua nó từ hàng lạc_xoong trên vệ đường ngày ấy chắc_chắn phải có tình_yêu sâu_nặng với bóng_đá ... ” .
+1510	Mịt_mờ về số_phận của chiếc cúp nhưng những lão cầu_thủ vẫn hi_vọng : khi hình_ảnh của chiến_thắng Merdeka 1966 được tái_hiện trên <ORG>Tuổi_Trẻ</ORG> , biết_đâu chủ_nhân đang lưu_giữ nó sẽ giúp nó trở_về với bóng_đá <LOC>VN</LOC> ...
+1511	Hi_vọng là thế !
+1512	Trong quá_trình đi tìm lại những chứng_nhân , những tài_liệu của sự_kiện các tay_vợt <LOC>VN</LOC> làm rúng_động bóng_bàn thế_giới ở thập_niên 1950 , nhiều lần tôi nghe nhắc và đọc thấy cái tên “ <PER>Như Mai</PER> ” .
+1513	Các ông <PER>Lê Văn Tiết</PER> , <PER>Trần Cảnh Đến</PER> cũng bảo : “ Cậu mà tìm được chị <PER>Như Mai</PER> để viết thì hay lắm .
+1514	Đó là một người phụ_nữ độc_đáo , xưa_nay hiếm có ” ...
+1515	Hữu duyên ...
+1516	Trong lúc loay_hoay chưa biết tìm cô <PER>Mai</PER> ở đâu thì tôi nhận được lá thư cô gửi đến <ORG>Tuổi_Trẻ</ORG> ngày 5-11 .
+1517	Trong thư cô viết : “ Cả đại_gia_đình tôi đều là độc_giả <ORG>báo Tuổi_Trẻ</ORG> .
+1518	Khi đọc những bài báo “ Đấu_trường vinh_quang - Ngày ấy & bây_giờ ” , tôi đã không cầm được nước_mắt .
+1519	Một thời vàng_son của bóng_bàn <LOC>VN</LOC> , dù cách đây nửa thế_kỷ , nhưng đã được dựng lại một_cách rất trung_thực , chính_xác .
+1520	<ORG>Tuổi_Trẻ</ORG> đã có một loạt bài rất ý_nghĩa , cho thấy lớp trẻ hôm_nay rất nghĩa_tình , biết được cái qui_luật trong trời_đất , đó là có gốc mới có ngọn , có xưa mới có nay ...
+1521	Các bài báo sẽ là kỷ_vật cho những ngày cuối của cuộc_đời tôi và mãi_mãi đến ngày nào tôi mãn số nhân kiếp ... ” .
+1522	Mừng hơn bắt được vàng , ngay_lập_tức tôi liên_lạc với cô theo số điện_thoại trong thư và được một cái hẹn vào chiều 7-11 .
+1523	Bà cười nói rổn_rảng , đưa tay lên gồng cho thấy cơ_bắp vẫn còn và bảo : “ Đây là chứng_tích của một nữ thể_thao gia , chứ không cậu lại không tin ” .
+1524	Ngồi với bà trọn một buổi chiều , những câu_chuyện thật thú_vị của thể_thao mà bà là nhân_vật chính đã như thác_lũ ào về theo dòng sông ký_ức .
+1525	Sang_sảng kể đến
+1526	Bà tên thật là <PER>Trần Thị Mai</PER> , sinh năm 1929 tại <LOC>Đà_Nẵng</LOC> , là kết_quả mối tình của một chàng trai dân <LOC>Nha_Trang</LOC> theo Tây_học là ông <PER>Trần Đình Quế</PER> với một cô gái gốc <LOC>Sài_Gòn</LOC> là bà <PER>Lê Thị Tuyết Ngọc</PER> .
+1527	Cả hai theo gia_đình đến sinh_sống tại <LOC>Đà_Nẵng</LOC> , nên duyên chồng vợ và sinh ra <PER>Mai</PER> .
+1528	Năm <PER>Mai</PER> 5 tuổi , được cha xin vào học tại một trường mẫu_giáo của <LOC>Pháp</LOC> .
+1529	Tự_ái vì lời từ_chối của trường khi bảo rằng trẻ <LOC>VN</LOC> phải 7 tuổi mới theo học được với trẻ <LOC>Pháp</LOC> 5 tuổi , người cha đã về làm giấy khai_sinh tăng thêm cho con hai tuổi để quyết chứng_minh trẻ <LOC>Việt</LOC> chẳng thua trẻ <LOC>Pháp</LOC> .
+1530	Năm 7 tuổi , <PER>Mai</PER> được ví như “ thần_đồng ” khi học giỏi và đặc_biệt múa hát rất hay .
+1531	Cô bé đã từng được triệu vào cung để múa_hát chúc_mừng <PER>Nam Phương</PER> hoàng_hậu và được ban thưởng một đồng_tiền <PER>Khải Định</PER> .
+1532	Càng lớn , <PER>Mai</PER> càng táo_tợn như một cậu con_trai .
+1533	Năm 12 tuổi , cô bé đã dám nhảy xuống <LOC>sông Hàn</LOC> bơi_lội .
+1534	Năm 14 tuổi , <PER>Mai</PER> là cô gái duy_nhất đăng_ký đua xe_đạp <LOC>Đà_Nẵng</LOC> - <LOC>Hội_An</LOC> - <LOC>Đà_Nẵng</LOC> ( 32 km ) giữa một rừng nam_nhi !
+1535	Đến năm 1943 , chiến_tranh loạn_lạc , <PER>Mai</PER> vào <LOC>Sài_Gòn</LOC> để ăn_học .
+1536	Năm 1947 , khi hai anh_em <PER>Mai Văn Chất</PER> - <PER>Mai Văn Hoà</PER> từ <LOC>Nam_Vang</LOC> về lại <LOC>Sài_Gòn</LOC> , cô lập_tức trở_thành nữ học_trò duy_nhất của họ .
+1537	Cô <PER>Mai</PER> kể : “ Chúng_tôi không họ_hàng , nhưng như là họ_hàng vì ông_bà ngoại tôi có một thời lưu_lạc ra <LOC>Bắc</LOC> làm_ăn và thân_quen như ruột_thịt với ông_bà_cụ thân_sinh các anh <PER>Chất</PER> , <PER>Hoà</PER> .
+1538	Tôi nhỏ hơn anh <PER>Chất</PER> tám tuổi và thua anh <PER>Hoà</PER> hai tuổi ” .
+1539	Cứ mỗi buổi chiều , cô lặn_lội đến lò bóng_bàn <ORG>Nam_Việt</ORG> của anh_em ông <PER>Chất</PER> - <PER>Hoà</PER> ( ở <LOC>đường Bùi Thị Xuân</LOC> bây_giờ ) để học .
+1540	Được truyền nghề bởi hai nhân_vật khét_tiếng này nên cô <PER>Mai</PER> không có đối_thủ cùng giới .
+1541	Do lúc ấy chưa có giải vô_địch bóng_bàn chính_thức dành cho nữ nên phần_lớn cô thi_đấu biểu_diễn với <PER>Mai Văn Hoà</PER> .
+1542	Khi thì họ là đối_thủ , <PER>Hoà</PER> chỉ làm tường thành cho <PER>Mai</PER> đập , tiu ; khi thì họ đứng đôi với nhau , một công một thủ nhịp_nhàng , đi đến đâu cũng được hoan_hô vang_dội .
+1543	Bà cười bảo : “ Nói như ngôn_ngữ thời bây_giờ thì lúc ấy tôi đắt sô lắm .
+1544	<LOC>Vĩnh_Long</LOC> , <LOC>Cái_Bè</LOC> , <LOC>Biên_Hoà</LOC> , <LOC>Thủ_Đức</LOC> , <LOC>Cai_Lậy</LOC> , <LOC>Mỹ_Tho</LOC> , <LOC>Cần_Thơ</LOC> , <LOC>Huế</LOC> , <LOC>Hải_Phòng</LOC> , <LOC>Hà_Nội</LOC> ... tôi đều đã từng đến để thi_đấu , biểu_diễn bóng_bàn ” .
+1545	Về sau , cô có một người bạn là hoa_khôi nữ_sinh <LOC>Gia_Định</LOC> tên <PER>Nguyễn Thị Nữ</PER> , cũng đánh bóng_bàn kha_khá .
+1546	Cả hai đã được một người ái_mộ cho mượn trọn tầng trệt của một căn nhà rộng_lớn trên <LOC>đường Phùng Hưng</LOC> ( <LOC>quận 5</LOC> ) bây_giờ để mở <ORG>Hội_quán bóng_bàn Mai Nữ</ORG> .
+1547	Đó là lò bóng_bàn đầu_tiên để làm nơi lui_tới cho những cô gái yêu thể_thao ngày ấy .
+1548	“ Nữ_hoàng ” không ngai
+1549	Trong những năm đầu thập_niên 1950 , việc có một cô gái thi_đấu bóng_bàn là một sự_kiện của xã_hội .
+1550	Cái dấu_ấn phong_kiến còn đè nặng trong đầu_óc người dân , nên cuộc ra_mắt đầu_tiên <PER>Mai</PER> phải thi_đấu trong trang_phục ... áo_dài !
+1551	Cô kể : “ Mới tiêu vài cái là ... tẹt , rách nách áo !
+1552	Vì_vậy , tôi dẹp luôn chuyện mặc áo_dài thi_đấu vì không thuận_tiện .
+1553	Chuyển sang mặc áo thun , quần tây dài ” .
+1554	Trong ảnh : cô <PER>Mai</PER> trong trang_phục áo_dài chuẩn_bị bước vào cuộc thi_đấu biểu_diễn đầu_tiên trong đời , năm 1949 .
+1555	Năm 1952 , trong chuyến hai ông <PER>Chất</PER> , <PER>Hoà</PER> ra <LOC>Hải_Phòng</LOC> , <LOC>Hà_Nội</LOC> thi_đấu giao_hữu với hai nhà vô_địch <LOC>châu Á</LOC> là <PER>Tiết Thuỷ Sơn</PER> , <PER>Phó Kỳ Phương</PER> ( <LOC>Hong_Kong</LOC> ) , cô <PER>Mai</PER> cũng được mời theo để đọ tài với tay_vợt nữ số 1 <LOC>Bắc_kỳ</LOC> lúc đó là <PER>Nguyễn Thị Nhuận</PER> .
+1556	<PER>Mai</PER> đã thắng <PER>Nhuận</PER> và vài năm sau đã thắng luôn cả <PER>Hoàng Mộng Điệp</PER> ( <LOC>Huế</LOC> ) - vô_địch <LOC>miền Trung</LOC> , nên có_thể nói cô là “ nữ_hoàng ” đầu_tiên của môn bóng nhựa <LOC>VN</LOC> , dù không ngai !
+1557	Cũng trong năm này , <PER>Mai</PER> được tháp_tùng cùng các ông <PER>Chất</PER> , <PER>Hoà</PER> sang thi_đấu ở <LOC>Campuchia</LOC> .
+1558	Ở đó , <PER>Mai</PER> hạ tay_vợt số 1 chủ nhà <PER>Thái Mỹ Dung</PER> và được ông_hoàng <PER>Sihanouk</PER> cảm_mến tài_năng tặng một chiếc ly bạc .
+1559	Năm 1953 , cô <PER>Mai</PER> đứng cặp với <PER>Trần Thị Kim Ngôn</PER> và hạ cặp nữ số_một <LOC>Hong_Kong</LOC> là <PER>Hoàng Bích Diêu</PER> - <PER>Trần Ngọc Nghi</PER> ngay tại <LOC>Sài_Gòn</LOC> với tỉ_số 2 - 1 .
+1560	Nhà_báo <PER>Huyền Vũ</PER> ngày ấy viết : “ Nữ_kiệt <PER>Như Mai</PER> với những quả vụt góc thần_tốc đã hạ được <PER>Hoàng Bích Diêu</PER> - <PER>Trần Ngọc Nghi</PER> ” .
+1561	Năm 1956 , trong chuyến dự giải quốc_tế <LOC>Philippines</LOC> mà <PER>Lê Văn Tiết</PER> đã đoạt cúp vô_địch , cùng với những tay_vợt khét_tiếng <PER>Hoà</PER> , <PER>Tiết</PER> , <PER>Được</PER> , <PER>Hằng</PER> , <PER>Như Mai</PER> cũng được mời sang biểu_diễn và khán_giả chủ nhà hết_sức thích_thú với hình_ảnh cô gái <LOC>VN</LOC> chơi bóng_bàn giỏi .
+1562	Nhưng , nhắc đến <PER>Như Mai</PER> mà chỉ nói mỗi thành_tích bóng_bàn thì chẳng khác nào chỉ mới sờ tai voi mà dám tả voi !
+1563	Trong bụi than bay lên trắng_xoá , các thợ chế súng liền ngừng tay búa , tay đe , tay khoan khi thấy khách lạ .
+1564	Khi biết tôi là khách đi mua súng , không phải công_an , lò chế súng ở <LOC>bản Tiền_Tiêu</LOC> ( <LOC>huyện Kỳ_Sơn</LOC> , <LOC>Nghệ_An</LOC> ) lại bắt_đầu đỏ lửa .
+1565	Thực_chất lò chế súng là một cái bê lò_rèn - “ xưởng cơ_khí ” truyền_thống của <MISC>người Mông</MISC> dùng để rèn các loại rựa , dao mẹo đi rừng .
+1566	<PER>Lò Nhi Phẩu</PER> - thợ_cả - đưa tay_phải đều_đặn thụt lò , tay_trái xoay_xoay nòng súng dài hơn 1 m rồi dúi đáy nòng vào đống than .
+1567	Một thợ cầm kêm sắt , một thợ cầm mũi khoan đã sẵn_sàng bên cái đe sáng_loáng màu thép .
+1568	Khi đáy nòng vừa đỏ , <PER>Phẩu</PER> rút ra đặt lên đe , hai thợ chỉnh nòng súng nằm ngay_ngắn rồi đặt miếng thép dày hình_tròn hàn kín đáy nòng .
+1569	Gọt_giũa xong , đáy nòng tiếp_tục đưa vào nung đỏ .
+1570	Khi <PER>Phẩu</PER> rút nòng đặt lên mặt đe , hai thợ nhanh tay điều_chỉnh mũi khoan , khoan một lỗ nhỏ bằng hạt đậu_xanh cách đáy nòng 3 cm .
+1571	<PER>Phẩu</PER> nói : “ Đáy nòng để chứa thuốc_nổ và đạn ria .
+1572	Cái lỗ nhỏ vừa_vặn đặt lọt cái kíp để mũi cò đập vào gây cháy thuốc_nổ , đẩy viên đạn bay đi .
+1573	Bây_giờ làm nòng khoẻ_re .
+1574	Chỉ cần xuống chợ thị_trấn mua một đoạn ống thép <LOC>Thái_Lan</LOC> về là có_thể hàn đáy , khoan lỗ làm nòng .
+1575	Trước_kia , việc làm nòng súng rất kỳ_công và tổn_hao nhiều sức_lực ” .
+1576	40 năm trước khi <LOC>chợ Mường_Xén</LOC> chưa xuất_hiện loại ống thép <LOC>Thái_Lan</LOC> , các tiền_nhân chế súng phải đi tìm tay_lái ôtô về khoan làm nòng .
+1577	Hết tay_lái họ mua các loại nhíp ôtô để chế nòng .
+1578	Thậm_chí khi cần họ khoan thủng cả cái xà_beng thành nòng súng .
+1579	Đối_với tay_lái chỉ cần nung đỏ , duỗi ra tuỳ độ ngắn , dài từng loại nòng súng rồi bắt_đầu khoan lỗ ở giữa .
+1580	Mệt hơn là làm nòng bằng nhíp ôtô , vì các tay thợ phải cắt dọc rồi uốn tròn lại thành nòng súng , sau đó mới bắt_đầu xoáy mũi khoan vào .
+1581	Nhưng căng_thẳng hơn hết là khoan xà_beng .
+1582	Trước khi khoan họ làm một cái giàn gỗ , neo chặt xà_beng ở giữa ( giàn khoan được làm dưới thác nước để dùng nước tưới vào mũi khoan ) .
+1583	Sáu người chia làm ba cặp thay nhau lần_lượt kéo khoan cật_lực như cưa gỗ .
+1584	Có_thể khoan từ trên xuống .
+1585	Nhưng các tay thợ lão_luyện <MISC>người Mông</MISC> thường ưa khoan từ dưới lên , tiết_kiệm công kê ghế đứng trên cao khoan xuống .
+1586	Mũi khoan tự rèn là loại thép cực tốt .
+1587	Sau 2 - 3 ngày từng cặp liên_tiếp thay nhau cật_lực mới khoan xong phần thô , chuyển sang giai_đoạn mài nòng trong ba ngày cho đủ độ trơn như nòng súng xịn .
+1588	Báng súng tuy được làm khá đẹp nhưng chỉ là việc phụ trong qui_trình chế súng .
+1589	Khó nhất là làm bộ cò .
+1590	“ Vùng <MISC>người Mông</MISC> nào cũng có lò chế súng nhưng thợ làm cò trong huyện chỉ đếm đầu ngón tay .
+1591	Không có kinh_nghiệm , tay_nghề cao thì không_thể làm nổi cò tốt và chuẩn_xác ” .
+1592	<PER>Phẩu</PER> nói rồi lấy thuốc_súng ( làm bằng than cây dẻ trộn với phân dơi ) nhồi vào nòng để bắn thử .
+1593	Sau khi đổ thuốc , <PER>Phẩu</PER> bỏ 15 - 20 viên đạn_ria vào .
+1594	Đạn được làm bằng chì nung chảy cho nhỏ_giọt xuống nước , phơi khô mới bắn được .
+1595	Tôi quay về <LOC>xã Tà_Cạ</LOC> , xuống lũng núi trong <LOC>bản Sơn_Hà</LOC> tìm lò chế súng nổi_tiếng của hai chú cháu <PER>Hà Nỏ Mày</PER> và <PER>Hà Chư Va</PER> .
+1596	Người cháu <PER>Hà Chư Va</PER> cho biết : “ Hôm_nay bận vì có nhiều khách đến đặt làm cò .
+1597	Nếu ta không làm thì cái súng của hắn không đi rừng được ” .
+1598	Nói đoạn <PER>Va</PER> vào buồng xách ra hai khẩu súng_kíp .
+1599	Một khẩu có cái nòng dài 1,4 m .
+1600	Súng ngắn hơn chưa đầy 1 m .
+1601	Tháo bộ cò rời khỏi cái nịt đồng trên súng , <PER>Va</PER> nói : “ Hai chú cháu phải làm quần_quật suốt ngày_đêm mới xong một bộ cò .
+1602	Súng dài thường dùng bắn chim , chồn nên chỉ cần làm cò mảnh .
+1603	Súng ngắn phải làm cò to , khoẻ hơn để có_thể bắn chết các loài thú_dữ như gấu , báo ...
+1604	Nhưng loại cò nào cũng phải chọn thép tốt , tôi nhiều lần qua lửa để đạt độ cứng và dẻo , tránh bị gãy khi đang bắn .
+1605	Muốn vậy , sau khi nung đỏ thép phải ngâm tiếp vào chảo mỡ đang sôi rồi hạ lửa cho nguội dần .
+1606	Nếu bỏ_qua mẹo này thì thép sẽ giòn , rất dễ gãy ” .
+1607	Nếu một khẩu súng_kíp bán 300.000 đồng thì riêng bộ cò chuẩn luôn ăn_giá 150.000 đồng .
+1608	Theo già <PER>Và Gà Lầu</PER> - 84 tuổi , một trong ít thợ chế súng tăm_tiếng còn lại ở <LOC>Kỳ_Sơn</LOC> - thì “ ngày_xưa ta làm súng không bán lấy tiền mà chỉ đổi công làm rẫy ” .
+1609	Già <PER>Lầu</PER> là <MISC>người Mông</MISC> gốc <LOC>Lào</LOC> , mang nghề chế súng sang xã biên_giới <LOC>Mường_Lống</LOC> từ hồi còn trẻ .
+1610	Già nói : “ Có ba thứ <MISC>người Mông</MISC> quí nhất trên đời .
+1611	Đó là súng săn , dao mẹo và vợ ” .
+1612	Già nhớ lại : “ Hồi xưa thú_rừng nhiều vô_kể , ta làm súng cốt để ngăn không cho thú_rừng vào phá nương_rẫy , sau đó mới dùng súng bảo_vệ con_người .
+1613	Năm 1961 có lần ta bắn cảnh_cáo xén đứt ngón tay một tên phỉ đứng cách 60 m .
+1614	Sau đó vài năm ta cải_tiến súng hoả_mai thành súng nòng ngắn , bắn đạn sắt hạ gục một con thú to , cả bản ăn hai ngày mới hết .
+1615	Dần_dần người <LOC>Mường_Lống</LOC> học theo khiến nghề chế súng truyền đi khắp các xã vùng Mông từ <LOC>Mường_Lống</LOC> , <LOC>Huồi_Tụ</LOC> , <LOC>Đoọc_Mạy</LOC> , <LOC>Nậm_Càn</LOC> qua <LOC>Na_Ngoi</LOC> đến <LOC>Tây_Sơn</LOC> .
+1616	Nay <MISC>người Khơ_Mú</MISC> ở <LOC>Bắc_Lý</LOC> , <LOC>Bảo_Nam</LOC> , <LOC>Bảo_Thắng</LOC> , <LOC>Mường_Típ</LOC> , <LOC>Mường_Ải</LOC> - xã nào cũng có vài lò chế súng , nhiều nhất là <LOC>xã Keng_Đu</LOC> giáp biên_giới <LOC>Việt</LOC> <LOC>Lào</LOC> ” .
+1617	Nói vậy nhưng già vẫn ân_hận khi không ít những khẩu súng tự chế đã gây tai_nạn chết người .
+1618	Già còn nhớ ở <LOC>Mường_Lống</LOC> đã hai lần người vác súng đi trước để súng cướp_cò , đạn xuyên ngực hai người đi sau .
+1619	Trung_tá <PER>Lô Văn Máy</PER> - trưởng <ORG>Công_an huyện Kỳ_Sơn</ORG> - dẫn tôi vào kho chứa hàng trăm khẩu súng tự chế vừa gom được trong chiến_dịch “ thu_hồi vũ_khí , vật_liệu nổ trái_phép ” .
+1620	Anh cho biết : “ Xã nào nhiều thu được 30 khẩu , xã ít trên_dưới 10 khẩu nhưng toàn là súng kém chất_lượng và bị tháo hết bộ cò .
+1621	Từ năm 2000 đến nay đã có gần 2.000 khẩu súng bị gom để tiêu_huỷ ” .
+1622	Theo trung_tá <PER>Máy</PER> , những bộ cò bị tháo sẽ được các lò chế tiếp hàng_loạt khẩu súng khác .
+1623	Hiện bản nào cũng có lò chế súng .
+1624	Trẻ_em 13 tuổi đã biết làm súng .
+1625	Thường_xuyên có 2.000 khẩu súng săn ẩn_náu trong 198 bản của huyện .
+1626	Chúng_tôi tìm đến <ORG>Trung_tâm Nghiên_cứu thực_nghiệm nông_nghiệp Đồng_Tháp_Mười</ORG> - nằm lọt_thỏm giữa cánh đồng bao_la nước thuộc <LOC>xã Tuyên_Bình</LOC> , <LOC>huyện Vĩnh_Hưng</LOC> , <LOC>tỉnh Long_An</LOC> .
+1627	Nhìn diện_mạo ọp_ẹp , nhỏ_bé bên ngoài của trung_tâm , ít ai biết được nơi đây là chốn hội_ngộ của nhiều nhà khoa_học với giấc mơ vực dậy tiềm_năng của vùng_đất hoang_vu rộng_lớn của <LOC>Đồng_Tháp_Mười</LOC> .
+1628	“ Rời thủ_đô , vô <LOC>Tháp_Mười</LOC> ”
+1629	Tiếp chúng_tôi , tiến_sĩ <PER>Nguyễn Văn Thạc</PER> - giám_đốc trung_tâm - kể lại những ngày đầu khi anh cùng các đồng_nghiệp khăn_gói về với trung_tâm .
+1630	Tiền_thân của trung_tâm trước là <ORG>Ban kiến_thiết vùng lúa Vĩnh_Hưng</ORG> và <ORG>Trung_tâm Nghiên_cứu đay vùng Nam_bộ</ORG> .
+1631	Năm 1986 , anh cùng một_số đồng_nghiệp , với tấm bằng kỹ_sư nông_nghiệp của <ORG>Trường đại_học Nông_nghiệp I</ORG> - <LOC>Hà_Nội</LOC> , đã tình_nguyện vào <LOC>Đồng_Tháp_Mười</LOC> làm_việc .
+1632	“ Dạo đó nghe nói đi <LOC>miền Nam</LOC> ai cũng thích , nhưng bảo vào <LOC>Đồng_Tháp_Mười</LOC> thì ai cũng lắc_đầu .
+1633	Anh_em chúng_tôi lúc đó bảo nhau học nông_nghiệp ra mà không dám đi vỡ đất thì hèn quá ! ... ” .
+1634	Người có thời_gian gắn_bó lâu nhất với trung_tâm hiện_nay là kỹ_sư <PER>Phạm Đình Sô</PER> - bí_thư đảng_uỷ , phó_giám_đốc trung_tâm , là một trong những người đầu_tiên của trung_tâm đến với vùng_đất <LOC>Đồng_Tháp_Mười</LOC> .
+1635	Anh kể : “ Vừa tốt_nghiệp <ORG>Đại_học Nông_nghiệp I Hà_Nội</ORG> , còn khá trẻ , qua sách_báo tôi cũng biết <LOC>Đồng_Tháp_Mười</LOC> là vùng phèn_chua , cỏ cháy nhưng không hình_dung hết những khó_khăn mà mình phải đối_mặt .
+1636	Lúc ngồi trên xe , nhìn loáng_thoáng cánh đồng xa , trong bụng cứ bảo thầm vùng này có giống lúa gì mà tốt quá , cao ngang tầm ngực , nhưng đến khi xuống xe mới tá_hoả đó là cánh đồng toàn cỏ_lác .
+1637	Khung_cảnh hoang_vu đến độ làm tôi nghĩ thầm sao ở <LOC>VN</LOC> còn có những nơi khổ thế ” .
+1638	Ấy vậy_mà anh đã gắn_bó với vùng_đất này 20 năm rồi .
+1639	Anh quyết bám_trụ với trung_tâm như bám chính con đường mình đã chọn lúc ban_đầu .
+1640	Cũng vậy , thạc_sĩ <PER>Nguyễn Viết Cường</PER> , tiến_sĩ <PER>Nguyễn Đức Thuận</PER> là những người đã chấp_nhận “ rời thủ_đô , vô <LOC>Tháp_Mười</LOC> ” với hi_vọng góp_phần làm chuyển_mình một vùng_đất .
+1641	Và ước_mơ của các anh đã trở_thành hiện_thực .
+1642	Giờ_đây nhiều nông_dân cố_cựu vùng <LOC>Đồng_Tháp_Mười</LOC> này như bác <PER>Võ Văn Ni</PER> ( <LOC>ấp Bàu_Môn</LOC> , <LOC>xã Thạnh_Hưng</LOC> , <LOC>huyện Mộc_Hoá</LOC> ) vẫn còn nhớ như in những ngày đầu khi <ORG>Trung_tâm Nghiên_cứu thực_nghiệm nông_nghiệp Đồng_Tháp_Mười</ORG> vừa thành_lập : “ Tôi là người ở <LOC>Đồng_Tháp_Mười</LOC> từ thời ông cố đến giờ , tôi hiểu cục đất nơi này còn hơn cả con mình , vậy_mà hồi mấy chú vô tôi cứ cười bảo : để rồi coi , ở không được một vụ đâu , đất này làm chơi thôi chứ cao_sản_cao_siếc cái gì ...
+1643	Lúc đó mấy chú bên <ORG>Trung_tâm Nghiên_cứu thực_nghiệm nông_nghiệp</ORG> bây_giờ có mượn đất của tôi để làm lúa hai vụ .
+1644	Anh <PER>Đoàn Văn Thông</PER> - một nông_dân ở <LOC>xã Tuyên_Bình</LOC> , <LOC>Vĩnh_Hưng</LOC> , <LOC>Long_An</LOC> - kể lại : “ Hồi mới về lập_nghiệp ở đây , dân_cư còn thưa_thớt lắm .
+1645	Đồng nước thì mênh_mông vậy nhưng nước ăn_uống phải hứng nước mưa , vì nước nhiễm phèn đỏ_quạch .
+1646	Đất thì toàn cỏ_năn kim , lát ...
+1647	Gia_đình tôi lúc đó khẩn_hoang và mua lại được khoảng 5 ha , ra_công cày_vỡ để trồng lúa , mỗi năm được một vụ lúa mùa , năng_suất chỉ cỡ 1,7 tấn / ha .
+1648	Tôi còn nhớ mùa vụ đông_xuân năm 1984 , có mấy nhà khoa_học về đây trụ hẳn với bà_con .
+1649	Tôi được cho giống mới để làm thử hai vụ .
+1650	Mới_đầu tôi cũng lo , nhưng nghĩ cứ thử liều một phen , biết_đâu ...
+1651	Tôi chăm_sóc theo sự hướng_dẫn của các anh cán_bộ trung_tâm .

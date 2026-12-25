@@ -1,0 +1,236 @@
+2124	Qua một đêm lăn_lóc ngủ vỉa_hè với những người lượm ve_chai , tôi đến khu nhà_trọ ở <LOC>đường Tân_Sơn_Nhì</LOC> , <LOC>quận Tân_Phú</LOC> .
+2125	Ông chủ nói_thẳng : “ 60.000 đồng / tháng .
+2126	Ở ngày nào tính tiền ngày đó ” .
+2127	Rồi không đợi tôi gật hay lắc , ông_ta đẩy luôn tôi vào căn phòng bức_bối hơi người mà không cần biết tôi sẽ nằm góc nào giữa hàng chục người già_trẻ đang chen_chúc trên từng tấm chiếu .
+2128	So với nhà_trọ tôi nghỉ trưa bên <LOC>quận 3</LOC> , phòng trọ này khá hơn một_chút vì ở dưới tầng trệt có lát gạch_bông và tường xây gạch .
+2129	Tuy_nhiên phòng cũng chỉ hẹp khoảng 20 m² , mái tôn thấp lè_tè , và chứa đến hơn 30 người .
+2130	Hết chỗ chèn thêm người , ông chủ làm tạm_bợ thêm một cái gác gỗ để tăng chiếu ngủ .
+2131	Ai ở trên đó chỉ có_thể nằm hoặc ngồi vì đứng lên bị đụng đầu .
+2132	Nhìn tôi lớ_ngớ , một người chỉ cái góc trống duy_nhất còn lại dưới chân cầu_thang sát nhà_vệ_sinh .
+2133	“ Nằm tạm đó .
+2134	Có người đi vệ_sinh thì chịu_khó ra ngoài thở một_chút .
+2135	Khi nào ai bỏ đi thì xí chỗ họ ” .
+2136	Những tấm lòng nơi nhà_trọ ...
+2137	Những đêm ở khu trọ này tôi thường_xuyên bị mất_ngủ .
+2138	Nước_nôi tiết_kiệm .
+2139	Phòng chật không có quạt .
+2140	Không_khí oi_bức làm hơi người càng nồng_nặc thêm .
+2141	Ban_ngày , mọi người túa ra đi làm .
+2142	Đêm khuya , họ đem luôn về phòng cả trăm thứ nghề bán móc khoá , mì gõ , cháo_lòng , đậu_phộng , kẹo_cao_su , phụ hồ , lượm ve_chai ...
+2143	Mùi mồ_hôi người , mùi hàng_hoá ế , mùi phòng ẩm_mốc quyện vào nhau khăm_khẳm .
+2144	Kỳ sau : Ba tay đấm danh trấn giang_hồ
+2145	Người kể bị ế_ẩm , bị lừa vé_số .
+2146	Người uất_ức than bị mấy cha xỉn quờ_quạng .
+2147	Thường 12 giờ đêm , mọi người mới lục_tục trở_về chỗ trọ .
+2148	<PER>Cường</PER> bảo cứ nghe bước chân là biết họ buôn_bán thế_nào .
+2149	Tiếng dép của người ế_ẩm thường lê lẹt_xẹt chậm_chạp , nặng_nề , người bán được hàng thì nhanh_nhẹn , mạnh_mẽ hơn ...
+2150	Ngoài những người vào bám_trụ kiếm sống ở thành_phố , còn có những người chỉ vào theo thời_vụ nông_nhàn để thêm chút tiền dành_dụm .
+2151	Vừa_rồi , những cơn bão lớn ở <LOC>miền Trung</LOC> đã đưa_đẩy thêm nhiều bước chân vào <LOC>TP. HCM.</LOC> .
+2152	Họ vào đây một ngày đi bộ hàng chục kilômet để bán lon đậu , chùm nem , chi_phí tiết_kiệm để dành_dụm được mươi ngàn đồng mỗi ngày .
+2153	Họ chấp_nhận đêm_đêm co_quắp trên manh chiếu rách , thậm_chí nằm nghiêng để có chỗ ngủ , nhưng sau vài tháng có_thể dành_dụm được ít tiền về quê mua đôi heo hoặc may tấm áo mới cho con đến trường .
+2154	Chị <PER>Thuỷ</PER> , người phụ_nữ có chồng chết vì đắm tàu , hiện nuôi năm đứa con nhỏ , tâm_sự chị tiết_kiệm đến mức ra sạp chợ ngủ để dành_dụm thêm 60.000 đồng mỗi tháng .
+2155	“ Tiền buôn_bán thì không sợ mất vì có bao_nhiêu đều gửi chủ hàng giữ giùm , nhưng ngán nhất là mấy thằng nghiện ” .
+2156	Một đêm chúng ập đến trấn tiền chị , không có đồng nào chúng nổi máu làm bậy với người đàn_bà đã gần 50 tuổi .
+2157	Một thằng gí kim chích vào cổ chị để hai thằng khác lột quần_áo .
+2158	May_mà có dân_phòng đi tuần ngang qua .
+2159	Những con người ở nhà_trọ 2.000 đồng cực giống nhau ở cái nghèo .
+2160	Quê ở <LOC>huyện Bình_Sơn</LOC> , <LOC>Quảng_Ngãi</LOC> , 15 tuổi <PER>Cường</PER> đã trốn học để lên tàu đánh_cá .
+2161	Hết sức đi tàu , <PER>Cường</PER> dạt vào <LOC>TP. HCM</LOC> .
+2162	Tuần đầu , anh_ta còn vô nhà_nghỉ bình_dân giá 40.000 đồng / đêm ở khu <LOC>bến_xe miền Đông</LOC> , rồi tuột dần xuống phòng trọ tập_thể 2.000 đồng .
+2163	Hết chạy xe ba_gác , <PER>Cường</PER> lại bán vé_số , đến bán móc khoá .
+2164	Có những bận ốm_đau không đi làm được , anh đói đến mức phải lết ra chợ_chiều <LOC>Bà_Quẹo</LOC> lượm rau củ thối để ăn .
+2165	Dì <PER>Phạm Thị Mười</PER> , 62 tuổi , quê ở <LOC>Đức_Phổ</LOC> , <LOC>Quảng_Ngãi</LOC> , tâm_sự : “ Người nghèo chẳng có gì để giữ , để mất nên dễ thông_cảm , chia_sẻ với nhau !
+2166	Mà ở tập_thể đông_đúc như_vầy nếu không thiệt bụng với mọi người thì cũng không_thể ở nổi dù chỉ mấy ngày ” .
+2167	Vừa_rồi ông <PER>Văn</PER> đồng_hương bán vé_số bị xe đụng chết , dì và bạn_bè phải giúp_đỡ người xấu_số được về an_nghỉ nơi quê nhà .
+2168	Lang_thang trong những khu nhà_trọ 2.000 đ , tôi biết thêm được những mảnh đời nghèo .
+2169	Từ những cô gái đứng_đường già phải bán thuốc_lá dạo , những bà_cụ đi ăn_xin , những em nhỏ trôi_dạt sau trận bão .
+2170	Người sõi đời , bặm_trợn , kẻ hiền_lành , non_nớt đêm_đêm cùng chạm vai nhau bên những tấm chiếu .
+2171	Đêm nay cũng như bao đêm khác suốt hai tuần qua , tôi lại thao_thức không sao ngủ được .
+2172	Tôi vẫn cứ nghe vang lên tiếng cậu bé đánh giày nói_mê : “ Bác làm_ơn .
+2173	Con chỉ đánh có 3.000 đồng ” .
+2174	Một tiếng trong mơ nghe như ước_mơ một cuộc đổi_đời ...
+2175	( Còn tiếp )
+2176	Qua khỏi <LOC>bến_xe Củ_Chi</LOC> , <LOC>TP. HCM</LOC> một đoạn , rẽ vào <LOC>đường Nguyễn Thị Rành</LOC> và đi thẳng cho đến khi chỉ còn cách khu địa_đạo nổi_tiếng chừng 5 km , một con đường_nhựa nhỏ rẽ phải sẽ đưa chúng_ta đến <ORG>Nông_trường bò_sữa An_Phú</ORG> .
+2177	Cách cổng chính nông_trường chừng hơn cây_số là <LOC>ngã ba Bò_Cạp</LOC> .
+2178	Ngôi nhà của người nông_dân vừa nuôi heo vừa chế_tạo máy_điện nằm đúng ngay cái ngã ba có cái tên dễ nhớ đó .
+2179	Ý_tưởng ... <LOC>Củ_Chi</LOC>
+2180	Ấn_tượng đầu_tiên của tôi về nhà_sáng_chế này là nụ cười chân_chất đúng kiểu Hai Lúa .
+2181	Tên anh là <PER>Nguyễn Thanh Phong</PER> , 40 tuổi , dân <LOC>Củ_Chi</LOC> chính_cống , trình_độ văn_hoá 9/12 , trước khi làm ra điện từ phân heo thì anh_chàng này đã kinh_qua nghề làm_vườn , nghề thợ hàn , thợ sửa xe_đạp , thợ sửa xe_gắn_máy và tất_nhiên là thợ ... nuôi heo nữa .
+2182	<PER>Tuấn Anh</PER> , một nhân_viên kinh_doanh của <ORG>Hãng thức_ăn gia_súc Nupak</ORG> , nói với tôi : “ Cả khu_vực <LOC>Đồng_Nai</LOC> - <LOC>Bà_Rịa</LOC> với hàng trăm trại heo lớn , trại nào cũng xây hầm biogas và phải xả bớt gas đi vì chỉ sử_dụng cho nấu_ăn thì không thấm vào đâu , thế_mà chưa trại nào có được chiếc máy này ” .
+2183	<PER>Phong</PER> kể : vào thời_điểm năm 2000 , anh đã học cách làm được hầm biogas và dùng hơi gas từ hầm để nấu_nướng .
+2184	Khi đàn heo của trại tăng lên , số gas trong các hầm nhiều đến_nỗi sau khi đã cho cả xóm sử_dụng gas để nấu_nướng mà anh còn phải xả bớt đi mới hết .
+2185	Vừa tiếc lại vừa bị mùi hôi từ số gas xả đi , <PER>Phong</PER> suy_nghĩ mãi về cách tận_dụng hết số gas đó .
+2186	Thời đó , khu_vực <LOC>An_Phú</LOC> , <LOC>Củ_Chi</LOC> của anh điện cung_cấp không đủ , bữa có bữa không nên <PER>Phong</PER> phải sắm chiếc máy <ORG>Kohler</ORG> chạy xăng phát_điện .
+2187	Đó cũng là chiếc máy đầu_tiên <PER>Phong</PER> mày_mò đút ống gas từ hầm phân lên để chạy thử .
+2188	Thành_công đầu_tiên là ... máy chạy được , điện phát ra được nhưng trong vòng ba tháng , tính ra lợi được chừng 300.000 - 400.000 đồng tiền điện thì lại phải tốn đến 500.000 đồng tiền ... sửa máy .
+2189	Cuối năm 2000 , <PER>Phong</PER> mua chiếc máy xe_hơi cũ giá 3 triệu đồng .
+2190	Lúc ấy vợ anh , chị <PER>Thảo</PER> , đã bật khóc khi thấy chồng mình “ tha ” về một cái máy cũ như đồ phế_liệu .
+2191	Còn anh vẫn lao vào chiếc máy hì_hục ngày_đêm .
+2192	Tôi tìm đến nhà anh <PER>Bằng</PER> , một khách_hàng của anh <PER>Phong</PER> ở <LOC>ấp Trung_Lân</LOC> , <LOC>xã Bà_Điểm</LOC> , <LOC>Hóc_Môn</LOC> .
+2193	Đây chính là người được anh <PER>Phong</PER> ráp chiếc máy đem bán đầu_tiên vào cuối năm 2004 .
+2194	Trong số những chiếc máy mà anh <PER>Phong</PER> ráp bán thì chiếc của anh <PER>Bằng</PER> và của anh <PER>Phan Minh Phụng</PER> có số thứ_tự 2 và 3 , nghĩa_là chỉ sau máy ở nhà anh <PER>Phong</PER> .
+2195	Hiện_nay cả hai máy đều có công_suất 10 kW này hoạt_động rất tốt , sử_dụng hết công_suất của hầm biogas , hằng tháng không phải đóng tiền điện .
+2196	“ Riêng ông anh rể của tôi ( anh <PER>Phụng</PER> ) ở <LOC>ấp Tiền_Lân</LOC> , <LOC>Bà_Điểm</LOC> thì do trại khá lớn với 100 heo nái , lượng gas trong hầm nhiều nên điện phát ra ngoài việc sử_dụng cho chuồng_trại , cho sinh_hoạt gia_đình anh_ấy còn ... bán điện cho gần 10 kiôt ( <LOC>đường Phan Văn Hớn</LOC> , <LOC>Bà Điểm</LOC> , <LOC>Hóc_Môn</LOC> , <LOC>TP. HCM</LOC> - ảnh ) cho thuê của mình nữa ” - anh <PER>Bằng</PER> khoe .
+2197	Vượt chướng_ngại_vật
+2198	Nhờ những kiến_thức có được từ hồi ... sửa xe_gắn_máy , anh đã thành_công ở chiếc máy đầu_tiên về việc đưa gas vào buồng đốt nhưng rõ_ràng chướng_ngại_vật đầu_tiên mà anh cần phải vượt qua là làm thế_nào để điều_chỉnh lượng gas đưa vào ?
+2199	Khi câu hỏi này chưa trả_lời được , cả anh và mấy người phụ việc phải toát mồ_hôi hột vì dù máy_nổ đấy , điện phát ra đấy nhưng điện_áp thì trồi_sụt theo việc sử_dụng thiết_bị tải_điện nhiều hay ít .
+2200	Có_khi điện_áp tăng vọt trên 300 V , lại có lúc tụt xuống dưới 160 V !
+2201	Phải mất mấy tháng dò_hỏi những người thợ_máy , thợ_điện , thợ điện_tử ... , <PER>Phong</PER> mới tìm được một bảng mạch điện tự_động điều_khiển lượng gas vào buồng đốt .
+2202	Bài_toán cần giải tuy đơn_giản nhưng không dễ chút nào với anh_chàng nông_dân nuôi heo ở vùng_xa này .
+2203	Những tháng tiếp đó là khoảng thời_gian <PER>Phong</PER> lang_thang hết các chợ ... đồ điện cũ ở <LOC>TP. HCM</LOC> và may thay , sau vài lần hư_hỏng thì anh cũng tìm ra được thứ mình cần .
+2204	Chiếc máy bắt_đầu chạy êm , điện_áp luôn ổn_định dù có tăng hay giảm tải , đó là đầu năm 2001 .
+2205	Chướng_ngại_vật thứ hai xuất_hiện sau đó không lâu : do lượng hơi_nước lẫn vào gas khá nhiều nên thỉnh_thoảng máy bị đứng , phải tháo ống gas ra , làm khô bộ_chế_hoà_khí mới tiếp_tục chạy được .
+2206	Anh quyết_định thiết_kế lại đường_ống dẫn khí từ hầm lên theo dạng hình sin .
+2207	Kể từ đó máy_phát_điện chạy bằng gas lấy từ hầm phân heo của anh chạy liên_tục mà gần như không hề có bất_kỳ sự_cố nào .
+2208	“ Thế anh có tính được chiếc máy_phát_điện ấy làm lợi cho mình bao_nhiêu một tháng không ? ” - tôi hỏi .
+2209	Anh <PER>Phong</PER> nói ngay : “ Trước_đây mỗi tháng tiền điện sử_dụng cho trại heo và cả sinh_hoạt trong nhà tổng_cộng chừng 2 triệu .
+2210	Bây_giờ thì hoá_đơn tiền điện mỗi tháng chỉ 300.000 - 400.000 đồng , chủ_yếu là dùng phụ thêm trong những giờ cao_điểm sản_xuất .
+2211	Ngoài_ra , bây_giờ tôi còn sử_dụng thêm một máy xay bắp và trộn thức_ăn cho heo , những thiết_bị nếu dùng điện_lưới thì phải tốn ít nhất 1 triệu đồng mỗi tháng .
+2212	Vậy_là cộng lại mỗi tháng tôi lợi được chừng 2,5 triệu đồng tiền điện ” .
+2213	Đó là một con_số rất hấp_dẫn với người chăn_nuôi .
+2214	Khi tôi hỏi anh có làm thêm nhiều chiếc để bán không thì anh cười : “ Ban_đầu tôi chỉ định làm cho mình dùng thôi , đâu dám bán_buôn gì .
+2215	Sau đó có mấy người bạn cũng nuôi heo đến chơi thấy hay quá nên nhờ làm giúp , dần_dà nhiều người biết nên đến đặt_hàng .
+2216	Thế_là bỗng_dưng thành người cung_cấp máy_phát_điện chạy bằng gas .
+2217	Giá mỗi máy lắp_ráp hoàn_chỉnh và cả bảo_hành là 15 triệu đồng .
+2218	Đến nay tôi đã bán được gần 20 chiếc ở <LOC>Bình_Dương</LOC> , <LOC>Hóc_Môn</LOC> và cả <LOC>Lâm_Đồng</LOC> ” .
+2219	Trong buổi ngồi trò_chuyện với anh <PER>Phong</PER> ở <LOC>Củ_Chi</LOC> , rất nhiều lần điện_thoại của anh reo lên mà bên kia đường_dây là khách_hàng hỏi đặt lắp_ráp máy từ <LOC>Bình_Dương</LOC> , <LOC>Lâm_Đồng</LOC> và có cả một người ở <LOC>Đồng_Nai</LOC> xin được làm ... đại_lý .
+2220	Anh cười nói với tôi : “ Đã có gì đâu mà đòi làm đại_lý , bây_giờ cứ ai đặt mua cái nào thì tôi lại chạy đi kiếm máy xe_hơi cũ để làm cái ấy , vốn_liếng chưa có bao_nhiêu với_lại cũng chưa hề làm gì to_lớn nên ngại lắm ! ” .
+2221	<PER>Trần Oanh</PER> quê ở miền biển <LOC>Tĩnh_Gia</LOC> ( <LOC>Thanh_Hoá</LOC> ) .
+2222	Năm 1949 , khi tròn 17 tuổi , cũng như bao thanh_niên thời bấy_giờ , ông gia_nhập bộ_đội_địa_phương đánh <LOC>Pháp</LOC> , công đồn với khẩu Mútcơtông cũ_kỹ .
+2223	Và con đường binh_nghiệp vẫn theo_đuổi người lính trẻ cho đến khi hoà_bình lập lại ở <LOC>miền Bắc</LOC> .
+2224	Nhà vô_địch thế_giới và phần_thưởng ... 3 ngày
+2225	Ở các cuộc thi bắn súng cấp sư_đoàn năm 1954 , <PER>Trần Oanh</PER> luôn đứng đầu với những đường bắn “ không hiểu sao toàn trúng vòng 10 ” .
+2226	Hai năm sau , ông vác súng lên đội_tuyển bắn súng quân_đội , tham_dự các giải thể_thao của quân_đội các nước XHCN hằng năm và cũng luôn về nhất .
+2227	Khi đoàn <ORG>Thể_Công</ORG> được thành_lập , <PER>Trần Oanh</PER> là một trong ba VĐV bắn súng đầu_tiên của đội_tuyển bắn súng ở <ORG>Trường Sĩ_quan lục_quân</ORG> .
+2228	Đỉnh cao sự_nghiệp của chàng trai chân_đất miền biển là tháng 7-1962 .
+2229	Tại <LOC>Plezen</LOC> ( <LOC>Tiệp_Khắc</LOC> cũ ) diễn ra giải bắn súng quân_đội các nước XHCN với sự tham_dự của hàng trăm tay súng đến từ 15 - 16 nước trên thế_giới ( thêm ba nước <LOC>châu Phi</LOC> là <LOC>Congo</LOC> , <LOC>Angola</LOC> và <LOC>Ethiopia</LOC> ) .
+2230	<PER>Trần Oanh</PER> là một trong số 12 VĐV đội_tuyển <LOC>VN</LOC> tham_dự giải đấu này .
+2231	Ở loạt bắn thứ 10 môn súng_ngắn ổ quay ( nội_dung mà <PER>Trần Oanh</PER> tham_dự ) , một xạ_thủ <LOC>Liên_Xô</LOC> vừa bắn được 585 điểm thì hai xạ_thủ <LOC>Đức</LOC> khác cũng kịp sánh ngang , trước khi bị một xạ_thủ <LOC>Tiệp_Khắc</LOC> vượt qua với 586 điểm , đúng bằng kỷ_lục thế_giới ở thời_điểm đó .
+2232	Chỉ còn lại <PER>Trần Oanh</PER> nên cả trường_bắn chĩa ống_kính vào bệ bắn mà xạ_thủ <LOC>VN</LOC> giương súng .
+2233	Các loạt đạn đều đi trúng tâm đích , năm viên cuối_cùng nhắm trúng vòng mười .
+2234	587 điểm !
+2235	<PER>Trần Oanh</PER> hạ súng xuống thì tất_cả những người ở trường_bắn , bất_kể màu_da , đen , trắng hay vàng đều xô đến công_kênh ông .
+2236	Những người chứng_kiến vui vì kỷ_lục mới mà <PER>Trần Oanh</PER> lập được đã vượt kỷ_lục thế_giới mà đại_uý lục_quân <LOC>Mỹ</LOC> <PER>McKlein</PER> đang nắm giữ ( 586 điểm , lập tại giải vô_địch bắn súng thế_giới trước đó vài năm ) .
+2237	Phần_thưởng cho nhà vô_địch thế_giới thời_điểm đó là gì ?
+2238	Về nước , <PER>Trần Oanh</PER> được thưởng ba ngày phép , mượn xe_đạp đi từ <LOC>Sơn_Tây</LOC> ( nơi đóng quân ) đạp về <LOC>Tĩnh_Gia</LOC> ( <LOC>Thanh_Hoá</LOC> ) thăm gia_đình .
+2239	10 phút mạo_hiểm
+2240	Với việc phá kỷ_lục thế_giới , <PER>Trần Oanh</PER> được phong từ trung_uý lên thượng_uý .
+2241	Một vinh_dự vô_cùng lớn nữa đến với <PER>Trần Oanh</PER> tại Ganefo <LOC>châu Á</LOC> ( giải thể_thao của các nước mới trỗi dậy ) năm 1966 , ông đoạt tiếp HCV môn súng_ngắn bắn chậm với thành_tích 574 điểm , góp công rất lớn vào sự thắng_lợi của đoàn VĐV <LOC>VN</LOC> tại đại_hội .
+2242	Ngay ngày về nước ( 19-12-1966 ) , <PER>Trần Oanh</PER> là một trong số các VĐV được gặp Bác <PER>Hồ</PER> và là một trong bốn người được Bác đích_thân gắn tấm huy_hiệu của Người .
+2243	Tấm ảnh của <PER>Trần Oanh</PER> và các VĐV xuất_sắc thời bấy_giờ bên Bác sẽ được đưa vào <ORG>Bảo_tàng Olympic VN</ORG> sắp thành_lập và nó luôn được coi như một kỷ_niệm lịch_sử của thể_thao <LOC>VN</LOC> suốt bao năm qua .
+2244	Nhưng kỷ_niệm mà những người cùng thời nhớ nhất về xạ_thủ nổi_tiếng này là những gì ông thể_hiện tại giải bắn súng hữu_nghị quốc_tế mở_rộng tại <LOC>Bắc_Kinh</LOC> ( 1967 ) .
+2245	Trong cuộc thi này , <PER>Trần Oanh</PER> gặp lại đầy_đủ những xạ_thủ nước_ngoài giỏi nhất tại Ganefo năm trước .
+2246	Trong số này có nhà vô_địch <MISC>người Trung_Quốc</MISC> <PER>Trương Hùng</PER> , người nêu kỷ_lục <LOC>châu Á</LOC> môn súng_ngắn bắn chậm 50 viên với thành_tích 553 điểm .
+2247	Vào tuyến bắn , các xạ_thủ nước_ngoài nổ hàng loạt bắn thử giòn_giã và chính_xác .
+2248	Nhưng đến lượt <PER>Trần Oanh</PER> , không hiểu sao cứ giương súng lên ngang điểm đen súng đã cướp_cò .
+2249	15 viên bắn thử hỏng đến 11 viên .
+2250	Thời_gian cuộc thi là hai giờ rưỡi .
+2251	Một giờ bắn thử trôi qua hoàn_toàn thất_bại với <PER>Trần Oanh</PER> .
+2252	Kinh_nghiệm của một xạ_thủ 10 năm cầm súng đã loé lên trong đầu : khẩu súng Iji cổ_lỗ quen_thuộc bị căng cò do lò_xo hỏng .
+2253	<PER>Trần Oanh</PER> đã đi đến một quyết_định được xem là mạo_hiểm ngay tại trường_bắn : tháo súng ra sửa .
+2254	Mười phút mà <PER>Trần Oanh</PER> sửa súng trong giờ thi dài_dằng_dặc đối_với những người ngồi ngoài , đặc_biệt là HLV <PER>Ngô Mai Xuân</PER> .
+2255	Nhưng nhờ bắt “ đúng bệnh ” , khi lắp vào đường_đạn của khẩu súng đã “ ngoan_ngoãn ” đi đúng đường bắn của người xạ_thủ .
+2256	Thành_tích 554 điểm đã khiến <PER>Trần Oanh</PER> vượt cả kỷ_lục Ganefo thời bấy_giờ và giành giải nhất .
+2257	Những câu_chuyện buồn
+2258	Sau khi đi <LOC>Tiệp_Khắc</LOC> trở_về , <PER>Trần Oanh</PER> bị nghi_ngờ “ quan_hệ nam_nữ không lành_mạnh ” .
+2259	Dù mọi chuyện không rõ_ràng nhưng “ bản án_treo ” lơ_lửng trên đầu người xạ_thủ với cái tội được coi là kinh_khủng thời bấy_giờ khiến ông bị kiểm_điểm , hạ một bậc quân_hàm từ thượng_uý xuống trung_uý .
+2260	Phải mất rất nhiều năm và có rất nhiều thành_tích thể_thao kéo_lại , <PER>Trần Oanh</PER> mới có lại được quân_hàm thượng_uý trước khi về hưu năm 1974 .
+2261	<PER>Trần Oanh</PER> là người cục_mịch , hiền_lành , ít nói , và ngoài khẩu súng ra cũng không học_hành hay có quan_hệ rộng .
+2262	Rời binh_nghiệp , dù nhiều thành_tích lẫy_lừng nhưng ông đã không trở_thành HLV mà lặng_lẽ trở_về <LOC>Tĩnh_Gia</LOC> , ngày_ngày đi đánh te ( bắt tép ) ở ven biển .
+2263	Tay cầm te , tay cầm can rượu .
+2264	Hình_ảnh <PER>Trần Oanh</PER> cô_đơn trên bãi biển mỗi sớm với cảnh nhà nghèo và sáu đứa con không đủ ăn khiến nhiều người bạn về thăm ông đã bật khóc .
+2265	Năm 1975 , phó_trưởng <ORG>Ty Thể_thao Thanh_Hoá</ORG> <PER>Cao Đình Tiếp</PER> ( cũng là một xạ_thủ ) mến tài người đi trước về tận quê mời ông lên huấn_luyện cho đội_tuyển bắn súng <LOC>tỉnh Thanh</LOC> với tiền bồi_dưỡng tương_đương 6 kg gạo / ngày , giúp ông và gia_đình qua những khó_khăn .
+2266	Hàng trăm tấm huy_chương trong và ngoài nước được người lính già mang về quê cho trẻ_con chơi .
+2267	Ngoài tài_sản đó và sáu đứa con ( mà tên đặt theo các nước ông đã đến thi_đấu , lần_lượt là <PER>Đức</PER> , <PER>Việt</PER> , <PER>Tiệp</PER> , <PER>Hoa</PER> , <PER>Ba</PER> - có nghĩa_là <LOC>CHDC Đức</LOC> , <LOC>VN</LOC> , <LOC>Tiệp_Khắc</LOC> , <LOC>Trung_Hoa</LOC> , <LOC>Cuba</LOC> và một cô út tên <PER>Yến</PER> ) , <PER>Trần Oanh</PER> không có gì đáng_giá trước khi ra đi vĩnh_viễn năm 1985 .
+2268	Suốt bảy năm trời , ngôi mộ của nhà vô_địch thế_giới nằm thui_thủi ở một gò hoang trên bãi biển <LOC>xã Hải_Yến</LOC> .
+2269	Năm 1992 , trong một chuyến công_tác về <LOC>Thanh_Hoá</LOC> , nghe kể về gia_cảnh và mộ_phần của nhà vô_địch <PER>Trần Oanh</PER> , cục_trưởng <ORG>Cục TDTT</ORG> <PER>Dương Nghiệp Chí</PER> đã họp với lãnh_đạo <ORG>Sở TDTT</ORG> và hỗ_trợ thêm được 4,5 triệu đồng di_dời phần_mộ ông về chân <LOC>núi Chuột</LOC> .
+2270	Nhưng chuyện của người đã khuất chưa dừng lại ở đó .
+2271	Năm 2000 , ông được <ORG>Uỷ_ban Olympic quốc_tế</ORG> ( <ORG>IOC</ORG> ) công_nhận là VĐV xuất_sắc nhất thế_kỷ 20 của <LOC>VN</LOC> từ đề_xuất của <ORG>Uỷ_ban TDTT</ORG> ( dưới thời bộ_trưởng <PER>Hà Quang Dự</PER> ) .
+2272	Vinh_dự mà chưa một nhà vô_địch <LOC>VN</LOC> nào có được ( dù người nhận đã không còn ) không_thể khoả_lấp được một thực_tế buồn : gia_đình <PER>Trần Oanh</PER> với người vợ già 77 tuổi vẫn phải nhận trợ_cấp khó_khăn từ xã nghèo .
+2273	<PER>Võ Văn Bảy</PER> sinh ngày 18-7-1931 tại <LOC>Vĩnh_Long</LOC> .
+2274	Cũng như phần_lớn các nhà vô_địch quần_vợt <LOC>VN</LOC> khác , ông xuất_thân từ một cậu bé lượm banh , tranh_thủ những lúc các ông chủ nghỉ_ngơi thì mượn vợt ra dượt vài đường .
+2275	Thế rồi , quần_vợt len_lỏi ăn vào máu lúc nào không hay .
+2276	Năm 21 tuổi , <PER>Võ Văn Bảy</PER> lần_mò lên <LOC>Sài_thành</LOC> hoa_lệ và đóng_đô tại sân quần_vợt <ORG>Nhà_máy rượu Bình_Tây</ORG> .
+2277	Năm 1954 , ông đoạt chức vô_địch lần đầu_tiên và giữ vững cho đến 1984 .
+2278	Thật_ra cũng có một hai năm <PER>Võ Văn Thành</PER> đoạt được chức vô_địch , nhưng điều đó chẳng làm lu_mờ vị_trí độc_tôn của ông <PER>Bảy</PER> suốt 30 năm trời .
+2279	Những trận đấu làm nên huyền_thoại <PER>Võ Văn Bảy</PER>
+2280	Năm 1969 , sau sự_kiện <PER>Võ Văn Thành</PER> đoạt HCV đơn nam SEAP Games , <ORG>Liên_đoàn Quần_vợt Mỹ</ORG> có tặng cho <LOC>Sài_Gòn</LOC> một suất học_bổng vừa đi học vừa thi_đấu hai tháng tại <LOC>Mỹ</LOC> .
+2281	Ông xin được nhận suất ấy và đã nhận được câu trả_lời phũ_phàng từ <ORG>Tổng_cuộc Quần_vợt Sài_Gòn</ORG> : “ Già rồi , hãy nhường cho lớp trẻ ” !
+2282	Như bản_tính cố_hữu của mình , ông ngậm_tăm không nói lại một lời .
+2283	Nhưng trên sân bóng năm ấy , <PER>Bảy</PER> như một cơn đại_hồng_thuỷ cuốn phăng mọi chướng_ngại .
+2284	Một tay_vợt trẻ đang lên , đáng tuổi con ông là <PER>Dương Văn Minh</PER> đã bị ông quật ngã 3 - 0 chóng_vánh .
+2285	Vào chung_kết , <PER>Võ Văn Thành</PER> cũng cùng chung số_phận .
+2286	Nhưng khiếp nhất là chiến_thắng tại giải quốc_tế <LOC>Malaysia</LOC> 1969 ( một giải quần_vợt quốc_tế truyền_thống , rất có uy_tín , mở_rộng ra ngoài khu_vực <LOC>Đông_Nam_Á</LOC> ) .
+2287	Với giải này , vào bán_kết là <PER>Bảy</PER> , <PER>Thành</PER> và hai tay_vợt trẻ đang lên của <LOC>Úc</LOC> .
+2288	Ở trận bán_kết 1 , <PER>Elwyn McCabe</PER> 20 tuổi hạ <PER>Thành</PER> dễ_dàng .
+2289	Còn <PER>Syd Ball</PER> 19 tuổi thì thúc_thủ trước <PER>Bảy</PER> với gấp đôi tuổi mình .
+2290	Vào chung_kết , chẳng ai tin được <PER>Bảy</PER> chiến_thắng vì <PER>McCabe</PER> quá sung_mãn , là tay_vợt trẻ đang lên của <LOC>Úc</LOC> - một cường_quốc quần_vợt thế_giới lúc bấy_giờ .
+2291	Vậy_mà lão_tướng 38 tuổi với những cú đờmi vôlê sở_trường , những cú xỉa hai nách khôn_ngoan đã làm cho “ chú chuột_túi ” bở_hơi_tai , giành chiến_thắng ván đầu 6 - 4 .
+2292	Bước vào ván hai , <PER>Bảy</PER> đang dẫn 2 - 1 thì <PER>McCabe</PER> ném vợt bỏ ra ngoài sân , vừa đi vừa có cử_chỉ khiếm_nhã với khán_giả .
+2293	Lý_do , chàng_trai trẻ không kìm được cơn nóng_giận do bất_lực trước ông_già , đã vậy lại còn bị khán_giả chọc do liên_tục phải chạy qua chạy lại để đỡ những đường bóng hiểm của <PER>Bảy</PER> .
+2294	Khán_giả <LOC>Malaysia</LOC> không chỉ ủng_hộ <PER>Bảy</PER> vì tình đồng_hương khu_vực <LOC>Đông_Nam_Á</LOC> , vì ông lớn tuổi , tài_nghệ độc_đáo , mà_còn vì một hành_động hết_sức mã_thượng ở đầu trận .
+2295	Số_là ngay quả đầu_tiên , <PER>McCabe</PER> đánh bóng tốt nhưng trọng_tài lại cho rằng ra ngoài .
+2296	Lập_tức ở đường bóng thứ hai , <PER>Bảy</PER> chủ_động nâng bóng cho <PER>McCabe</PER> ... dứt_điểm gỡ 15 - 15 !
+2297	Phải mất đến hơn nửa giờ , ban tổ_chức mới thuyết_phục được <PER>McCabe</PER> ... trở_lại thi_đấu .
+2298	Lúc ấy , <PER>Bảy</PER> với tính điềm_tĩnh cố_hữu , ung_dung ngồi không_nói_không_rằng , đã thủng_thẳng trả_lời : “ Theo luật , tự_ý ngưng thi_đấu hơn nửa giờ là thua ” .
+2299	Ban tổ_chức không còn cách nào khác phải xử <PER>McCabe</PER> thua trận .
+2300	Chiến_thắng này đã giúp <PER>Bảy</PER> , 38 tuổi , qua_mặt luôn cả “ thần_đồng ” <PER>Trương Kim Hùng</PER> - tay_đua vừa chiến_thắng lẫy_lừng tại SEAP Games 1969 mới 18 tuổi , ở cuộc bầu_chọn lực_sĩ số một năm ấy .
+2301	Đầu năm 1970 , đội_tuyển <LOC>Mỹ</LOC> dự Davis Cup ghé sang <LOC>Sài_Gòn</LOC> thi_đấu giao_hữu .
+2302	Mặc_dù <PER>Bảy</PER> , <PER>Thành</PER> không thắng được trận nào , nhưng <PER>Ashe</PER> - tay_vợt hàng_đầu của đội <LOC>Mỹ</LOC> - sau chiến_thắng 2 - 0 ( 7 - 5 , 6 - 4 ) trước <PER>Bảy</PER> đã phải thốt lên : “ Tôi không_thể ngờ với tuổi_tác ấy mà ông_ta thi_đấu ngoan_cường như_vậy ” !
+2303	Ba tháng sau , đội_tuyển <LOC>Sài_Gòn</LOC> gặp <LOC>Indonesia</LOC> ở khuôn_khổ Davis Cup .
+2304	Lúc bấy_giờ , <LOC>Indonesia</LOC> là quốc_gia mạnh nhất khu_vực về quần_vợt .
+2305	Họ đưa sang ba tay_vợt , mà người già nhất là <PER>Sutarjo</PER> cũng nhỏ hơn <PER>Bảy</PER> 6 tuổi .
+2306	Nhưng chủ_lực là <PER>Widjojo</PER> nhỏ hơn <PER>Bảy</PER> 15 tuổi và <PER>Wijono</PER> nhỏ hơn 20 tuổi .
+2307	<LOC>Indonesia</LOC> đầu_tư rất mạnh cho hai tay_vợt trẻ này bằng cách tạo điều_kiện cho thi_đấu quốc_tế liên_tục tại <LOC>Mỹ</LOC> , <LOC>Úc</LOC> , <LOC>châu Âu</LOC> .
+2308	Họ đã đến <LOC>Sài_Gòn</LOC> với một tâm_trạng thoải_mái , tự_tin vào chiến_thắng .
+2309	Thế nhưng , kết_quả cuối_cùng là tuyển <LOC>Sài_Gòn</LOC> thắng 4 - 1 .
+2310	Trận thua duy_nhất là của <PER>Thành</PER> trước <PER>Wijono</PER> 2 - 3 ngay khi mở_đầu .
+2311	Tiếp_theo , một mình <PER>Bảy</PER> hạ cả hai niềm hi_vọng của <LOC>Indonesia</LOC> , trong đó trận thắng <PER>Wijojo</PER> được gọi là “ tàn_nhẫn ” , vì ông chỉ cho tay_vợt số một của khách có hai ván “ về xe ” ( 6 - 0 , 6 - 1 , 6 - 1 ) !
+2312	Chiến_thắng thứ ba là một trận đánh_đôi , và cuối_cùng , khi khách đã hoàn_toàn mất tinh_thần , <PER>Thành</PER> dễ_dàng đặt dấu chấm_hết bằng thắng_lợi 2 - 0 trước <PER>Widjojo</PER> .
+2313	Năm 1971 , <PER>Bảy</PER> đã bước vào tuổi tứ_tuần .
+2314	Gương_mặt vốn đã khắc_khổ nay còn khắc_khổ hơn với gánh nặng gia_đình ( bảy người con ) .
+2315	Tóc đã bắt_đầu bạc .
+2316	Mặt tràn những nếp nhăn .
+2317	Nhưng ông vẫn là tay_vợt chủ_lực của đội_tuyển <LOC>Sài_Gòn</LOC> khi tiếp đội <LOC>Nhật</LOC> đến thi_đấu tại <LOC>Xẹc_Tây</LOC> ( <LOC>Cung_văn_hoá Lao_động</LOC> bây_giờ ) .
+2318	Ông đã kỷ_niệm sinh_nhật tuổi 40 bằng một chiến_thắng rúng_động trước đương_kim vô_địch <LOC>châu Á</LOC> - <PER>Sakai</PER> 25 tuổi với tỉ_số 2 - 1 !
+2319	Năm 1984 , 53 tuổi nhưng ông <PER>Bảy</PER> vẫn là tay_vợt chủ_lực của <LOC>VN</LOC> .
+2320	<PER>Nguyễn Văn Long</PER> khi ấy mới chưa đầy 30 tuổi , đang rất sung_mãn , nhiều lần lăm_le soán ngôi ông nhưng bất_thành .
+2321	Chính vì_vậy , khi đoàn quần_vợt <LOC>Tiệp_Khắc</LOC> sang thi_đấu giao_hữu , ông vẫn là cây vợt chủ_lực và tiếp_tục cho khách - toàn là những đấu_thủ có_hạng của <LOC>Tiệp</LOC> , trẻ khoẻ - biết thế_nào là gừng già <LOC>VN</LOC> !
+2322	Sau chuyến ấy , lớp VĐV trẻ quần_vợt <LOC>VN</LOC> rên_xiết : “ Cậu <PER>Bảy</PER> mà còn đứng trên sân là tụi con còn xếp phía sau dài_dài ” !
+2323	Mủi_lòng , ông quyết_định giã_từ sân ximăng !
+2324	Dù có khá đông con nhưng ông <PER>Bảy</PER> cấm_tiệt các con đụng đến vợt .
+2325	Anh <PER>Võ Văn Hồng</PER> - con_trai đầu của ông - từng kể : “ Cứ thấy bóng tôi mon_men đến sân là ông đuổi thẳng_cánh ” .
+2326	Bởi , ông vinh_quang nhờ quần_vợt , nhưng cũng nghiệm ra rằng cái nghiệp thể_thao nó bạc_bẽo lắm .
+2327	Mặc_dù trở_thành một tay_vợt huyền_thoại như_thế , với vô_vàn thành_tích cao như_thế , nhưng cuộc_sống của ông nào có khá_giả gì .
+2328	Khi chiến_thắng , người_ta tung_hê được bao_lâu ?
+2329	Để rồi sau đó phải chiều_chiều xách vợt ra sân ... kiếm tiền nuôi con .
+2330	“ Bí_quyết ” trái cóc xanh
+2331	Trong một bài viết tả về chiến_thắng kỳ_diệu trước các tuyển_thủ <LOC>Tiệp_Khắc</LOC> , cố nhà_báo <PER>Chánh Trinh</PER> đã kể một chi_tiết : trong khi đối_thủ trẻ đến từ <LOC>châu Âu</LOC> trong những lúc giải_lao ngồi im_lặng thư_giãn , uống nước dinh_dưỡng , thì “ cậu <PER>Bảy</PER> ” len_lén ra phía đằng sau sân chiêu vội ngụm nước trà và rít lấy rít để một điếu <ORG>Đà_Lạt</ORG> ( một loại thuốc đen , nặng đô thời bao_cấp ) !
+2332	Còn ông <PER>Trần Phước Đặng</PER> - nguyên chủ_sự phòng TDTT quốc_tế thuộc <ORG>Tổng_nha Thanh_niên - thể_thao</ORG> của chính_quyền <LOC>Sài_Gòn</LOC> , từng nhiều lần tham_dự SEAP Games trong vai_trò quan_sát_viên - đã kể như sau : “ Ông <PER>Bảy</PER> có nhiều cái khác_thường lắm .
+2333	Đi thi_đấu ai cũng xơi nhiều trứng gà để bồi_dưỡng , riêng ông kỵ nhất loại này vì ăn vào là rất dễ bị vọp_bẻ !
+2334	Ở những khoảng giải_lao ngắn_ngủi giữa từng ván đấu , khi căng_thẳng chỉ cần dúi cho ông trái cóc , miếng thơm hoặc ổi là chơi tưng_bừng ngay .
+2335	Tôi nhớ tại <LOC>Malaysia</LOC> , <PER>Bảy</PER> đụng_độ <PER>Soulivanh</PER> ( <LOC>Lào</LOC> ) ở vòng hai .
+2336	Hết_sức vất_vả ông mới dẫn trước ván đầu với 8 - 6 .
+2337	Cảm_thấy đối_thủ này quá khó xơi , ông đưa_mắt ra_hiệu cho tôi và tôi biết ông cần gì .
+2338	Ngay_lập_tức , tôi ào ra đường , vẫy taxi đi lùng_sục mua cho được quả cóc .
+2339	Mất hơn nửa giờ tôi mới quay lại được sân , và khi ấy <PER>Bảy</PER> đã thua ở ván thứ hai , ông đang nằm dài trên sân cho bác_sĩ xoa_bóp vì có dấu_hiệu vọp_bẻ .
+2340	Nhưng sau khi xơi hết trái cóc , ông đĩnh_đạc xách vợt ra sân và nhập_cuộc ào_ạt như người vừa bước vào cuộc_chơi từ đầu trận và thắng ván ba 8 - 6 !
+2341	Nửa giờ sau , ông lại xách vợt ra sân cùng <PER>Võ Văn Thành</PER> dự nội_dung đánh đôi ” .
+2342	Xin_lỗi hương_hồn ông , đám hậu_sinh chúng_tôi không dám moi chuyện cũ để nói_xấu người quá_cố , nhưng quả là trong chuyện trai_gái , ông cũng là một cao_thủ chứ không phải kiêng_khem để kéo_dài tuổi xuân trên sân_quần .
+2343	Và đó cũng là một điều khác_thường .
+2344	Thật lạ , sau khi chính_thức gác vợt , sức_khoẻ ông lại suy_sụp thật nhanh .
+2345	Có_vẻ như với chiếc vợt trong tay , thời_gian chẳng làm gì được ông , nhưng khi rời vợt ông trở_thành một người bình_thường , không thoát khỏi cái qui_luật tạo_hoá “ sinh - lão - bệnh - tử ” !
+2346	Năm 2002 , ông đã chính_thức gục ngã trước đối_thủ lớn nhất của mình - thời_gian , ra đi ở tuổi 71 vì căn_bệnh ung_thư thanh_quản .
+2347	Vào dịp cuối năm , bốn ngành : điện_thoại , điện_lực , cấp và thoát nước lại xuất_hiện trên đường_phố ồ_ạt đào đường .
+2348	Nhiều mặt đường bị xẻ dọc , xẻ ngang ... gây rất nhiều phiền_phức cho người dân .
+2349	Theo <ORG>Phòng quản_lý giao_thông</ORG> thuộc <ORG>Sở Giao_thông công_chính TP. HCM</ORG> , tính đến tháng 9-2005 có hơn 300 vụ_việc vi_phạm qui_định đào đường nhưng vẫn không chấp_hành nộp phạt .
+2350	Vấn_nạn đào đường muôn_thuở này gây thiệt_hại to_lớn cho bộ_mặt ( và trật_tự ) đô_thị mà người gánh_chịu duy_nhất là người dân .
+2351	Thế nhưng chẳng có cơ_quan quản_lý nhà_nước nào ra_tay xử_lý .
+2352	<LOC>Đường Trần Huy Liệu</LOC> : Không kém gì ông thoát nước thi_công bê_bối , ống cấp_nước cũng đang cắt , xẻ con <LOC>đường Trần Huy Liệu</LOC> ( <LOC>Q. Phú_Nhuận</LOC> ) nham_nhở .
+2353	Dọc tuyến đường đêm nào cũng đào lên đến sáng hôm sau được lấp gạch sơ_sài , làm bụi bay mù_mịt .
+2354	Tại ngã tư <LOC>Trần Huy Liệu</LOC> - <LOC>Nguyễn Trọng Tuyển</LOC> , vừa lấp xuống lại bị đào lên lần hai sửa_chữa đường_ống rồi để đó hơn một tuần nay .
+2355	Còn công_trình thoát nước trên <LOC>đường An_Bình</LOC> ( <LOC>Q. 5</LOC> ) đơn_vị thi_công đào nát mặt đường , hàng chục đường_ống cấp_nước cho các hộ dân bị bể , gạch đá , xe đào để ngổn_ngang khắp_nơi .
+2356	Hiện_nay nhiều đoạn đường bị xuống_cấp .
+2357	Tại hai tuyến đường <LOC>Mai Lão Bạng</LOC> và <LOC>Trần Văn Dư</LOC> ( <LOC>Q. Tân_Bình</LOC> ) , ống cấp_nước đào lên lắp_đặt đường_ống , nay đến ống điện_thoại lại đè tuyến đường mà xẻ dọc , xẻ ngang ...
+2358	Công_trình đào đường thoát nước trên <LOC>đường Tô Hiến Thành</LOC> và tuyến <LOC>đường Cách_Mạng Tháng_Tám</LOC> ( <LOC>Q. 10</LOC> ) do <ORG>Công_ty Công_trình hàng_không</ORG> thi_công .
+2359	Toàn_bộ công_trình chiếm gần hết tuyến đường , ngày nào cũng xảy ra kẹt xe .

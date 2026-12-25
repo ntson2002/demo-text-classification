@@ -172,7 +172,7 @@ for (const m of DATA.models) {
   });
   const nEnt = DATA.gold.reduce((a, s) => a + s.length, 0);
   $("sub").textContent = `Tập ${DATA.split}: ${N} câu, ${nEnt} thực thể. Điểm tính ở mức thực thể (đúng cả vị trí lẫn loại). ` +
-    `Dữ liệu lấy từ results/ner_predictions/, tạo lúc ${DATA.built}.`;
+    `Dữ liệu lấy từ results/${DATA.source || "ner_predictions"}/, tạo lúc ${DATA.built}.`;
 })();
 
 // ---- điều khiển
@@ -282,7 +282,7 @@ function render() {
   if (!ids.length) list.append(el("div", "empty", "Không có câu nào khớp với bộ lọc."));
   let doc = null;
   for (const i of ids) {
-    if (DATA.doc[i] !== doc) { doc = DATA.doc[i]; list.append(el("div", "doc", "Văn bản " + doc)); }
+    if (DATA.doc && DATA.doc[i] !== doc) { doc = DATA.doc[i]; list.append(el("div", "doc", "Văn bản " + doc)); }
     list.append(sentence(i));
   }
   $("info").textContent = `${state.ids.length} câu khớp · trang ${state.page + 1}/${pages}`;

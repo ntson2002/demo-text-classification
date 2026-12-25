@@ -1,0 +1,236 @@
+944	Kể từ khi thể_thao <LOC>VN</LOC> mở_cửa vào cuối thập_niên 1980 đến nay , chúng_ta bắt_đầu làm_quen với việc các VĐV nổi_tiếng xuất_hiện trên truyền_hình , báo_chí để quảng_cáo cho các thương_hiệu .
+945	VĐV được xem là đầu_tiên ký hợp_đồng quảng_cáo là võ_sĩ <PER>Trần Quang Hạ</PER> sau khi đoạt HCV taekwondo Asiad <LOC>Hiroshima</LOC> .
+946	Tuy_nhiên , chẳng có hợp_đồng nào danh_giá bằng hợp_đồng của <PER>Mai Văn Hoà</PER> ...
+947	French Style - <PER>Mai Văn Hoà</PER>
+948	<ORG>Butterfly</ORG> là nhãn_hiệu số_một thế_giới từ xưa đến nay về mọi vật_dụng phục_vụ môn bóng_bàn .
+949	Vào thời_điểm thập_niên 1950 , <ORG>Butterfly</ORG> có mười loại vợt phục_vụ dân chơi bóng_bàn khắp thế_giới .
+950	Mỗi một kiểu vợt như_thế phù_hợp cho một trường_phái chơi bóng khác nhau .
+951	Như tay_vợt <PER>Lê Văn Tiết</PER> chơi loại Kenny Style , <PER>Mai Văn Hoà</PER> thì chơi French Style , những tay_vợt cầm vợt theo kiểu “ cầm thìa ” thì xài Japanese Style ...
+952	Tuy_nhiên , trong cả mười kiểu vợt của <ORG>Butterfly</ORG> lưu_hành trên khắp thế_giới lúc đó duy_nhất chỉ có kiểu French Style là trên cán vợt có chữ_ký của danh_thủ <PER>Mai Văn Hoà</PER> !
+953	Chữ_ký danh_giá này đã đem lại cho ông <PER>Hoà</PER> bao_nhiêu ?
+954	Ông <PER>Lê Văn Tiết</PER> , một người cũng được <ORG>Butterfly</ORG> giới_thiệu trong cuốn chào_hàng của mình một_cách trang_trọng , bảo rằng : “ Tôi không biết anh <PER>Hoà</PER> thì thế_nào , phần mình , <ORG>Butterfly</ORG> có xin phép giới_thiệu tên_tuổi , cách cầm vợt của tôi trên cuốn sách của họ và đổi lại họ trang_bị toàn_bộ dụng_cụ thi_đấu , tập_luyện cho tôi ” .
+955	Còn ông <PER>Trần Cảnh Đến</PER> - em ruột ông <PER>Trần Cảnh Được</PER> , và cũng là một tay_vợt có_hạng sau_này của bóng_bàn <LOC>VN</LOC> - cho biết : “ Tôi với anh <PER>Hoà</PER> thân lắm .
+956	Ảnh chơi thân với anh <PER>Được</PER> và xem tôi như em ruột .
+957	Sự_nghiệp bóng_bàn của tôi có được là nhờ học từ anh <PER>Hoà</PER> .
+958	Tôi nhớ vào thời_điểm đó anh <PER>Hoà</PER> nghèo lắm , gia_đình cả chục người con mà tính ảnh lại rất phong_lưu .
+959	<PER>Hikosuke Tamasu</PER> - chủ_tịch <ORG>Tập_đoàn Butterfly</ORG> - trong cuốn hồi_ký Những bài hát về tình hữu_nghị thế_giới viết về cuộc_đời gắn_bó với bóng_bàn của mình ( xuất_bản năm 1993 ) đã có một đoạn nhắc đến <PER>Mai Văn Hoà</PER> : “ Bóng_bàn đã mang đến cho tôi những người bạn quí trên khắp thế_giới , trong đó có các ông <PER>Mai Văn Hoà</PER> , <PER>Trần Cảnh Được</PER> ... của <LOC>VN</LOC> .
+960	Họ là những người đã làm nên sự_kiện mà không một <MISC>người Nhật</MISC> nào yêu bóng_bàn có_thể quên được vào năm 1958 .
+961	Nhưng thật đáng tiếc ông <PER>Hoà</PER> mất quá sớm .
+962	Tôi đã bàng_hoàng khi nghe tin ông ấy mất ... ” .
+963	Sau chuyến đoạt HCV Asiad , anh có khoe với tôi rằng buồn_ngủ thì gặp được chiếu_manh , đang nợ_nần tứ giăng với các chú Chà_và ( từ mà người <LOC>Sài_Gòn</LOC> gọi các thương_gia <MISC>người Ấn</MISC> lúc bấy_giờ - NV ) thì nhận được lời đề_nghị của ông chủ <ORG>Butterfly</ORG> là <PER>Hikosuke Tamasu</PER> về việc khắc chữ_ký lên cán vợt loại French Style mà ảnh sử_dụng .
+964	Ảnh không cho biết hợp_đồng này trị_giá bao_nhiêu nhưng tôi nghĩ là rất lớn , cũng phải vài ngàn đôla <LOC>Mỹ</LOC> , một khoản tiền rất lớn lúc bấy_giờ nên ảnh đã trang_trải được nợ_nần ” .
+965	“ Vạn_lý_trường_thành ” …
+966	Bóng_bàn ra_đời vào khoảng thế_kỷ 19 bởi các nhà quí_tộc <LOC>Anh</LOC> ghiền môn quần_vợt đã chế ra để chơi trong những lúc thời_tiết mưa_dầm , bão_tố .
+967	Riêng tại <LOC>VN</LOC> , bóng_bàn theo chân các lính viễn_chinh <LOC>Pháp</LOC> du_nhập đến đất_nước hình chữ S này khoảng năm 1920 .
+968	Ngày ấy , nó là một trò_chơi dành cho tầng_lớp thượng_lưu , sử_dụng để làm phương_tiện giải_trí , giao_lưu tiếp_xúc với các ông tây bà đầm .
+969	Song dần_dần bóng_bàn trở_thành một môn thể_thao bình_dân , được giới học_trò ưa_chuộng , để rồi năm 1930 đã bắt_đầu có những giải đấu tranh tài ở từng <LOC>miền Bắc</LOC> - <LOC>Trung</LOC> - <LOC>Nam</LOC> .
+970	Đến năm 1933 , một giải đấu qui_mô nhất đã được tổ_chức là tranh chức vô_địch <LOC>Đông_Dương</LOC> , và một <MISC>người Việt</MISC> ở <LOC>Campuchia</LOC> đã đoạt chức vô_địch là ông <PER>Đặng Tất</PER> .
+971	Nhưng những gì mà bóng_bàn <LOC>VN</LOC> có được ở lúc sơ_khai ấy còn có khoảng_cách rất xa so với trình_độ thế_giới .
+972	Cụ_thể là vào năm 1938 , một đoàn bóng_bàn <LOC>Hungary</LOC> đã đến <LOC>Sài_Gòn</LOC> thi_đấu giao_hữu , trong đó có cựu vô_địch thế_giới <PER>Miklos Szabados</PER> .
+973	Tranh tài với các tay_vợt khách , đại_diện làng bóng nhựa <LOC>VN</LOC> gồm <PER>Ngọc Sơn</PER> đến từ <LOC>Hà_Nội</LOC> , <PER>Nguyễn Đình Thi</PER> đến từ <LOC>Nam_Định</LOC> và cặp <PER>Nguyễn Văn Khai</PER> , <PER>Trương Vĩnh Các</PER> của <LOC>Sài_Gòn</LOC> .
+974	Đội chủ nhà đã thua cả bốn trận đơn nhưng màn trình_diễn của <PER>Szabados</PER> đã làm ngây_ngất giới mộ_điệu .
+975	Ông <PER>Mai Duy Diễn</PER> - phó_chủ_tịch <ORG>Liên_đoàn Bóng_đá VN</ORG> : " Năm 1958 , khi ấy tôi vừa 16 tuổi , đã bắt_đầu theo nghiệp bố - ông <PER>Mai Duy Dưỡng</PER> , vô_địch bóng_bàn <LOC>Đông_Dương</LOC> , được vào đội_tuyển bóng_bàn <LOC>miền Bắc</LOC> .
+976	Qua báo_chí , chúng_tôi đã nghe được chiến_thắng của các anh <PER>Hoà</PER> , <PER>Tiết</PER> , <PER>Được</PER> và phải nói là hết_sức tự_hào .
+977	Dù đất_nước bị chia_cắt nhưng chiến_thắng thể_thao của những VĐV <LOC>miền Nam</LOC> hay <LOC>miền Bắc</LOC> thì cũng thế thôi , đều là niềm tự_hào của <MISC>người Việt</MISC> mình cả .
+978	Tôi không được xem anh <PER>Hoà</PER> thi_đấu chứ một_vài đàn_anh như anh <PER>Dương Kỳ Hưng</PER> đã xem hồi anh <PER>Hoà</PER> ra <LOC>Hải_Phòng</LOC> , <LOC>Hà_Nội</LOC> biểu_diễn vào năm 1952 và ai cũng xem là thần_tượng .
+979	Cho đến tận sau_này , khi đất_nước thống_nhất , trong những lần xuất_ngoại đi hội_họp bóng_bàn thế_giới , rất nhiều người khi nghe tên tôi đã vội đến hỏi_thăm có phải là anh_em với ông <PER>Mai Văn Hoà</PER> không .
+980	Bởi họ cứ nghe đến " Mai " là nghĩ lập_tức đến <PER>Mai Văn Hoà</PER> dù chúng_tôi không bà_con gì cả .
+981	Việc mấy chục năm trước mà vẫn còn được thế_giới nhớ và nhắc đến là thật đáng tự_hào " .
+982	Màn trình_diễn của các tay_vợt <LOC>Hungary</LOC> đã khiến bóng_bàn phát_triển mạnh_mẽ tại <LOC>Sài_Gòn</LOC> khi các lò mọc lên như nấm .
+983	Song phải đến gần chục năm sau - năm 1947 , khi hai anh_em <PER>Mai Văn Chất</PER> - <PER>Mai Văn Hoà</PER> hồi_hương từ <LOC>Campuchia</LOC> về thì bóng_bàn <LOC>VN</LOC> mới bắt_đầu gặt_hái được những chiến_thắng đáng khích_lệ .
+984	Đầu_tiên là tại cuộc viễn_du của hai tay_vợt hàng đầu nước <LOC>Pháp</LOC> lúc ấy gồm <PER>Michel Haguenauer</PER> và <PER>Guy Amouretti</PER> .
+985	Cả hai sau một loạt trận thắng như chẻ_tre đã bị giội nước_lạnh bởi thất_bại 2 - 3 của <PER>Amouretti</PER> trước <PER>Mai Văn Hoà</PER> - người có lối chơi cắt bóng chắc như một bức tường đồng .
+986	Những người yêu thể_thao <LOC>VN</LOC> ngày ấy , nay đều đến tuổi thất_thập_cổ_lai_hi , bảo rằng đấu_thủ nào gặp <PER>Mai Văn Hoà</PER> cũng nản bởi đánh với ông như đánh với ... tường !
+987	Đập , “ tiu ” ... cỡ nào ông cũng đỡ được .
+988	Chính vì_thế nên không chỉ có báo_chí trong nước , mà ngay nước_ngoài cũng đặt cho <PER>Mai Văn Hoà</PER> biệt_danh là “ Vạn_lý_trường_thành ” của bóng_bàn thế_giới .
+989	Thành_tích của ông không chỉ là HCV đồng_đội Asiad 1958 , mà năm ấy còn đoạt luôn HCV đôi nam khi đứng cặp cùng <PER>Trần Cảnh Được</PER> đã hạ đôi <PER>Li Kou Tin</PER> - <PER>Son Ying Chen</PER> ( <LOC>Đài_Loan</LOC> ) 3 - 1 trong trận chung_kết .
+990	Hay trước đó , liên_tiếp hai năm liền 1953 và 1954 ông đã đoạt HCV đơn nam <LOC>châu Á</LOC> .
+991	Trong bảng xếp_hạng cá_nhân của bóng_bàn thế_giới năm 1959 mà <LOC>VN</LOC> đã đoạt HCĐ , <PER>Mai Văn Hoà</PER> được xếp_hạng thứ 12 .
+992	Đáng tiếc thay con_người tài_năng đó đã ra đi ở tuổi 45 , sau một tai_nạn giao_thông trên <LOC>đường Yên_Đổ</LOC> ( nay là <LOC>Lý Chính Thắng</LOC> ) vào năm 1971 .
+993	Các con của ông không ai theo nghiệp bóng_bàn nhưng những người cháu ( con chị ruột ) lấy theo họ “ Mai ” của mẹ thì theo_đuổi nghiệp banh nhựa .
+994	Và hiện_nay hai tay_vợt nữ vào loại hàng_đầu <LOC>VN</LOC> là <PER>Mai Hoàng Mỹ Trang</PER> và <PER>Mai Xuân Hằng</PER> là cháu gọi ông <PER>Mai Văn Hoà</PER> là ông cậu .
+995	Âu cũng là một_chút an_ủi cho ông nơi miền cực_lạc ...
+996	Trong sự_nghiệp lẫy_lừng của mình có một câu_chuyện về <PER>Mai Văn Hoà</PER> mà tôi được nghe từ nhỏ và bán_tín_bán_nghi không biết có thật không ...
+997	Danh_thủ <PER>Mai Văn Hoà</PER> nằm_xuống đã mang theo bí_mật về những quả giao_bóng trơn_tuột như bôi mỡ !
+998	Hôm_nay , chúng_tôi đi tìm lời giải_đáp từ những người cùng thời ...
+999	Kẻ bảo có , người nói không ...
+1000	Tuyệt_chiêu để đưa ông <PER>Mai Văn Hoà</PER> trở_nên một danh_thủ khét_tiếng thế_giới chính là những quả cắt , khả_năng đón đỡ bóng đến mức siêu_phàm .
+1001	Một cây_bút thể_thao ngày ấy đã viết : “ Lối chơi của <PER>Hoà</PER> là thủ mãi để thắng .
+1002	Thắng nhờ đối_phương không còn đủ kiên_nhẫn ... ” !
+1003	Nhưng , hồi nhỏ tôi đã được nghe cha mình cùng nhiều bậc trưởng_thượng khác kể về một huyền_thoại của <PER>Mai Văn Hoà</PER> là ông thường có những quả giao_bóng rất hiểm_ác vào những thời_điểm quyết_định .
+1004	Trong làng thể_thao <LOC>VN</LOC> ngày ấy , người_ta gọi đó là cú giao_bóng “ biăngtin ” !
+1005	“ Biăngtin ” là tên gọi loại sáp bôi tóc cho bóng mượt , được các quí ông thời ấy rất ưa dùng .
+1006	Danh_thủ <PER>Mai Văn Hoà</PER> cũng có một đầu tóc láng mướt nhờ biăngtin mà người_ta thường ví là ruồi đậu xuống đó sẽ trượt chân té !
+1007	Và lời đồn bảo rằng ở những thời_điểm quyết_tử , khi cầm giao_bóng , ông đưa tay vuốt nhẹ đầu một cái .
+1008	Sau đó bàn_tay vê tròn quả bóng để tráng cho nó một lớp biăngtin .
+1009	Tiếp đến , những quả giao_bóng lúc ấy đều rất đơn_giản , không hiểm_hóc .
+1010	Đối_phương lập_tức tưởng_bở giật ngay .
+1011	Nhưng bóng trơn quá khiến nó tuột luốt không_đâu_vào_đâu cả , và thế_là thua !
+1012	Ông <PER>Trần Cảnh Đến</PER> - một người thân_thiết với ông <PER>Hoà</PER> - đã cực_lực phản_bác điều đó , ông bảo người_ta ganh anh <PER>Hoà</PER> nên nói thế .
+1013	Ông <PER>Trần Cảnh Được</PER> - một đồng_đội của ông <PER>Hoà</PER> , hiện ở <LOC>Mỹ</LOC> - cũng khẳng_định không có chuyện đó .
+1014	Bởi các VĐV đẳng_cấp cao thế_giới đâu phải tay mơ để anh <PER>Hoà</PER> làm được điều đó !
+1015	Nhưng ông <PER>Lê Văn Tiết</PER> thì lại bảo rằng có .
+1016	Ông nói : “ Dĩ_nhiên anh <PER>Hoà</PER> đâu có xài thường_xuyên .
+1017	Chỉ ở những thời_điểm cực_kì quan_trọng mới tung chiêu đó ra thôi .
+1018	Sau_này các đối_thủ <LOC>Nhật_Bản</LOC> , <LOC>Hong_Kong</LOC> ... cũng nghe đồn về chuyện này nên khi thi_đấu với anh <PER>Hoà</PER> , họ thường_xuyên đòi kiểm_tra bóng trước khi anh <PER>Hoà</PER> giao .
+1019	Tôi cho rằng nếu chuyện đó là thật thì cũng không làm lu_mờ chút nào tài_năng của anh <PER>Hoà</PER> , bởi đó chỉ là một_chút mánh_lới trong thể_thao thôi mà .
+1020	Vả_lại làm_gì có chuyện sử_dụng chiêu đó để thắng người_ta mãi được ” .
+1021	Chuyến xuất_ngoại đầu_tiên của bóng_bàn <LOC>VN</LOC> là vào tháng 12-1949 .
+1022	Đoàn gồm có <PER>Mai Văn Chất</PER> ( thủ_quân ) , <PER>Mai Văn Hoà</PER> , <PER>Trần Văn Liễu</PER> , <PER>Trần Quang Nhụy</PER> và <PER>Phó Đức Huy</PER> .
+1023	Sau nửa tháng cùng tàu Marseillais lênh_đênh trên biển , đoàn đã đến <LOC>Paris</LOC> ngày 2-1-1950 và thực_hiện một chuyến thi_đấu tại <LOC>Pháp</LOC> và <LOC>Hà_Lan</LOC> khá thành_công .
+1024	Tiếp đến , đoàn <LOC>VN</LOC> dự giải vô_địch bóng_bàn thế_giới , nhưng do mới lần đầu dự giải nên không được thi_đấu đồng_đội mà chỉ được chơi ở giải đơn , đôi .
+1025	Tất_cả đều lọt qua vòng một , sau đó chỉ còn <PER>Chất</PER> , <PER>Nhụy</PER> vào vòng ba nhưng cũng đã dừng bước .
+1026	Câu_chuyện của “ <PER>Xí Được</PER> ”
+1027	Trong bộ tam làm_nên chiến_thắng lẫy_lừng của năm 1958 , ngoài ông <PER>Mai Văn Hoà</PER> , nhân_vật thứ hai là ông <PER>Trần Cảnh Được</PER> hiện sinh_sống tại <LOC>San Jose</LOC> ( <LOC>bang California</LOC> , <LOC>Mỹ</LOC> ) .
+1028	Cách đây hai năm , <ORG>Hội Người Việt tại Cali</ORG> đã tổ_chức mừng thọ ông 70 tuổi .
+1029	Lật lại những tư_liệu cũ là báo_chí thể_thao ngày ấy , tôi không khỏi thắc_mắc khi trong đội_hình tuyển bóng_bàn <LOC>VN</LOC> dự Asiad 1958 hay Giải vô_địch bóng_bàn thế_giới 1959 tại <LOC>Dormund</LOC> ( <LOC>Đức</LOC> ) có tờ viết là <PER>Trần Cảnh Đức</PER> , có tờ lại viết là <PER>Trần Cảnh Được</PER> ?
+1030	Ông <PER>Đến</PER> - em_trai của ông <PER>Được</PER> - vừa cười vừa kể rõ nguồn_cơn chuyện này như sau : “ Anh <PER>Được</PER> có_lẽ là VĐV đầu_tiên của <LOC>VN</LOC> khai man tên đó !
+1031	Hồi nhỏ , ba tôi cấm chơi bóng_bàn .
+1032	Mà bọn tôi thời đó mê anh_em nhà <PER>Mai Văn Chất</PER> - <PER>Mai Văn Hoà</PER> dữ lắm .
+1033	Đã vậy , học ở <ORG>Trường Taberd</ORG> mấy thầy cũng dạy chơi bóng_bàn nên ghiền luôn .
+1034	Vì_vậy , anh <PER>Được</PER> không dám đăng_kí thi_đấu với tên thật vì sợ đến tai ba tôi nên tự đổi tên <PER>Được</PER> thành <PER>Đức</PER> ” .
+1035	Còn ông <PER>Được</PER> , trong một cuộc trò_chuyện qua điện_thoại đã kể cho nghe : “ Tôi là dân <LOC>Hội_An</LOC> , nhưng ông_bà_cụ thân_sinh đã vào <LOC>Sài_Gòn</LOC> lập_nghiệp từ khi bọn tôi chưa ra_đời .
+1036	Có_điều mấy anh_chị của tôi đều sinh tại <LOC>Sài_Gòn</LOC> , chỉ mỗi mình tôi sinh tại <LOC>Hội_An</LOC> .
+1037	Số_là không hiểu sao trước tôi , tất_cả mấy người anh đều mất sớm .
+1038	Vì_thế khi mang bầu tôi , hai ông_bà thân_sinh đã quyết_định về sinh tại <LOC>Hội_An</LOC> rồi gửi cho người bác ruột nuôi đến năm sáu tuổi mới vào lại <LOC>Sài_Gòn</LOC> .
+1039	Vì khó_khăn như_thế nên ông_bà_cụ mới đặt tên là “ <PER>Xí Được</PER> ” !
+1040	“ <PER>Xí Được</PER> ” không thủ tốt như <PER>Hoà</PER> , không tấn_công hay bằng ông <PER>Tiết</PER> nhưng lại rất đều .
+1041	Đến độ <PER>Bergman</PER> - một tay_vợt <MISC>người Anh</MISC> gốc <LOC>Áo</LOC> từng hai lần vô_địch thế_giới vào cuối thập_niên 1940 , và không ít lần là bại_tướng dưới tay <PER>Xí Được</PER> - đã phải từng thốt lên : “ <PER>Được</PER> là tay_vợt đều nhất mà tôi được biết ” !
+1042	Thành_tích quốc_tế của ông <PER>Được</PER> cũng thật đáng nể : ngoài việc cùng <PER>Hoà</PER> , <PER>Tiết</PER> ... đoạt HCV Asiad 1958 , năm 1953 dự Giải vô_địch <LOC>châu Á</LOC> tại <LOC>Tokyo</LOC> , ông đánh cặp với <PER>Mai Văn Hoà</PER> và đoạt HCV đôi nam ( giải này ông <PER>Hoà</PER> vô_địch đơn ) .
+1043	Cặp đôi <PER>Hoà</PER> - <PER>Được</PER> ngày ấy khét_tiếng thế_giới khi một người phòng_thủ tốt và một người tấn_công giỏi , đặc_biệt với cú sở_trường bạt trái và rờ-ve đầu vợt .
+1044	Họ là một đôi bạn_thân cả ngoài đời , dù xét về tuổi_tác thì ông thua <PER>Hoà</PER> đến bảy tuổi .
+1045	Bốn năm sau , cặp <PER>Hoà</PER> - <PER>Được</PER> lại một lần nữa đoạt HCV đôi nam <LOC>châu Á</LOC> , và cũng giải này họ cùng với <PER>Trần Văn Liễu</PER> đoạt thêm HCV đồng_đội nam .
+1046	Năm 1959 , ông cùng <PER>Hoà</PER> , <PER>Tiết</PER> đoạt HCĐ đồng_đội nam thế_giới .
+1047	Thành_tích cuối_cùng của ông là chiếc HCV đồng_đội SEAP Games 1959 .
+1048	Điều thú_vị là ở giải này , người đồng_đội mới của ông là em_trai <PER>Trần Cảnh Đến</PER> .
+1049	Ông <PER>Nguyễn Thế Hùng</PER> - cựu HLV trưởng đội_tuyển bóng_bàn <LOC>VN</LOC> - cho biết hạnh_phúc lớn nhất của đời mình là được xem <PER>Mai Văn Hoà</PER> thi_đấu hồi năm 1952 khi ra biểu_diễn tại <LOC>Hải_Phòng</LOC> .
+1050	Năm 1990 , dự Asiad <LOC>Bắc_Kinh</LOC> , ông thật_sự bàng_hoàng khi <ORG>Đài_phát_thanh Trung_Quốc</ORG> bình_luận về môn bóng_bàn ở đấu_trường Asiad đã nhắc lại <PER>Mai Văn Hoà</PER> , <PER>Trần Cảnh Được</PER> , <PER>Lê Văn Tiết</PER> của 32 năm trước với vẻ đầy ngưỡng_mộ .
+1051	Đặc_biệt họ ca_ngợi <PER>Mai Văn Hoà</PER> là tay_vợt tiêu_biểu nhất của lịch_sử bóng_bàn thế_giới về lối đánh phòng_thủ .
+1052	Nước_mắt tuổi 72 ...
+1053	Tôi gọi điện cho ông <PER>Được</PER> vào khoảng 6 g sáng bên <LOC>Mỹ</LOC> .
+1054	Đang còn vẻ ngái_ngủ , nhưng giọng ông trở_nên thật hoạt_bát khi nghe hỏi đến chuyện bóng_bàn .
+1055	Ông hào_hứng : “ Đã gần nửa thế_kỉ rồi nhưng tôi vẫn còn nhớ như in chiến_thắng năm 1958 .
+1056	Tự_hào lắm ...
+1057	Các bạn biết không , có hai câu_chuyện mà tôi không bao_giờ quên .
+1058	Thứ nhất , các bạn có biết đội <LOC>Nhật</LOC> tin vào chiến_thắng đến mức nào không ?
+1059	Họ chẳng thèm chuẩn_bị quốc_thiều đội khách khi trao huy_chương vì cho rằng không_thể có chuyện đó .
+1060	Thứ hai , ngày hôm_sau ra phố , người dân <LOC>Tokyo</LOC> gặp ai mà họ nghĩ là <MISC>người Việt</MISC> cũng đều chặn lại xin chữ_kí .
+1061	Đến độ nhiều VĐV nước khác khi được chặn lại cũng nhận mình là <MISC>người VN</MISC> để tặng chữ_kí ( cười ) ” .
+1062	* Nghe nói cũng nhờ bóng_bàn mà ông có một mối tình đẹp với một thiếu_nữ <LOC>Hà_Nội</LOC> ?
+1063	- Đúng vậy , năm 1952 , ĐKVĐ <LOC>châu Á</LOC> <PER>Tiết Thuỷ Sơ</PER> ( <LOC>Hong_Kong</LOC> ) cùng <PER>Fujii</PER> ( <LOC>Nhật</LOC> - hai lần vô_địch thế_giới ) cùng sang <LOC>Sài_Gòn</LOC> thi_đấu .
+1064	Sau đó tất_cả chúng_tôi cùng ra thi_đấu biểu_diễn ở <LOC>Hải_Phòng</LOC> , <LOC>Hà_Nội</LOC> .
+1065	Tại <LOC>Hà_Nội</LOC> , tôi đã quen với <PER>Kim Chi</PER> lúc ấy là ca_sĩ với tên <PER>Thuỳ Dương</PER> .
+1066	Năm 1953 cô ấy vào <LOC>Sài_Gòn</LOC> và chúng_tôi đã cưới nhau ( bà <PER>Chi</PER> hiện đã mất - NV ) .
+1067	* Cuộc_sống của ông giờ_đây có còn chỗ nào cho bóng_bàn ?
+1068	- Ôi , ở đất <LOC>Mỹ</LOC> này người_ta không thích môn thể_thao nhẹ_nhàng như bóng_bàn .
+1069	Họ chỉ thích những môn gì mạnh_bạo , bạo_lực và kiếm ra tiền thôi .
+1070	Nhiều lúc ghiền quá thì cũng đi qua nước này nước nọ để xem mấy giải có tiếng_tăm .
+1071	Câu_chuyện của chúng_tôi thỉnh_thoảng lại xen vào những tiếng sụt_sịt .
+1072	Giọng ông <PER>Được</PER> trầm hẳn đi : “ Tôi không ngờ đã gần nửa thế_kỉ rồi mà các bạn vẫn còn nhớ đến chúng_tôi .
+1073	Cảm_động lắm ...
+1074	Cảm_động lắm ... ” .
+1075	* * *
+1076	Thật thú_vị , các siêu_sao bóng_bàn <LOC>VN</LOC> đều không có ai đơn_lẻ cả .
+1077	Như nhà họ Mai , bên cạnh <PER>Hoà</PER> là <PER>Chất</PER> ; nhà họ Trần thì sau <PER>Được</PER> là <PER>Đến</PER> ; nhưng nói về gia_đình thì chẳng có ai qua được nhà họ Lê , mở_đầu là <PER>Lê Văn Tiết</PER> - người mà ngay cả báo_chí nước_ngoài cũng phải xưng_tụng là một “ kì_quan ” ...
+1078	Đã 66 tuổi nhưng trông ông vẫn còn rất tráng_kiện , sáng_sáng vẫn cưỡi xe Dream chở vợ đi ăn sáng .
+1079	Gia_cảnh khá_giả , nhưng chiều_chiều ông vẫn chạy xe trên chục cây_số từ <LOC>quận Tân_Phú</LOC> ra đến gần <LOC>Lăng_Ông</LOC> ( <LOC>TP. HCM</LOC> ) để dạy kèm bóng_bàn .
+1080	Ông bảo : “ Ở nhà không làm gì hư người .
+1081	Đi dạy kèm vừa thoả nỗi nhớ vợt , nhớ bóng ; vừa khoẻ người và cũng vừa kiếm đồng_ra_đồng_vào ăn sáng ” .
+1082	Ông là <PER>Lê Văn Tiết</PER> , người từng được cây_bút <PER>Robert Journal</PER> ( <ORG>báo J.E.O</ORG> ) và tờ <ORG>Nhật_Bản Thời_Luận</ORG> gọi là “ kỳ_quan của bóng_bàn thế_giới ” ...
+1083	“ Hãy coi_chừng <PER>Lê Văn Tiết</PER> ! ”
+1084	Một năm sau chiến_thắng ở Asiad 1958 , đoàn <LOC>VN</LOC> lên_đường đi <LOC>Dortmund</LOC> ( <LOC>Đức</LOC> ) dự giải vô_địch bóng_bàn thế_giới .
+1085	Sau trận thắng đội <LOC>Anh</LOC> , nhà_báo <PER>Huyền Vũ</PER> cùng tháp_tùng đã tường_thuật như sau : “ Anh_chàng cao_lêu_nghêu <PER>Johnny Leach</PER> , cựu vô_địch thế_giới 1949 - 1951 , là một trong sáu tay_vợt hàng_đầu thế_giới , đương_kim vô_địch <LOC>Anh</LOC> , sau trận thua <LOC>VN</LOC> đã vừa lau mồ_hôi trán vừa lắc_đầu thở ra .
+1086	Anh_ta cho biết nếu chẳng có gì xui_xẻo bất_ngờ , đoàn <LOC>VN</LOC> sẽ đứng đầu bảng D .
+1087	Đặc_biệt hãy coi_chừng <PER>Tiết</PER> .
+1088	Tôi từng sang <LOC>VN</LOC> ăn_thua qua_lại với <PER>Hoà</PER> , <PER>Được</PER> nhiều lần nhưng chưa thấy đấu_thủ nào khó_chịu như <PER>Tiết</PER> .
+1089	Đấu_thủ các nước hãy coi_chừng , <PER>Tiết</PER> có_thể làm chuyện lớn tại giải vô_địch thế_giới kỳ này lắm ” !
+1090	Đúng như <PER>Leach</PER> dự_đoán vế đầu , đoàn <LOC>VN</LOC> đã đứng đầu bảng D , trong đó trận thắng oanh_liệt nhất là hạ số_một <LOC>châu Âu</LOC> - đội <LOC>Tiệp_Khắc</LOC> .
+1091	Vào bán_kết còn bốn đội là <LOC>Nhật</LOC> , <LOC>VN</LOC> , <LOC>Trung_Quốc</LOC> và <LOC>Hungary</LOC> .
+1092	“ Oan_gia ngõ hẹp ” , đối_thủ của <LOC>VN</LOC> ở bán_kết là <LOC>Nhật</LOC> .
+1093	Sau thất_bại năm 1958 , đội <LOC>Nhật</LOC> đã quay_phim và nghiền_ngẫm lối chơi của các tay_vợt <LOC>VN</LOC> nhằm tìm cách khắc chế .
+1094	Đã vậy , căn_bệnh cố_hữu của các tay_vợt <LOC>VN</LOC> là thiếu ổn_định vì thể_lực không thật tốt , nên <LOC>Nhật</LOC> đã phục_thù thành_công với chiến_thắng 5 - 3 .
+1095	Đội <LOC>VN</LOC> chỉ đoạt HCĐ giải thế_giới , nhưng đó cũng đáng gọi là kỳ_tích của một nền bóng_bàn sinh_sau_đẻ_muộn .
+1096	Nên nhớ dự giải này có tất_cả 40 nước , trong đó <LOC>châu Á</LOC> chỉ có bốn đội được tham_gia là <LOC>VN</LOC> , <LOC>Nhật</LOC> , <LOC>Trung_Quốc</LOC> và <LOC>Hàn_Quốc</LOC> .
+1097	Rời <LOC>Đức</LOC> , tất_cả danh_thủ bóng_bàn thế_giới đến <LOC>Paris</LOC> tham_dự Giải quốc_tế <LOC>Pháp</LOC> 1959 .
+1098	Đây là một trong những giải uy_tín nhất thế_giới lúc bấy_giờ .
+1099	Và cái vế dự_đoán thứ hai của <PER>Leach</PER> giờ mới thành hiện_thực .
+1100	Trong khi các đàn_anh như <PER>Hoà</PER> , <PER>Được</PER> , <PER>Liễu</PER> đã sớm rơi_rụng thì <PER>Tiết</PER> đi thẳng một_mạch vào đến chung_kết gặp <PER>Murakami</PER> ( <LOC>Nhật</LOC> ) , người vừa đoạt HCV thế_giới đôi nam tại <LOC>Đức</LOC> .
+1101	<PER>Murakami</PER> đã dẫn <PER>Tiết</PER> 2 - 0 ( 21 / 17 , 21 / 15 ) và tưởng cầm_chắc chiến_thắng .
+1102	Tuy_nhiên , ở ván ba và tư , <PER>Tiết</PER> thay_đổi đấu_pháp và thắng lại liền hai ván ( 21 / 16 và 21 / 12 ) .
+1103	Bước vào ván quyết_định , <PER>Murakami</PER> dẫn trước 5 - 0 , rồi 10 - 5 nhưng <PER>Tiết</PER> đã bắt kịp 10 - 10 và bứt luôn để chiến_thắng với 21 - 17 .
+1104	Trong 5.000 khán_giả ngồi kín nhà_thi_đấu lúc ấy có khá đông Việt_kiều và mọi người đã trào nước_mắt vì hạnh_phúc .
+1105	Tay_vợt huyền_thoại của <LOC>Nhật</LOC> <PER>Ogimura</PER> chứng_kiến trận đấu này đã phải thốt lên : “ Đây là trận đấu khủng_khiếp nhất mà tôi được xem ” !
+1106	Nhờ chiến_thắng này , <PER>Lê Văn Tiết</PER> đã được xếp hạng sáu thế_giới trong năm 1959 .
+1107	Tuy_nhiên , điều khiến báo_chí thế_giới gọi <PER>Lê Văn Tiết</PER> là “ kỳ_quan bóng_bàn thế_giới ” không phải chỉ nhờ những chiến_thắng đó , mà quan_trọng hơn là ông được ghi tên vào lịch_sử bóng_bàn thế_giới nhờ “ phát_minh ” lối chơi phản_công độc_đáo .
+1108	<MISC>Người Nhật</MISC> , <LOC>Ấn_Độ</LOC> đã mất không ít công_sức để tìm cách khắc chế lối chơi này , mà họ gọi là “ không_thể dùng sức để thắng <PER>Tiết</PER> , khi tấn_công càng mạnh thì đòn phản_công của anh_ta càng ghê_gớm do mượn sức để phản đòn ” !
+1109	Một gia_đình thể_thao
+1110	<PER>Lê Văn Tiết</PER> sinh ngày 13-7-1939 tại <LOC>Gia_Định</LOC> .
+1111	Cụ thân_sinh của ông là một người rất mê quần_vợt .
+1112	Như cái cách ra_đời của bóng_bàn , ông cụ đã đóng bàn đặt trong nhà để giải_toả cơn ghiền quần_vợt khi không_thể đến sân .
+1113	Và những lúc như_thế , cậu con_trai <PER>Lê Văn Tiết</PER> mới 8 tuổi chính là người được lôi vào để quần_thảo .
+1114	Thế rồi vào một ngày đẹp trời , ông xách vợt đến thử tài ở hội_quán bóng_bàn <LOC>đường 20</LOC> ( nay là <LOC>Điện_Biên_Phủ</LOC> ) - một lò bóng_bàn nổi_danh ở <LOC>Sài_Gòn</LOC> lúc bấy_giờ .
+1115	Hàng_loạt các đàn_anh ở đây đã bị <PER>Tiết</PER> hạ đo_ván và trong làng bóng đã xôn_xao bàn_tán về sự xuất_hiện của một thần_đồng .
+1116	Lập_tức , một ông_bầu có tên là <PER>Chín Viễn</PER> đã mời <PER>Tiết</PER> về chơi cho <ORG>hội bóng_bàn đình Phú_Thạnh</ORG> của mình và mời thầy <PER>Ady</PER> kèm_cặp cho ông .
+1117	Năm 11 tuổi , <PER>Tiết</PER> vào học <ORG>Trường Taberd</ORG> và được rèn_giũa thêm bởi một ông thầy khác là <PER>Gaetan</PER> .
+1118	Đến 14 tuổi , <PER>Tiết</PER> là tay_vợt số_một của học_sinh thời ấy .
+1119	Và năm 18 tuổi ông chính_thức đăng_quang ngôi số_một <LOC>miền Nam</LOC> , sau khi hạ một loạt các đàn_anh khét_tiếng như <PER>Hoà</PER> , <PER>Được</PER> , <PER>Liễu</PER> , <PER>Hằng</PER> và chính_thức chiếm một suất trong đội_tuyển để dự Asiad 1958 .
+1120	Khi ấy ông vừa tròn 19 tuổi .
+1121	Trong 20 năm cầm vợt , ông đã 19 lần xuất_ngoại dự các giải quốc_tế lớn_nhỏ , được hàng triệu người của các quốc_gia từ <LOC>Á</LOC> đến <LOC>Âu</LOC> ngưỡng_mộ .
+1122	Vô_số nhân_vật lừng_danh của bóng_bàn thế_giới thời bấy_giờ đã trở_thành bại_tướng dưới tay ông như <PER>Tiết Thuỷ Sơ</PER> , <PER>Tăng Hùng Bô</PER> , <PER>Lưu Đức Phương</PER> ( <LOC>Hong_Kong</LOC> ) , <PER>Hayashi</PER> , <PER>Fujii</PER> , <PER>Tsunada</PER> , <PER>Tanaka</PER> , <PER>Murakami</PER> ( <LOC>Nhật</LOC> ) , <PER>Khodaiji</PER> ( <LOC>Ấn_Độ</LOC> ) , <PER>Lý Quốc Định</PER> ( <LOC>Trung_Quốc</LOC> ) , <PER>Bergman</PER> , <PER>Johnny Leach</PER> ( <LOC>Anh</LOC> ) , <PER>Markovic</PER> ( <LOC>Tiệp_Khắc</LOC> ) ...
+1123	Nhưng nhà họ Lê không chỉ có mỗi mình ông <PER>Tiết</PER> mà_còn cung_cấp hàng_loạt tay_vợt tài_danh khác cho bóng_bàn <LOC>VN</LOC> như bốn người em của ông là <PER>Lê Văn Inh</PER> , <PER>Lê Văn Tân</PER> , <PER>Lê Thị Kim Tiếng</PER> và <PER>Lê Thị Kim Hoàng</PER> .
+1124	Còn trong các con của mình , ông <PER>Tiết</PER> có <PER>Lê Trung Thành</PER> từng đoạt giải vô_địch thiếu_niên toàn_quốc năm 1987 , tuy_nhiên sau đó đã giã_từ nghiệp cầm vợt để lo học văn_hoá .
+1125	Chiếc huy_chương mất ... vàng !
+1126	Khi tôi ngỏ ý muốn xem chiếc HCV Asiad 1958 , ông <PER>Tiết</PER> lấy cho xem và cười buồn cho biết : “ Sau ngày thống_nhất , một người bạn đến mượn tôi xem chiếc HCV này .
+1127	Cứ tưởng anh_ấy ái_mộ thật nên cũng không do_dự gì mà không cho mượn .
+1128	Nào_ngờ anh_ấy đem đi phân_kim tách mất phần mạ vàng , nên chiếc HCV này giờ_đây mới xỉn xỉn như thế_này ” !
+1129	Nỗi buồn hậu_thế ...
+1130	Sau khi giã_từ bóng_bàn , ông <PER>Tiết</PER> chuyển sang làm công_tác huấn_luyện cho <LOC>quận Tân_Bình</LOC> và cũng đã từng dẫn_dắt đội_tuyển <LOC>TP. HCM</LOC> .
+1131	Tuy_nhiên , mệt_mỏi với nhiều chuyện không hay của thể_thao , ông đã rút_lui vào năm 1986 , và giờ_đây tìm thú_vui tuổi già nơi những tay_vợt nhí do gia_đình biết tiếng năn_nỉ ông kèm_cặp tại nhà .
+1132	Nhìn cơ_ngơi khá bề_thế là một căn nhà mặt_tiền <LOC>đường Nguyễn Sơn</LOC> ( <LOC>Tân_Phú</LOC> ) , cứ tưởng đối_với ông như thế đã là mãn_nguyện .
+1133	Không .
+1134	Ông tâm_sự : “ Nhiều lúc lên lầu ngồi nhìn lại một_lô_một_lốc huy_chương , cúp , cờ ... tôi không khỏi ngậm_ngùi .
+1135	Buồn lắm khi trong lòng cứ day_dứt mãi câu hỏi bao_giờ thì bóng_bàn <LOC>VN</LOC> tìm lại được thời vàng_son !
+1136	Biết là khó nhưng không_lẽ lại chịu bó_tay khi mà <MISC>người Việt</MISC> mình có khiếu lắm với môn thể_thao không cần nhiều đến sức_vóc này ” .
+1137	Buồn nhưng không làm được gì , nên ông dốc sức biên_soạn cuốn Giúp bạn hoàn_thiện kỹ_năng bóng_bàn , vốn đã xong nhưng chưa biết tìm ra ai hỗ_trợ để xuất_bản .
+1138	Trong cuốn sách này , ông chia làm hai phần : 1 - Bày_vẽ chi_tiết mọi vấn_đề về kỹ_thuật bóng_bàn , cách_thức tổ_chức thi_đấu bóng_bàn .
+1139	2 - Sưu_tầm những bài báo viết về thời vang bóng của bóng_bàn <LOC>VN</LOC> .
+1140	Một buổi chiều cuối mùa hè năm 1966 , hàng ngàn khán_giả <LOC>Malaysia</LOC> rời sân_vận_động quốc_gia với tâm_trạng sướng thoả_thuê khi tận_mắt chứng_kiến đội_tuyển <LOC>châu Á</LOC> do “ cầu_vương ” <PER>Lý Huệ Đường</PER> ( <LOC>Hong_Kong</LOC> ) làm HLV trưởng và HLV phó là cựu trung_vệ <PER>Peter Velappan</PER> ( <LOC>Malaysia</LOC> , đương_kim tổng_thư_ký <ORG>AFC</ORG> ) dẫn_dắt đã quật ngã <ORG>CLB Chelsea</ORG> ( <LOC>Anh</LOC> ) 2 - 1 .
+1141	Sáng hôm_sau , đồng_loạt các báo <LOC>Malaysia</LOC> và khu_vực đã cùng bình_luận rằng : người có công lớn nhất cho chiến_thắng của đội_tuyển <LOC>châu Á</LOC> chính là tay thủ_môn đến từ <LOC>Việt_Nam</LOC> có tên <PER>Phạm Văn Rạng</PER> !
+1142	Đơn_giản bởi nếu là người khác đứng giữa hai khung gỗ , mành lưới của tuyển <LOC>châu Á</LOC> đã tan_nát với các chân_sút Ănglê !
+1143	Lưỡng_thủ vạn_năng !
+1144	Thật_ra không phải đến thời_điểm ấy , cái tên <PER>Phạm Văn Rạng</PER> mới vang_lừng khắp khu_vực <LOC>châu Á</LOC> .
+1145	Ông được giới hâm_mộ để_ý từ bảy năm trước khi góp công không nhỏ mang về cho bóng_đá <LOC>miền Nam</LOC> <LOC>VN</LOC> tấm HCV SEAP Games trên đất <LOC>Thái_Lan</LOC> .
+1146	Sau 12 năm trấn_giữ khung_thành đội_tuyển <LOC>miền Nam</LOC> <LOC>VN</LOC> , ông đã nói lời chia_tay vào năm 1964 .
+1147	Biết vậy nhưng HLV <PER>Lý Huệ Đường</PER> vẫn điền tên ông vào danh_sách đội_tuyển <LOC>châu Á</LOC> như là một hành_động vinh_danh cho người cựu tuyển_thủ .
+1148	Sau trận thắng để đời ấy , ông chính_thức nói lời chia_tay với bóng_đá để mưu_sinh với nghiệp công_chức quan_thuế ( hải_quan ngày_nay ) ở các tỉnh <LOC>miền Đông</LOC> và <LOC>miền Tây_Nam_bộ</LOC> cho đến ngày đất_nước hoàn_toàn thống_nhất .
+1149	Hơn nửa thế_kỷ trước , hướng lăn của trái bóng tròn trở_thành nỗi đam_mê mãnh_liệt của chú bé <PER>Rạng</PER> sau giờ học .
+1150	Ngày ấy , những lần đội <ORG>Ngôi Sao Gia_Định</ORG> xuống <LOC>Mỹ_Tho</LOC> thi_đấu chẳng khác_nào một ngày hội , thu_hút sự chú_ý của đông_đảo quần_chúng .
+1151	Nhà nghèo đào đâu ra mấy xu để có được một tấm vé , thế_là bằng mọi giá <PER>Rạng</PER> leo rào vào “ coi cọp ” để mục_kích thần_tượng của mình là thủ_môn <PER>Ba Quyến</PER> ( <ORG>Ngôi Sao Gia_Định</ORG> ) trổ_tài .
+1152	Năm 1951 , 17 tuổi , <PER>Rạng</PER> chuyển về học văn_hoá ở <LOC>Sài_Gòn</LOC> .
+1153	Tất_nhiên sau giờ học là những trận quần_thảo không biết mệt với quả bóng trên khắp các sân bóng <LOC>Sài_thành</LOC> thuở ấy .
+1154	Rất mê đứng giữa hai trụ thành , nhưng trong màu áo cầu_thủ của khối tư_thục học_đường , <PER>Rạng</PER> luôn thủ vai ... trung_phong .
+1155	Bữa nọ , thủ_môn của đội bị bệnh nặng trước giờ thi_đấu tranh chức vô_địch giải học_sinh <LOC>Sài_Gòn</LOC> cùng <ORG>Trường Huỳnh Văn Ngà</ORG> , <PER>Rạng</PER> xung_phong giữ thành .
+1156	Người thủ_thành bất_đắc_dĩ này trở_thành nhà vô_địch và rồi định_mệnh cũng trói chặt ông giữa hai trụ thành .
+1157	Sau chức vô_địch đầu đời ấy , ông chính_thức là người giữ thành cho bóng_đá <LOC>miền Nam</LOC> <LOC>VN</LOC> suốt từ năm 1952 - 1964 .
+1158	Ngồi trò_chuyện cùng chúng_tôi , ông nói : “ Sau lúc giã_từ sân_cỏ , nhiều lúc hồi_tưởng trở_lại tôi không_thể ngờ được rằng mình lại có những phản_xạ nhanh_nhẹn như_thế .
+1159	Mười ngón tay của tôi ngắn hơn ngón tay người bình_thường , vậy_mà không hiểu sao thuở ấy tôi chỉ cần tung đôi bàn_tay lên là tóm gọn quả bóng .
+1160	Riết rồi người_ta đồn_thổi rằng trước lúc vào sân_cỏ , <PER>Rạng</PER> lén thoa một lớp keo dính trên đôi tay ( ! ? ) ... ” .
+1161	“ Vậy còn danh_xưng “ lưỡng_thủ vạn_năng ” thì sao , thưa ông ? ” .
+1162	“ Đâu vào khoảng thập_niên 1950 - 1960 , danh_xưng ấy xuất_hiện trên các tờ báo thể_thao ở <LOC>Sài_Gòn</LOC> .
+1163	<PER>Thiệu Võ</PER> là nhà_báo thể_thao đầu_tiên gắn tên tôi với biệt_danh ấy .
+1164	Thú_thật đến giờ tôi cũng không hiểu hết về cái danh_xưng ấy nữa ... ” .
+1165	12 năm khoác_áo đội_tuyển là một quãng thời_gian rất dài .
+1166	Đâu là bí_quyết để ông có “ tuổi_thọ ” cao như vậy ?
+1167	“ Nào có gì ghê_gớm .
+1168	Ngoài tình_yêu bóng_đá mãnh_liệt , tôi chỉ biết tự tập_luyện và hồi_tưởng lại những bàn thua để khắc_phục nhược_điểm .
+1169	Tôi chỉ tâm_niệm rằng : đã chọn bóng_đá là nghề thì phải hết_lòng với nghề .
+1170	Đơn_giản chỉ có vậy mới tiến_bộ được .
+1171	Phụ nghề chẳng khác_nào phụ_tình , đó là điều tối_kỵ và cũng là lời nhắn_gửi đến những em cháu đã và đang chọn nghiệp đá bóng để tiến_thân ... ” .
+1172	Ấn_tượng khó phai
+1173	Để chuẩn_bị tham_dự SEAP Games 1 tại <LOC>Thái_Lan</LOC> , tuyển <LOC>miền Nam</LOC> <LOC>VN</LOC> có trận đấu giao_hữu cùng tuyển <LOC>Nhật_Bản</LOC> ngay tại <LOC>Sài_Gòn</LOC> .
+1174	Trận đó <PER>Rạng</PER> giữ trắng lưới nhà , còn đồng_nghiệp ở đầu sân bên kia thì có tới ba lần vào lưới nhặt bóng .
+1175	Trong tiệc chiêu_đãi vào tối cùng ngày , đại_sứ <LOC>Nhật</LOC> tại <LOC>Sài_Gòn</LOC> ngày ấy đã tặng <ORG>Tổng_cục Túc_cầu miền Nam</ORG> một đôi giày nhỏ và ví_von rằng : “ Bóng_đá <LOC>Nhật_Bản</LOC> nhỏ_bé như đôi giày này và mong rằng sẽ có ngày được sánh_vai cùng bóng_đá <LOC>VN</LOC> ... ” .
+1176	Nhắc lại đôi giày nhỏ ấy , ông <PER>Rạng</PER> nói : “ Hơn 30 năm sau , đôi giày nhỏ ấy biến thành đôi hia vạn dặm .
+1177	Tôi thật_sự kinh_ngạc khi ở giải Cúp các liên_đoàn mới_đây , <LOC>Nhật_Bản</LOC> cầm_chân <LOC>Brazil</LOC> với tỉ_số 2 - 2 .
+1178	Ngồi xem hai đội đá mà tôi không_thể ngờ được họ tiến_bộ vượt_bậc như_vậy .
+1179	Xem rồi mới thấy tiếc cho sự thụt_lùi của bóng_đá nước_nhà ” .
