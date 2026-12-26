@@ -1,0 +1,322 @@
+Q2543	đã được báo trước và trốn chạy
+Q2544	NONE
+Q2545	NONE
+Q2546	4 năm
+Q2547	NONE
+Q2548	NONE
+Q2549	Tổng Giám mục Laud
+Q2550	dẫn một toán binh sĩ trang bị đầy đủ khí giới, xông vào Toà Nhà Quốc hội để bắt 5 dân biểu hàng đầu
+Q2551	quốc hội
+Q2552	Thomas Wentworth, Bá tước Strafford thứ nhất
+Q2553	NONE
+Q2554	vì họ cắt tóc thật sát
+Q2555	Tháng 8 năm 1642
+Q2556	kị binh
+Q2557	Oliver Cromwell
+Q2558	"kẻ đầu tròn"
+Q2559	1649
+Q2560	bạo chúa, phản bội, sát nhân và là kẻ thù của nhân dân
+Q2561	xử tử
+Q2562	the Rump
+Q2563	NONE
+Q2564	Ngày 20 tháng 1 năm 1649
+Q2565	William III
+Q2566	1688
+Q2567	Nhà vua và Nghị viện
+Q2568	Oliver Cromwell
+Q2569	Oliver Cromwell
+Q2570	1660
+Q2571	NONE
+Q2572	NONE
+Q2573	từ cuối thời sơ kỳ Trung cổ cho đến năm 1806
+Q2574	Heiliges Römisches Reich
+Q2575	yêu sách của các Hoàng đế La Mã Đức vào thời Trung cổ, muốn tiếp tục truyền thống của đế chế La Mã cổ và hợp pháp hóa quyền cai trị như là thánh ý của Thiên Chúa
+Q2576	NONE
+Q2577	Đế quốc
+Q2578	người Đức
+Q2579	NONE
+Q2580	NONE
+Q2581	từ bỏ Đế miện
+Q2582	NONE
+Q2583	Đế quốc La Mã Thần Thánh Dân tộc Đức
+Q2584	NONE
+Q2585	Otto I Đại Đế thuộc dòng họ Liudolfinger được Giáo hoàng trao Đế miện
+Q2586	Sacrum Imperium
+Q2587	Nhà Habsburg
+Q2588	kết hợp những đặc điểm của các hình thức quốc gia này
+Q2589	không phải là một đất nước do tầng lớp quý tộc cai trị
+Q2590	không nằm hoàn toàn trong tay của hoàng đế mà cũng không nằm hoàn toàn trong tay của các tuyển hầu tước hay của một tập thể như Quốc hội Đế chế
+Q2591	NONE
+Q2592	NONE
+Q2593	kết hợp những đặc điểm của các hình thức quốc gia này
+Q2594	NONE
+Q2595	NONE
+Q2596	khởi đầu là cơ quan lập pháp, sau đó giờ chỉ có chức năng tham khảo và trang trí
+Q2597	thông qua Hội đồng
+Q2598	phớt lờ mối dây liên hệ giữa họ và Hoàng đế
+Q2599	về phe với Hoàng đế, hoặc chống lại Hoàng đế, hoặc giữ trung lập
+Q2600	NONE
+Q2601	mọi quyền quyết định tôn giáo nào thần dân của họ phải theo
+Q2602	NONE
+Q2603	Viên
+Q2604	NONE
+Q2605	NONE
+Q2606	các giáo sĩ dòng Tên
+Q2607	NONE
+Q2608	NONE
+Q2609	NONE
+Q2610	mọi chuyện đã được định đoạt bởi Thượng đế
+Q2611	Đức Chúa Trời
+Q2612	NONE
+Q2613	Mọi chi tiết trong đời sống hàng ngày của Hoàng đế ở triều đình đế quốc
+Q2614	cung điện cổ
+Q2615	cúi đầu thật thấp và quỳ một gối xuống
+Q2616	NONE
+Q2617	quỳ trên một đầu gối
+Q2618	NONE
+Q2619	NONE
+Q2620	NONE
+Q2621	24 bàn tay
+Q2622	thập kỉ 1690
+Q2623	NONE
+Q2624	NONE
+Q2625	thiếu quyết đoán
+Q2626	NONE
+Q2627	NONE
+Q2628	sự hỗn độn của cả đế quốc
+Q2629	nhà Habsburg
+Q2630	NONE
+Q2631	NONE
+Q2632	ngai vàng và đế quốc đã được Thượng đế định đoạt
+Q2633	NONE
+Q2634	Leopold I
+Q2635	Nếu Thượng đế hài lòng với họ, Người sẽ phù hộ cho Hoàng tộc này mãi trường tồn và phồn vinh
+Q2636	NONE
+Q2637	không tin rằng nền hành chính hỗn độn là khiếm khuyết cốt lõi của đế quốc họ trị vì
+Q2638	1711-1740
+Q2639	NONE
+Q2640	không tin rằng nền hành chính hỗn độn là khiếm khuyết cốt lõi của đế quốc họ trị vì
+Q2641	Thượng đế
+Q2642	Hoàng thân Eugène của Savoie
+Q2643	tài ba nhất
+Q2644	Hoàng thân Eugène của Savoie
+Q2645	lên cao
+Q2646	Thụy Điển
+Q2647	NONE
+Q2648	lưỡi gươm sáng loáng của Hoàng thân Eugène của Savoie
+Q2649	NONE
+Q2650	NONE
+Q2651	1701
+Q2652	NONE
+Q2653	đất đai ông chiếm được là từ Thụy Điển
+Q2654	Friedrich I
+Q2655	Hoàng đế
+Q2656	vị trí gần ngang bằng Hoàng đế
+Q2657	NONE
+Q2658	tuyển hầu Friedrich III
+Q2659	tham gia vào chính sách của đế chế
+Q2660	NONE
+Q2661	các đạo luật đế chế, tòa án đế chế và các nghị quyết của quốc hội đế chế
+Q2662	nhiều lãnh thổ
+Q2663	NONE
+Q2664	NONE
+Q2665	Các công tước và hầu tước
+Q2666	NONE
+Q2667	Công giáo và Tin Lành
+Q2668	xung đột tôn giáo
+Q2669	những lãnh thổ của người Đức
+Q2670	1618-1648
+Q2671	xung đột tôn giáo giữa các phe nhóm Công giáo và Tin Lành trong Phong trào Cải cách
+Q2672	NONE
+Q2673	Đức
+Q2674	NONE
+Q2675	khiến cho đế quốc này không bao giờ hồi phục hoàn toàn
+Q2676	NONE
+Q2677	NONE
+Q2678	cuối thế kỷ 15 và đầu thế kỷ 16
+Q2679	1648
+Q2680	những ông vua ti tiện
+Q2681	NONE
+Q2682	không bao giờ phục hồi từ cơn xuống dốc ấy
+Q2683	NONE
+Q2684	NONE
+Q2685	Vương công Eugène xứ Savoie qua đời
+Q2686	Pháp
+Q2687	NONE
+Q2688	ngày 16 tháng 12 năm 1740
+Q2689	thay đổi hoàn toàn sự cân bằng quyền lực trong Đế quốc La Mã Thần Thánh và đưa nước Phổ lên hàng liệt cường
+Q2690	Breslau
+Q2691	NONE
+Q2692	NONE
+Q2693	NONE
+Q2694	Phổ và Áo
+Q2695	NONE
+Q2696	lên hàng liệt cường
+Q2697	kiệt quệ
+Q2698	NONE
+Q2699	thiết lập liên minh với Đế quốc Nga và Pháp
+Q2700	ra tay trước, ông xua quân đánh xứ Sachsen
+Q2701	quân Thụy Điển
+Q2702	NONE
+Q2703	bảo vệ được họ thoát khỏi những tham vọng của đương kim Hoàng đế
+Q2704	NONE
+Q2705	NONE
+Q2706	NONE
+Q2707	thất bại của nền quân chủ Habsburg trong các cuộc chiến tranh nêu trên, và sự phát triển lớn mạnh của nền quân chủ Phổ
+Q2708	Hoàng đế Joseph II lại muốn chiếm xứ Bayern vào thập niên 1780
+Q2709	rất được lòng nhân dân Phổ mà còn nhân dân các vùng đất Đức khác nữa
+Q2710	Friedrich II Đại Đế
+Q2711	Hung Nô, Tiên Ti, Nhu Nhiên
+Q2712	NONE
+Q2713	đế quốc lục địa liền kề lớn nhất trong lịch sử nhân loại
+Q2714	Cháu nội
+Q2715	Đạt Diên Hãn và Trát Tát Khắc Đồ Hãn
+Q2716	lập ra Đế quốc Mông Cổ
+Q2717	1206
+Q2718	thế kỷ XVI
+Q2719	Liên Xô
+Q2720	nhà Thanh sụp đổ vào năm 1911
+Q2721	Cộng hòa Nhân dân Mông Cổ
+Q2722	NONE
+Q2723	tiến hành cách mạng dân chủ hòa bình
+Q2724	NONE
+Q2725	NONE
+Q2726	NONE
+Q2727	các bằng chứng khảo cổ học tại Mông Cổ trong văn hóa Afanasevo
+Q2728	thiên niên kỷ 2 TCN
+Q2729	trước năm 2200 TCN
+Q2730	Đế quốc Hung Nô
+Q2731	NONE
+Q2732	NONE
+Q2733	Norovlin, Tamsagbulag, Bayanzag, và Rashaan Khad
+Q2734	Các cuộc xâm phạm của các dân tộc chăn nuôi gia súc ở phương bắc vào Trung Quốc trong thời nhà Thương và nhà Chu
+Q2735	Khi sinh hoạt du mục cưỡi ngựa được đưa đến Mông Cổ
+Q2736	miền tây
+Q2737	NONE
+Q2738	dãy núi Altai của Mông Cổ
+Q2739	khoảng 2.500 năm
+Q2740	Europoid (da trắng)
+Q2741	Đế quốc Tiên Ti
+Q2742	phòng thủ trước các cuộc tấn công hủy diệt của Hung Nô
+Q2743	xây Trường thành
+Q2744	NONE
+Q2745	Hung Nô
+Q2746	Đế quốc Tiên Ti
+Q2747	chức vụ hãn, Kurultai (hội đồng tối cao), tả dực và hữu dực, quân đội đế quốc (Keshig) và hệ thống quân sự theo hệ thập phân
+Q2748	NONE
+Q2749	Người Khiết Đan
+Q2750	Đột Quyết
+Q2751	người Tiên Ti
+Q2752	576
+Q2753	NONE
+Q2754	Krym tại châu Âu
+Q2755	NONE
+Q2756	NONE
+Q2757	NONE
+Q2758	từ Ukraina hiện nay đến bán đảo Triều Tiên, và từ Siberia đến vịnh Oman và Việt Nam hiện nay
+Q2759	NONE
+Q2760	trên 100 triệu người
+Q2761	các bộ lạc Mông Cổ nằm giữa Mãn Châu và dãy núi Altai
+Q2762	NONE
+Q2763	Đế quốc Mông Cổ
+Q2764	22%
+Q2765	NONE
+Q2766	Thiết Mộc Chân
+Q2767	NONE
+Q2768	đất tổ của người Mông Cổ và Trung Quốc
+Q2769	Bắc Kinh
+Q2770	kinh thành Hòa Lâm
+Q2771	NONE
+Q2772	NONE
+Q2773	1368
+Q2774	Bắc Kinh
+Q2775	Đại hãn quốc
+Q2776	người Ngõa Lạt
+Q2777	1449
+Q2778	quê hương Mông Cổ
+Q2779	Dã Tiên bị ám sát vào năm 1454
+Q2780	sự biến Thổ Mộc bảo
+Q2781	NONE
+Q2782	dòng hậu duệ Thành Cát Tư Hãn và người Ngõa Lạt
+Q2783	NONE
+Q2784	gặp Đạt Lai Lạt Ma
+Q2785	Đạt Diên Hãn và phu nhân là Mãn Đô Hải
+Q2786	NONE
+Q2787	đất, tiền và mục dân
+Q2788	Tu viện Erdene Zuu
+Q2789	Mãn Đô Hải
+Q2790	Hohhot
+Q2791	1691
+Q2792	NONE
+Q2793	tranh nhau cướp bóc các thành thị của Trung Quốc
+Q2794	80% hoặc 60 vạn hoặc hơn
+Q2795	Tân Cương
+Q2796	người Mãn
+Q2797	NONE
+Q2798	một loạt liên minh và thông hôn, cũng như các phương thức quân sự và kinh tế
+Q2799	Thái độ của giới quý tộc Mông Cổ, cùng với hành động cho vay nặng lãi của các thương nhân Trung Quốc, cùng thu thuế bằng vàng thay vì động vật
+Q2800	21%
+Q2801	tăng cường quyền đại diện song lại ít chịu trách nhiệm hơn đối với thần dân của mình
+Q2802	trên 700
+Q2803	NONE
+Q2804	Khorloogiin Choibalsan
+Q2805	NONE
+Q2806	NONE
+Q2807	ung thư thanh quản, hoặc theo một số nguồn là dưới tay các điệp viên Liên Xô
+Q2808	Nước Cộng hòa Nhân dân Mông Cổ
+Q2809	chủ nghĩa liên Mông Cổ
+Q2810	tiêu diệt những người liên Mông Cổ
+Q2811	NONE
+Q2812	NONE
+Q2813	NONE
+Q2814	trên 30.000 người
+Q2815	bị người Nga hành quyết
+Q2816	kiểu Stalin
+Q2817	đất
+Q2818	NONE
+Q2819	đề phòng tái thống nhất liên Mông Cổ
+Q2820	Liên Xô tham gia Chiến tranh Thái Bình Dương
+Q2821	ngày 20 tháng 10 năm 1945
+Q2822	NONE
+Q2823	NONE
+Q2824	ngày 6 tháng 10 năm 1949
+Q2825	Hoa Kỳ và Trung Hoa Dân Quốc tại Đài Loan phủ quyết
+Q2826	NONE
+Q2827	Liên Xô
+Q2828	Liên Xô
+Q2829	tuyên bố ông nghỉ hưu và thay thế ông bằng Jambyn Batmönkh
+Q2830	NONE
+Q2831	Liên Xô
+Q2832	Yumjaagiin Tsedenbal
+Q2833	từ năm đến tám lần
+Q2834	NONE
+Q2835	NONE
+Q2836	Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương
+Q2837	chính trường và thanh niên Mông Cổ
+Q2838	NONE
+Q2839	lạm phát cao và thiếu hụt thực phẩm
+Q2840	Tổ chức Hợp tác Thượng Hải
+Q2841	NONE
+Q2842	hệ thống đa đảng và kinh tế thị trường
+Q2843	một chính phủ liên minh với Đảng Dân chủ
+Q2844	NONE
+Q2845	Đảng Nhân dân Cách mạng Mông Cổ
+Q2846	các cáo buộc gian lận phiếu và các cuộc náo loạn sau đó
+Q2847	2001
+Q2848	tháng 1 năm 2006
+Q2849	NONE
+Q2850	Đảng Nhân dân Mông Cổ
+Q2851	NONE
+Q2852	Tsakhiagiin Elbegdorj
+Q2853	Đảng Dân chủ
+Q2854	thất bại lần đầu tiên lịch sử tại kỳ bầu cử địa phương
+Q2855	NONE
+Q2856	2010
+Q2857	NONE
+Q2858	Tổng thống
+Q2859	thủ tướng
+Q2860	Đảng Nhân dân Mông Cổ và Đảng Dân chủ
+Q2861	một nước cộng hòa dân chủ đại nghị bán tổng thống
+Q2862	Freedom House
+Q2863	NONE
+Q2864	NONE

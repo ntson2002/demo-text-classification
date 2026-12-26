@@ -1,0 +1,318 @@
+Q1907	sự ủng hộ của PCF và SFIO
+Q1908	tự tổ chức thành các câu lạc bộ
+Q1909	NONE
+Q1910	việc tập hợp các lực lượng cánh tả ở mức độ quốc gia
+Q1911	Hai năm
+Q1912	1962
+Q1913	đối thủ của ông trong SFIO
+Q1914	NONE
+Q1915	PR
+Q1916	đối thủ của ông trong SFIO
+Q1917	Mitterrand
+Q1918	mọi đảng cánh tả
+Q1919	NONE
+Q1920	NONE
+Q1921	10%
+Q1922	194 ghế
+Q1923	Những người Cộng sản
+Q1924	247 ghế
+Q1925	NONE
+Q1926	22.5%
+Q1927	Tháng 6 năm 1971
+Q1928	thất bại của FGDS
+Q1929	NONE
+Q1930	NONE
+Q1931	một liên minh bầu cử
+Q1932	những người ủng hộ Guy Mollet
+Q1933	một cuộc "đối thoại lý tưởng" với những người Cộng sản
+Q1934	NONE
+Q1935	1978
+Q1936	NONE
+Q1937	"cổ lỗ" và "không thực tế"
+Q1938	nâng cấp Chương trình Chung
+Q1939	NONE
+Q1940	những người Xã hội
+Q1941	Michel Rocard
+Q1942	tổng thống đương nhiệm
+Q1943	NONE
+Q1944	51.76%
+Q1945	chương trình Xã hội 110 Đề xuất cho nước Pháp
+Q1946	NONE
+Q1947	cuộc xung đột trong cánh hữu đa số
+Q1948	25.85%
+Q1949	NONE
+Q1950	NONE
+Q1951	NONE
+Q1952	NONE
+Q1953	NONE
+Q1954	cuộc chiến chống lạm phát
+Q1955	39 giờ
+Q1956	NONE
+Q1957	khuyến khích bùng nổ nhu cầu và vì thế là cả hoạt động kinh tế
+Q1958	10%
+Q1959	một chính sách kinh tế cánh tả
+Q1960	NONE
+Q1961	NONE
+Q1962	bãi bỏ hình phạt tử hình
+Q1963	việc quy trách nhiệm cho các hành động bạo lực trong các cuộc biểu tình
+Q1964	Cour de sûreté
+Q1965	Đạo luật Badinter
+Q1966	NONE
+Q1967	NONE
+Q1968	NONE
+Q1969	NONE
+Q1970	Mitterrand từ chối ký các nghị định tự do hoá
+Q1971	các phong trào xã hội
+Q1972	Lợi dụng những khó khăn của nội các Chirac
+Q1973	Chirac
+Q1974	quan hệ nước ngoài và quốc phòng
+Q1975	NONE
+Q1976	Chính sách Nông nghiệp Chung
+Q1977	Thoả thuận Matignon về New Caledonia
+Q1978	NONE
+Q1979	thuế đoàn kết vào tài sản
+Q1980	NONE
+Q1981	thuế đoàn kết vào tài sản
+Q1982	Nhiều công trình kiến trúc lớn được tiếp tục
+Q1983	NONE
+Q1984	NONE
+Q1985	ngày 1 tháng 5 năm 1993
+Q1986	NONE
+Q1987	năm 1991
+Q1988	NONE
+Q1989	Edith Cresson
+Q1990	Bất bình với thất bại của Rocard trong việc thực hiện các chương trình xã hội
+Q1991	Pierre Bérégovoy
+Q1992	cựu Bộ trưởng Tài chính của đảng Tập hợp vì nền Cộng hoà
+Q1993	cựu Bộ trưởng Tài chính của đảng Tập hợp vì nền Cộng hoà
+Q1994	Edouard Balladur
+Q1995	NONE
+Q1996	NONE
+Q1997	NONE
+Q1998	bệnh ung the, vụ scandal về quá khứ của ông trong chế độ Vichy, và vụ tự sát của người bạn François de Grossouvre
+Q1999	Jacques Chirac
+Q2000	tháng 11 năm 1988
+Q2001	châu Âu
+Q2002	châu Phi
+Q2003	thập niên 1980
+Q2004	NONE
+Q2005	truyền thông Xô viết
+Q2006	quốc tế
+Q2007	Đạo luật Một châu Âu
+Q2008	Helmut Kohl
+Q2009	Tháng 2 năm 1986
+Q2010	ngày 7 tháng 2 năm 1992
+Q2011	NONE
+Q2012	bài diễn văn La Baule của Mitterrand
+Q2013	1989
+Q2014	NONE
+Q2015	Pháp
+Q2016	NONE
+Q2017	một sự "mở rộng dân chủ"
+Q2018	NONE
+Q2019	chế độ Vichy Pháp
+Q2020	năm 1992
+Q2021	Charles de Gaulle và Valéry Giscard d'Estaing
+Q2022	người lãnh đạo các lực lượng vũ trang Pháp tại Trận Verdun
+Q2023	ông đã sắp xếp việc đặt vòng hoa trên mộ Thống chế Philippe Pétain vào mỗi Ngày đình chiến từ năm 1987
+Q2024	NONE
+Q2025	Henri Nallet
+Q2026	Henri Emmanuelli
+Q2027	Cơ quan tư vấn Urba
+Q2028	Đảng Xã hội
+Q2029	NONE
+Q2030	NONE
+Q2031	cố vấn cho các xã đang dưới quyền lãnh đạo của phe xã hội về các dự án cơ sở hạ tầng và dự án công cộng
+Q2032	NONE
+Q2033	NONE
+Q2034	Điện Elysée
+Q2035	Libération
+Q2036	3000
+Q2037	Từ năm 1982 tới năm 1986
+Q2038	Cảnh sát Quốc gia và Gendarmerie
+Q2039	NONE
+Q2040	20 năm
+Q2041	12
+Q2042	NONE
+Q2043	la Commission consultative du secret de la défense nationale
+Q2044	phòng số 16 của toà án trừng phạt Paris
+Q2045	2000
+Q2046	NONE
+Q2047	NONE
+Q2048	ngày 9 tháng 11 năm 2005
+Q2049	Mitterrand
+Q2050	Edwy Plenel
+Q2051	các chi tiết quá khứ của ông thời Chế độ Vichy
+Q2052	NONE
+Q2053	NONE
+Q2054	NONE
+Q2055	NONE
+Q2056	người thành lập và kiểm soát hầu hết chiến dịch
+Q2057	Jean-Christophe
+Q2058	sự giúp đỡ của Pháp
+Q2059	một chiến dịch quân sự được tiến hành theo sự uỷ nhiệm của Liên hợp quốc (UN) mandate
+Q2060	28,000 người
+Q2061	Juvénal Habyarimana
+Q2062	NONE
+Q2063	NONE
+Q2064	chuẩn bị phản đối cuộc thử nghiệm hạt nhân của Pháp ở Nam Thái Bình Dương
+Q2065	Fernando Pereira
+Q2066	tổ chức Hoà bình xanh
+Q2067	NONE
+Q2068	NONE
+Q2069	TVNZ
+Q2070	cái chết của Pereira
+Q2071	NONE
+Q2072	tìm cách tiếp cận một đoạn video được thực hiện ở phiên xét xử đầu tiên khi điệp viên Pháp thú nhận dính líu
+Q2073	NONE
+Q2074	đích thân Mitterrand đã cho phép thực hiện vụ việc gây ra cái chết của Pereira
+Q2075	Đô đốc Pierre Lacoste
+Q2076	NONE
+Q2077	371 trứng
+Q2078	khoảng sáu năm hay hơn
+Q2079	lấy thịt gà và trứng gà
+Q2080	phương tiện báo thức
+Q2081	300 trứng
+Q2082	sáu tuần
+Q2083	NONE
+Q2084	NONE
+Q2085	lễ Tạ ơn hay Giáng sinh
+Q2086	lễ Tạ ơn hay Giáng sinh
+Q2087	NONE
+Q2088	cung cấp thịt gà tây
+Q2089	các loại gà tây rừng
+Q2090	Nó hiền lành và chăm kiếm mồi
+Q2091	ngũ cốc, đậu đỗ, cám bã
+Q2092	NONE
+Q2093	thích nghi rộng với nhiều vùng sinh thái
+Q2094	gà sao trong tự nhiên
+Q2095	dù có điều trị tốt thì tỉ lệ khỏi cũng không quá 10%
+Q2096	NONE
+Q2097	sức sống cao, ít bệnh tật, hao hụt không đáng kể
+Q2098	Numidiae
+Q2099	bệnh nấm mỏ két
+Q2100	NONE
+Q2101	NONE
+Q2102	NONE
+Q2103	vịt cổ xanh (Anas platyrhynchos) ở vùng Mallard
+Q2104	thịt vịt, trứng, lông
+Q2105	vịt cổ xanh (Anas platyrhynchos)
+Q2106	NONE
+Q2107	Việt Nam
+Q2108	khoảng vài ngàn năm trước
+Q2109	phục vụ các màn xiếc trong Sở thú
+Q2110	NONE
+Q2111	NONE
+Q2112	3 lần
+Q2113	ngan có lông trắng
+Q2114	ngan có lông trắng
+Q2115	nạc hơn, chứ không chứa nhiều mỡ như thịt vịt
+Q2116	các đặc trưng bộ lông
+Q2117	NONE
+Q2118	có thể sử dụng rất hiệu quả thức ăn xanh
+Q2119	dễ nuôi, hay ăn, chóng lớn, ít mắc bệnh
+Q2120	Nuôi trong 4-8 tháng ngỗng đã cho thu hoạch 4–7 kg
+Q2121	NONE
+Q2122	khả năng vặt cỏ của ngỗng tốt hơn bò
+Q2123	có thể sử dụng rất hiệu quả thức ăn xanh
+Q2124	tương đối dễ nuôi
+Q2125	NONE
+Q2126	NONE
+Q2127	Sự đẻ trứng chỉ phụ thuộc vào một phần ánh sáng nhưng sự ấp trứng lại phụ thuộc chặt chẽ vào yếu tố ánh sáng
+Q2128	NONE
+Q2129	không đòi hỏi kỹ thuật chăm sóc, chi phí cao mà hiệu quả nhanh
+Q2130	NONE
+Q2131	ánh sáng
+Q2132	đậu nành xấu, ngô, lõi ngô, rau cỏ đem nghiền thành cám viên cho chim bồ câu ăn
+Q2133	thoáng mát
+Q2134	NONE
+Q2135	các chủng viện, trường dòng, học viện, đại học của các tôn giáo
+Q2136	NONE
+Q2137	ngành nghiên cứu về các thần thánh, hay rộng hơn là về niềm tin tôn giáo, thực hành và trải nghiệm tôn giáo, về linh hồn
+Q2138	giúp các nhà thần học hiểu rõ hơn về truyền thống tôn giáo của chính mình, về các truyền thống tôn giáo khác, cũng như so sánh giữa các truyền thống tôn giáo khác nhau
+Q2139	Theologia
+Q2140	Theos (nghĩa là thần linh) và logos (nghĩa là lời)
+Q2141	môn học nghiên cứu về những lời, lý lẽ phù hợp với Thiên Chúa
+Q2142	NONE
+Q2143	NONE
+Q2144	thiết lập và đào sâu những kinh nghiệm và khái niệm, sử dụng những điều đó để đi tìm bằng chứng cho việc các hữu thể tồn tại và phát triển như thế nào, cuối cùng là đi đến việc khám phá những điều huyền bí
+Q2145	bắt đầu với giả thuyết cho rằng sự thiêng liêng hiện hữu trong một số hình thái như vật lý, siêu nhiên, tâm lý hay các thực thể xã hội
+Q2146	những tranh luận, lập luận liên quan đến Thiên Chúa
+Q2147	khoa học về những điều thiêng liêng
+Q2148	hiểu biết sâu sắc về truyền thống tôn giáo của họ, truyền thống các tôn giáo khác, tư tưởng thần học chứa đựng trong thần thoại các tộc người
+Q2149	tìm hiểu, suy tư về các vấn đề siêu nhiên và thiêng liêng bằng phương diện đức tin
+Q2150	giúp các thần học gia hiểu biết sâu sắc về truyền thống tôn giáo của họ, truyền thống các tôn giáo khác, tư tưởng thần học chứa đựng trong thần thoại các tộc người
+Q2151	thần linh, ma quỷ, thiên đàng, hỏa ngục
+Q2152	NONE
+Q2153	NONE
+Q2154	các vấn đề siêu nhiên và thiêng liêng
+Q2155	NONE
+Q2156	nhiều tín đồ sùng đạo, các triết gia, các nhà thông thái
+Q2157	NONE
+Q2158	Thần học Vaishnava
+Q2159	NONE
+Q2160	Darshana
+Q2161	việc sắp xếp và cấu hình sự biểu lộ của hàng ngàn các vị thần cùng những đặc trưng của họ
+Q2162	quan điểm
+Q2163	NONE
+Q2164	những tổ chức hàn lâm ở châu Âu
+Q2165	rất hiệu quả, có ý nghĩa cao lớn đối với thần học Ki-tô giáo và Hồi giáo
+Q2166	sự thiếu vắng mang tính lịch sử của quyền lực chính trị
+Q2167	sự phản chiếu mang tính thần học nhất đã hiện diện trong bối cảnh của cộng đoàn và hội đường Do thái giáo, hơn là trong các tổ chức hàn lâm đặc thù
+Q2168	Ki-tô giáo và Hồi giáo
+Q2169	các thầy tư tế và luật sĩ Do Thái giáo
+Q2170	giúp các nhà thần học hiểu rõ hơn các giáo lý Ki-tô giáo
+Q2171	NONE
+Q2172	niềm tin và thực hành đức tin Ki-tô giáo
+Q2173	NONE
+Q2174	sử dụng các lời giải thích Kinh Thánh, các phân tích và tranh luận hợp lý
+Q2175	các bản văn Cựu Ước và Tân Ước cúng như truyền thống Ki-tô giáo
+Q2176	NONE
+Q2177	NONE
+Q2178	giúp các nhà thần học hiểu rõ hơn các giáo lý Ki-tô giáo
+Q2179	sử dụng triết học Hy Lạp để giải thích các mầu nhiệm Ki-tô giáo
+Q2180	cung cấp các thuật ngữ, triết lý
+Q2181	khái niệm Logos của Heraclitus và thuyết ý niệm của Plato
+Q2182	NONE
+Q2183	NONE
+Q2184	nữ tỳ phục vụ nữ hoàng thần học Ki-tô giáo
+Q2185	triết học Hy Lạp
+Q2186	NONE
+Q2187	NONE
+Q2188	Sunni, Shia, Kharijites
+Q2189	Sufi
+Q2190	NONE
+Q2191	thần học kinh viện của Hồi giáo
+Q2192	Abu Hamid Muhammad al-Ghazali
+Q2193	những thế kỷ đầu của Hồi giáo
+Q2194	Kalam
+Q2195	NONE
+Q2196	NONE
+Q2197	NONE
+Q2198	chỉ đạo cuộc kháng chiến chống chế độ thực dân của Đế quốc Anh và giành độc lập cho Ấn Độ
+Q2199	1869
+Q2200	tất cả các hình thức khủng bố bạo lực
+Q2201	phong trào Vận động Quyền công dân tại Hoa Kỳ
+Q2202	phong trào Vận động Quyền công dân tại Hoa Kỳ
+Q2203	NONE
+Q2204	Chấp trì chân lý
+Q2205	NONE
+Q2206	Mahātmā
+Q2207	không hài lòng
+Q2208	NONE
+Q2209	đứng đầu đảng Quốc dân Đại hội Ấn Độ
+Q2210	ngày lễ quốc gia của Ấn Độ
+Q2211	Rabindranath Tagore
+Q2212	NONE
+Q2213	Mahātmā
+Q2214	phương tiện bất hợp tác
+Q2215	NONE
+Q2216	nền độc lập của nước nhà
+Q2217	"con đường chân thật", "truy tầm chân lý"
+Q2218	Đạt-lại Lạt-ma Đăng-châu Gia-mục-thố (Tenzin Gyatso), Lech Wałęsa, Stephen Biko, Aung San Suu Kyi và Nelson Mandela
+Q2219	NONE
+Q2220	NONE
+Q2221	không phải tất cả những nhà lãnh đạo nêu trên đều theo nguyên tắc bất bạo lực và bất kháng cự khắt khe của Gandhi
+Q2222	NONE
+Q2223	NONE
+Q2224	satya là "chân lý" và ā-graha là "nắm lấy", "nắm chặt"

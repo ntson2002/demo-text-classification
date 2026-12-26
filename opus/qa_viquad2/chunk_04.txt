@@ -1,0 +1,319 @@
+Q1274	CNN
+Q1275	NONE
+Q1276	NONE
+Q1277	thiết bị truyền thông tin vệ tinh
+Q1278	David Green và Andy Thompson
+Q1279	thủ đô Baghdad của Iraq
+Q1280	các lực lượng liên quân
+Q1281	năm 2003
+Q1282	các vùng cấm bay
+Q1283	Mỹ và Anh
+Q1284	người Kurd
+Q1285	NONE
+Q1286	1996
+Q1287	Việc phá hủy các nhà máy xử lý nước
+Q1288	NONE
+Q1289	bị tàn phá nặng nề trên diện rộng
+Q1290	chỉ đạt một phần tư mức trước cuộc chiến
+Q1291	duy trì quyền kiểm soát quân sự của mình
+Q1292	sự phát sinh dịch bệnh trên diện rộng
+Q1293	NONE
+Q1294	90.000 người
+Q1295	NONE
+Q1296	những cuộc thanh sát vũ khí mà Iraq chưa bao giờ hợp tác đầy đủ
+Q1297	các biện pháp trừng phạt Iraq và sự hiện diện quân sự của Mỹ ở Ả Rập Xê Út
+Q1298	NONE
+Q1299	chương trình Đổi dầu lấy lương thực
+Q1300	NONE
+Q1301	các thông tin về các địa điểm tàng trữ vũ khí
+Q1302	Năm 1999
+Q1303	Hoa Kỳ đã lợi dụng họ làm gián điệp
+Q1304	Anh
+Q1305	họ không muốn đối đầu thực sự với Iraq
+Q1306	NONE
+Q1307	NONE
+Q1308	NONE
+Q1309	NONE
+Q1310	chi thêm tiền cho những nhóm ủng hộ chính phủ
+Q1311	Ả Rập Xê Út
+Q1312	tăng lên dữ dội
+Q1313	liên minh giữa Ả Rập Xê Út và Hoa Kỳ
+Q1314	sự hồi sinh rõ rệt của chủ nghĩa Hồi giáo cực đoan
+Q1315	các khiếm khuyết tương tự nhau hay những bệnh tật nghiêm trọng
+Q1316	tiếp xúc với các vật liệu phóng xạ, khói dầu, và các loại vắc xin bệnh than sản xuất quá nhanh
+Q1317	Hội chứng Vùng Vịnh
+Q1318	21 loại
+Q1319	Saddam đã từ chối
+Q1320	việc liên quân sử dụng urani nghèo
+Q1321	hàng loạt vụ khuyết tật ở trẻ sơ sinh và ung thư
+Q1322	những biện pháp trừng phạt đã khiến họ không thể có được các thiết bị thử nghiệm cần thiết
+Q1323	NONE
+Q1324	ung thư phổi
+Q1325	phóng xạ yếu
+Q1326	NONE
+Q1327	tăng nguy cơ ung thư phổi
+Q1328	không có những tác động liên tục hay tiến triển đã được báo cáo ở người
+Q1329	một phái đoàn năm 2001 tới Kosovo
+Q1330	NONE
+Q1331	NONE
+Q1332	Quân đội Iraq sử dụng các vũ khí hóa học và thần kinh trong thập kỷ 1980 và 1990
+Q1333	không gây ra những nguy cơ nghiêm trọng đối với sức khoẻ
+Q1334	NONE
+Q1335	NONE
+Q1336	về mặt y tế không thể coi việc nhiễm bệnh bạch cầu như là kết quả của việc chịu tác động của urani hay urani nghèo
+Q1337	không cho thấy tỷ lệ tăng bất thường hay sự liên quan tới những chất sinh ung thư khác đã được biết ngoài urani
+Q1338	19.000
+Q1339	NONE
+Q1340	tên lửa AGM-130
+Q1341	15.000 pound
+Q1342	hàng trăm yard
+Q1343	cho phép các cuộc tấn công quân sự diễn ra với những tổn thất dân sự nhỏ nhất
+Q1344	gần 7.4%
+Q1345	hệ thống dẫn đường quán tính
+Q1346	máy bay ném bom hoặc các tên lửa hành trình
+Q1347	nhiệt độ cao trong quá trình bay ở tốc độ gần Mach 5 làm biến tính đa số các chất hoá học mang theo
+Q1348	NONE
+Q1349	Liên bang xô viết
+Q1350	các cơ sở thông tin, trung tâm chỉ huy
+Q1351	NONE
+Q1352	dựa trên phần trăm số đầu đạn tên lửa Scud được biết đã tới mục tiêu hoặc đã nổ so với số lượng tên lửa Scud được bắn đi
+Q1353	hoạt động tuyệt diệu
+Q1354	NONE
+Q1355	0%
+Q1356	NONE
+Q1357	Hệ thống phòng thủ tên lửa Patriot
+Q1358	NONE
+Q1359	khó có thể biết đâu là mảnh đầu đạn và có ít dữ liệu ghi lại những lần dò tìm radar còn được lưu trữ cho phép phân tích về sau này
+Q1360	biển Đỏ (Hồng Hải)
+Q1361	NONE
+Q1362	vịnh Phần Lan
+Q1363	các biển cô lập (biển kín)
+Q1364	NONE
+Q1365	biển Baltic
+Q1366	NONE
+Q1367	từ 3,1% tới 3,8%
+Q1368	nhiệt độ cao và sự tuần hoàn bị hạn chế đã tạo ra tỷ lệ bốc hơi cao của nước bề mặt cũng như có rất ít nước ngọt từ các cửa sông đổ vào và lượng giáng thủy nhỏ
+Q1369	trọng lượng bổ sung của các muối và hiện tượng điện giảo
+Q1370	NONE
+Q1371	7,5 tới 8,4
+Q1372	NONE
+Q1373	-2 °C (28,4 °F)
+Q1374	trọng lượng bổ sung của các muối và hiện tượng điện giảo
+Q1375	1.020 tới 1.030 kg/m³
+Q1376	1.000 g/ml
+Q1377	NONE
+Q1378	các ion bicacbonat chiếm tới 48% các ion có trong nước sông trong khi chỉ chiếm khoảng 0,41% các ion của nước biển
+Q1379	2,8 lần
+Q1380	thời gian cư trú khác nhau của các chất hòa tan trong nước biển
+Q1381	0,41%
+Q1382	48%
+Q1383	không có các lối thoát ra đại dương
+Q1384	cao
+Q1385	năm 1715
+Q1386	Edmond Halley
+Q1387	các hệ thống hóa học/kiến tạo làm cho muối bị trầm lắng
+Q1388	NONE
+Q1389	khi các đại dương hình thành
+Q1390	không còn được lọc ra từ đáy đại dương
+Q1391	đã ổn định trong nhiều triệu năm
+Q1392	NONE
+Q1393	nồng độ natri trong máu sẽ vượt ngưỡng gây ngộ độc
+Q1394	9 g/L
+Q1395	nồng độ natri của nước biển là cao hơn khả năng cô tối đa của thận
+Q1396	thận
+Q1397	Anh
+Q1398	bảo tồn các nguồn nước ngọt
+Q1399	NONE
+Q1400	không thể xử lý
+Q1401	thập niên 1960 và 1970
+Q1402	dội rửa nhà vệ sinh
+Q1403	thiết bị bốc hơi chân không, thiết bị bốc hơi flash hay công nghệ thẩm thấu ngược
+Q1404	NONE
+Q1405	các quy trình khử muối
+Q1406	các quy trình khử muối
+Q1407	Kon-Tiki
+Q1408	2005
+Q1409	NONE
+Q1410	1947
+Q1411	Pháp
+Q1412	2:3
+Q1413	một quần đảo trong đó bao gồm đảo chính Puerto Rico và nhiều đảo nhỏ hơn xung quanh
+Q1414	phía đông
+Q1415	Hoa Kỳ
+Q1416	NONE
+Q1417	NONE
+Q1418	phía đông bắc vùng biển Caribbean, phía đông nước Cộng hòa Dominicana và phía tây Quần đảo Virgin
+Q1419	các đảo Vieques, Culebra và Mona
+Q1420	Puerto Rico
+Q1421	NONE
+Q1422	NONE
+Q1423	người Taino
+Q1424	những cộng đồng da đỏ bản địa
+Q1425	NONE
+Q1426	cuộc chiến tranh Mỹ-Tây Ban Nha 1898
+Q1427	Đế chế Tây Ban Nha
+Q1428	Christopher Columbus
+Q1429	NONE
+Q1430	1898
+Q1431	NONE
+Q1432	pháp lý
+Q1433	ngày 6 tháng 11 năm 2012
+Q1434	NONE
+Q1435	bốn lần
+Q1436	cử tri Puerto Rico đã bác bỏ sít sao tình trạng chính trị hiện tại (câu hỏi thứ nhất) và chấp thuận áp đảo việc trở thành tiểu bang của Hoa Kỳ như là một chọn lựa ưng ý (câu hỏi thứ hai)
+Q1437	bốn lần
+Q1438	Tình trạng chính trị hiện nay của hòn đảo, bao gồm khả năng trở thành một tiểu bang của Hoa Kỳ hay được độc lập
+Q1439	Giữa thế kỉ 4 và thế kỉ 10
+Q1440	2000 năm trước công nguyên
+Q1441	thổ dân da đỏ
+Q1442	NONE
+Q1443	Taino
+Q1444	Giữa thế kỉ 4 và thế kỉ 10
+Q1445	sắn bắt và đánh cá
+Q1446	San Juan Bautista
+Q1447	lần thứ hai
+Q1448	Juan Ponce de Leon
+Q1449	NONE
+Q1450	San Juan Bautista
+Q1451	tưởng niệm thánh John Baptist
+Q1452	Borikén
+Q1453	1493
+Q1454	Borikén
+Q1455	NONE
+Q1456	NONE
+Q1457	NONE
+Q1458	một pháo đài phòng thủ quan trọng
+Q1459	Pháp, Hà Lan và Anh
+Q1460	Tây Ban Nha
+Q1461	nô lệ da đen từ châu Phi
+Q1462	bị giết trong những trận chiếm đẫm máu mà ưu thế thuộc về người Tây Ban Nha hay những bệnh dịch chết người từ châu Âu mà họ chưa tiếp xúc bao giờ, hoặc bị người Tây Ban Nha bắt làm nô lệ
+Q1463	bị người Tây Ban Nha bắt làm nô lệ
+Q1464	vua Ferdinand VII
+Q1465	Cuộc chiến tranh Iberia nổ ra giữa Tây Ban Nha, Bồ Đào Nha và Anh với quân Pháp
+Q1466	công nhận Puerto Rico là một tỉnh hải ngoại của Tây Ban Nha và đảo này có quyền gửi đại diện đến quốc hội Tây Ban Nha
+Q1467	NONE
+Q1468	góp phần nâng cao tính dân tộc của người dân hòn đảo
+Q1469	Ủy ban Trung ương Tối cao tại Cadiz
+Q1470	Năm 1809
+Q1471	NONE
+Q1472	Ramon Emeterio Betances
+Q1473	mâu thuẫn chính trị và sự nghèo đói của hòn đảo
+Q1474	Luis Munoz Rivera
+Q1475	Puerto Rico và Cuba
+Q1476	Grito de Lares
+Q1477	sự nghèo đói
+Q1478	NONE
+Q1479	NONE
+Q1480	Luis Munoz Rivera
+Q1481	thanh niên
+Q1482	Đạo luật Foraker
+Q1483	NONE
+Q1484	hạ viện
+Q1485	NONE
+Q1486	Đạo luật Jones-Shafroth
+Q1487	thống đốc
+Q1488	Mỹ
+Q1489	NONE
+Q1490	Ngày 30 tháng 10 năm 1950
+Q1491	cuộc Đại khủng hoảng 1929
+Q1492	NONE
+Q1493	NONE
+Q1494	NONE
+Q1495	động đất, sóng thần, các cơn bão nhiệt đới
+Q1496	Pedro Albizu Campos
+Q1497	NONE
+Q1498	NONE
+Q1499	ngày 3 tháng 7
+Q1500	Năm 1947
+Q1501	Luis Munoz Marin
+Q1502	NONE
+Q1503	Năm 1950
+Q1504	NONE
+Q1505	thống đốc
+Q1506	NONE
+Q1507	NONE
+Q1508	thống đốc Puerto Rico
+Q1509	NONE
+Q1510	NONE
+Q1511	tổng thống Mỹ
+Q1512	ba nhánh
+Q1513	không phải là một tiểu bang của Hoa Kỳ
+Q1514	Puerto Rico
+Q1515	NONE
+Q1516	NONE
+Q1517	duy trì hiện trạng Puerto Rico với vai trò hiện nay là một lãnh thổ thịnh vượng chung thuộc Hoa Kỳ
+Q1518	NONE
+Q1519	Đảng Độc lập Puerto Rico (PIP)
+Q1520	NONE
+Q1521	NONE
+Q1522	Đảng Cấp tiến Mới Puerto Rico (PNP)
+Q1523	3 đảng phái chính
+Q1524	giữ nguyên hiện trạng chính trị như hiện nay như một vùng lãnh thổ quốc hải của Hoa Kỳ
+Q1525	NONE
+Q1526	khí hậu ấm áp quanh năm
+Q1527	vùng cao nguyên và đồi núi trung tâm Puerto Rico
+Q1528	NONE
+Q1529	thường không lớn
+Q1530	NONE
+Q1531	khí hậu nhiệt đới
+Q1532	những cơn bão từ Đại Tây Dương
+Q1533	một trong các nước có thu nhập bình quân đầu người cao nhất châu Mỹ
+Q1534	cuộc Đại Khủng hoảng 1929
+Q1535	được chính phủ Mỹ miễn thuế
+Q1536	ngành trồng và xuất khẩu mía đường
+Q1537	thập niên 1940
+Q1538	NONE
+Q1539	cuộc khủng hoảng ngân quỹ trầm trọng
+Q1540	giá nhân công rẻ hơn
+Q1541	tìm kiếm công việc tốt hơn
+Q1542	2007
+Q1543	NONE
+Q1544	nhiều cơ quan chính phủ và 1536 trường công phải đóng cửa, gần 96 000 người bị cho nghỉ việc
+Q1545	NONE
+Q1546	khách sạn, các khu nghỉ dưỡng, trung tâm hội thảo lớn
+Q1547	hóa dầu, dược phẩm và khoa học công nghệ
+Q1548	2007
+Q1549	nông nghiệp
+Q1550	ngành chăn nuôi lấy sản phẩm từ thịt và sữa
+Q1551	NONE
+Q1552	NONE
+Q1553	0,942 điểm
+Q1554	19.600 USD
+Q1555	11,7%
+Q1556	Cuba và Cộng hòa Dominicana
+Q1557	Ngân hàng Thế giới
+Q1558	NONE
+Q1559	NONE
+Q1560	người da đen gốc châu Phi
+Q1561	người da đỏ châu Mỹ
+Q1562	được cấp đất theo Sắc lệnh năm 1815
+Q1563	Thế kỉ 19
+Q1564	người Tây Ban Nha
+Q1565	NONE
+Q1566	NONE
+Q1567	Đạo Tin lành
+Q1568	NONE
+Q1569	NONE
+Q1570	NONE
+Q1571	Công giáo Rôma
+Q1572	sự cai trị của người Tây Ban Nha
+Q1573	tôn giáo chủ yếu
+Q1574	plaza
+Q1575	NONE
+Q1576	Trường Đại học Puerto Rico
+Q1577	Người Tây Ban Nha
+Q1578	Người Taino
+Q1579	NONE
+Q1580	Người da đen gốc châu Phi
+Q1581	văn hóa Taino bản địa, văn hóa Tây Ban Nha, văn hóa Châu Phi và văn hóa Mỹ
+Q1582	NONE
+Q1583	NONE
+Q1584	6 huy chương (1 bạc, 5 đồng)
+Q1585	NONE
+Q1586	NONE
+Q1587	Juan Evangelista Venegas
+Q1588	Bóng chày
+Q1589	mùa đông
+Q1590	NONE
+Q1591	NONE
+Q1592	quyền anh

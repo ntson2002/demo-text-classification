@@ -1,0 +1,322 @@
+Q0000	một trong những trung tâm văn hóa của thế giới, thủ đô của nghệ thuật và giải trí
+Q0001	NONE
+Q0002	nông nghiệp
+Q0003	Paris
+Q0004	nghệ thuật và giải trí
+Q0005	Vào thế kỷ 10
+Q0006	nằm ở điểm gặp nhau của các hành trình thương mại đường bộ và đường sông
+Q0007	mỗi năm có đến 30 triệu khách nước ngoài
+Q0008	Sự nhộn nhịp, các công trình kiến trúc và không khí nghệ sĩ
+Q0009	NONE
+Q0010	NONE
+Q0011	kinh đô của thời trang cao cấp với nhiều khu phố xa xỉ cùng các trung tâm thương mại lớn
+Q0012	Là nơi đặt trụ sở chính của các tổ chức quốc tế như OECD, UNESCO... cộng với những hoạt động đa dạng về tài chính, kinh doanh, chính trị và du lịch
+Q0013	Paris
+Q0014	New York, Luân Đôn và Tokyo
+Q0015	nhiều tệ nạn
+Q0016	The City of Lights
+Q0017	trung tướng cảnh sát đầu tiên của Paris Gabriel Nicolas de La Reynie ra lệnh thắp sáng những khu vực công cộng nhiều tệ nạn của thành phố
+Q0018	NONE
+Q0019	Kinh đô ánh sáng
+Q0020	parisien
+Q0021	Venezia, Paris
+Q0022	NONE
+Q0023	những chiếc mũ panama
+Q0024	NONE
+Q0025	Pantruche
+Q0026	NONE
+Q0027	nhà thờ Saint-Pierre
+Q0028	Île de la Cité ở phía tây và Île Saint-Louis
+Q0029	sông Seine
+Q0030	NONE
+Q0031	tả ngạn
+Q0032	NONE
+Q0033	được phân định với ngoại ô bằng các đại lộ vành đai dài 35 km
+Q0034	NONE
+Q0035	các đại lộ vành đai
+Q0036	Quận 12 ở phía Đông
+Q0037	bức tường thành Thiers
+Q0038	NONE
+Q0039	cổ sinh vật học và giải phẫu so sánh
+Q0040	bồn Paris bị đóng lại
+Q0041	NONE
+Q0042	NONE
+Q0043	Bồn Paris
+Q0044	khối núi Vosges, khối núi Massif central, khối núi Armorica
+Q0045	NONE
+Q0046	NONE
+Q0047	bồn Paris bị đóng lại
+Q0048	sự tạo thành của dãy Alps
+Q0049	Montmartre và Bagneux
+Q0050	NONE
+Q0051	Oise
+Q0052	NONE
+Q0053	NONE
+Q0054	thế kỷ 14
+Q0055	NONE
+Q0056	các lớp đọng giàu thạch cao và đá vôi
+Q0057	đá vôi, thạch cao và đá vôi silic
+Q0058	NONE
+Q0059	sông Seine ở phần hạ lưu
+Q0060	phố Faubourg-du-Temple ở quảng trường Bastille
+Q0061	Kênh Saint-Martin
+Q0062	NONE
+Q0063	một cánh cung
+Q0064	NONE
+Q0065	ngày 28 tháng 6 năm 1948
+Q0066	NONE
+Q0067	ôn đới đại dương
+Q0068	NONE
+Q0069	Ảnh hưởng của đại dương
+Q0070	vua Clovis I
+Q0071	thời kỳ Belle Époque
+Q0072	NONE
+Q0073	thế kỷ 1
+Q0074	NONE
+Q0075	người Parisii thuộc bộ tộc Gaulois
+Q0076	Cách đây ít nhất 40.000 năm
+Q0077	NONE
+Q0078	khoảng năm 4.000 đến 3.800 trước Công Nguyên
+Q0079	Cách đây ít nhất 40.000 năm
+Q0080	những công cụ đá được tìm thấy ở bờ sông Seine
+Q0081	theo bản vẽ kiểu Hippodamos
+Q0082	NONE
+Q0083	NONE
+Q0084	Thánh Geneviève
+Q0085	Thánh Denis
+Q0086	Lutetia
+Q0087	hòa ước Saint-Clair-sur-Epte năm 911
+Q0088	NONE
+Q0089	NONE
+Q0090	NONE
+Q0091	Năm 845
+Q0092	Clovis I
+Q0093	Childéric I
+Q0094	vua Louis VI
+Q0095	NONE
+Q0096	Orléans
+Q0097	Orléans
+Q0098	Paris
+Q0099	thương mại và tài chính
+Q0100	nhà thờ Đức Bà
+Q0101	NONE
+Q0102	NONE
+Q0103	giáo dục
+Q0104	NONE
+Q0105	người Anh
+Q0106	quan thái thú Étienne Marcel
+Q0107	nơi dễ dàng thoát khi có binh biến
+Q0108	Henri de Navarre
+Q0109	Giáo hội Pháp
+Q0110	1594
+Q0111	khoảng 2 ngàn tới 10 ngàn người
+Q0112	8
+Q0113	NONE
+Q0114	NONE
+Q0115	NONE
+Q0116	Paris
+Q0117	Jean-Baptiste Colbert
+Q0118	Louis XIII
+Q0119	NONE
+Q0120	NONE
+Q0121	vườn Luxembourg
+Q0122	NONE
+Q0123	Louis XV vẫn yêu thích thành phố
+Q0124	họ chiếm lâu đài
+Q0125	NONE
+Q0126	NONE
+Q0127	Jean Sylvain Bailly
+Q0128	Đa số vẫn ủng hộ chế độ quân chủ
+Q0129	Ngày 21 tháng 9 năm 1792
+Q0130	chính quyền tuyên bố chấm dứt chế độ quân chủ và lập ra nền Cộng hòa
+Q0131	mừng một năm ngày phá ngục Bastille
+Q0132	Tình hình chính trị rối loạn
+Q0133	NONE
+Q0134	Paris với Saint-Germain-en-Laye
+Q0135	Balzac, Victor Hugo hay Eugène Sue
+Q0136	Các nhà ga Saint-Lazare, Gare du Nord, các tuyến đường sắt Paris-Orléans, Paris-Rouen
+Q0137	NONE
+Q0138	NONE
+Q0139	NONE
+Q0140	Ngày 1 tháng năm 1860
+Q0141	Napoléon III cùng Nam tước Haussmann
+Q0142	Dưới thời Napoléon III
+Q0143	Hai cuộc triển lãm thế giới vào năm 1889 và 1900
+Q0144	Belle Époque
+Q0145	NONE
+Q0146	NONE
+Q0147	Tháp Eiffel
+Q0148	NONE
+Q0149	rạp chiếu phim
+Q0150	NONE
+Q0151	những chung cư bình dân được lập nên
+Q0152	thiệt hại tới ba tỷ franc
+Q0153	khủng hoảng về kinh tế và xã hội
+Q0154	Charles de Gaulle
+Q0155	NONE
+Q0156	biểu tượng của sự hòa giải
+Q0157	NONE
+Q0158	nhiều sự kiện chính trị
+Q0159	NONE
+Q0160	NONE
+Q0161	hai kẻ Hồi giáo cực đoan
+Q0162	tưởng niệm các nạn nhân của vụ tấn công Charlie Hebdo, vụ nổ súng tại Montrouge, và cuộc khủng hoảng con tin Porte de Vincennes, đồng thời lên tiếng ủng hộ cho tự do ngôn luận, tự do báo chí và chống chủ nghĩa khủng bố
+Q0163	ngày 10 và 11 tháng 1 năm 2015
+Q0164	đa dạng
+Q0165	ngành công nghiệp giải trí
+Q0166	sản xuất hàng tiêu dùng, xây dựng, xe hơi, năng lượng
+Q0167	các ngành dịch vụ
+Q0168	NONE
+Q0169	NONE
+Q0170	10% những nhân công hưởng lương cao nhất nhận được gấp bốn lần 10% hưởng lương thấp nhất
+Q0171	13,1 euro một giờ
+Q0172	NONE
+Q0173	Nội ô Paris
+Q0174	NONE
+Q0175	NONE
+Q0176	NONE
+Q0177	NONE
+Q0178	14 trong 20 công ty hàng đầu của Pháp và 15 trong 50 công ty hàng đầu của thế giới
+Q0179	NONE
+Q0180	tháp Areva, tháp EDF, tháp Gan
+Q0181	NONE
+Q0182	Paris
+Q0183	đóng một vai trò quan trọng
+Q0184	NONE
+Q0185	NONE
+Q0186	đứng thứ 17 trên tổng số 20 đô thị lớn của thế giới
+Q0187	một trong những thành phố đắt nhất và bị cho là kém hiếu khách
+Q0188	đứng thứ 52 về chất lượng đón tiếp
+Q0189	Paris
+Q0190	27.400 euro
+Q0191	những dân cư nghèo và trung bình dần được thay thế bằng một tầng lớp mới khá giả hơn
+Q0192	NONE
+Q0193	NONE
+Q0194	đứng thứ 12 nước Pháp về tỷ lệ phải đóng thuế tài sản
+Q0195	NONE
+Q0196	Quận 7
+Q0197	NONE
+Q0198	những người dân phía tây thường giàu có hơn phía đông
+Q0199	7%
+Q0200	32,6% các gia đình Paris có gốc ngoài Liên minh châu Âu ở mức nghèo, trong khi đó con số với những gia đình Pháp là 9,7 %
+Q0201	Các Quận 18, 19 và 20
+Q0202	NONE
+Q0203	NONE
+Q0204	Các Quận 18, 19 và 20
+Q0205	trên tổng số 100 cặp kết hôn có 55 cặp ly hôn sau đó
+Q0206	NONE
+Q0207	NONE
+Q0208	trong khi cả nước Pháp là 19% thì ở Paris là 27%
+Q0209	giá bất động sản cao, các gia đình thường sống trong một diện tích nhỏ hẹp
+Q0210	NONE
+Q0211	các căn hộ không có diện tích rộng và giá bất động sản quá cao
+Q0212	Hơn một nửa - 58,1% vào năm 1999 - số căn hộ của Paris chỉ gồm một hoặc hai phòng
+Q0213	dân số quá đông, tâm lý stress của đô thị, ô nhiễm, giá cả đắt đỏ, kém an ninh
+Q0214	NONE
+Q0215	NONE
+Q0216	NONE
+Q0217	NONE
+Q0218	Trung Quốc và châu Phi
+Q0219	có 23,1% dân số của thành phố sinh ngoài lãnh thổ chính quốc Pháp
+Q0220	23,1%
+Q0221	chạy trốn cuộc khủng hoảng nông nghiệp
+Q0222	NONE
+Q0223	Hungary
+Q0224	NONE
+Q0225	NONE
+Q0226	được đưa vào điện Panthéon và in trên tờ 500 franc của Pháp
+Q0227	NONE
+Q0228	NONE
+Q0229	NONE
+Q0230	khoảng 8.000 người
+Q0231	không cao
+Q0232	NONE
+Q0233	nhiều người vô gia cư gặp các vấn đề về sức khỏe, cả thể chất lẫn tâm lý
+Q0234	độc thân
+Q0235	57%
+Q0236	NONE
+Q0237	đồi Sainte-Geneviève
+Q0238	NONE
+Q0239	NONE
+Q0240	thần học và triết học
+Q0241	NONE
+Q0242	NONE
+Q0243	Cao nguyên nhỏ Saclay
+Q0244	cuộc nổi loạn của sinh viên năm 1968
+Q0245	tìm những khu vực rộng hơn
+Q0246	NONE
+Q0247	Các trường đại học Paris từ I đến VII
+Q0248	Sorbonne và Trường Sư phạm (École normale supérieure), Trường Mỏ (École des Mines) cùng Collège de France
+Q0249	NONE
+Q0250	khoảng 600.000 sinh viên
+Q0251	CROUS
+Q0252	Cité internationale universitaire
+Q0253	được bao bọc bởi một hệ thống các đại lộ vành đai và từ các cửa ô của Paris, các đường quốc lộ, xa lộ tỏa đi khắp vùng và tới các tỉnh
+Q0254	Haussmann
+Q0255	khá khó khăn và dày đặc xe cộ
+Q0256	NONE
+Q0257	NONE
+Q0258	NONE
+Q0259	các làn đường được phép chạy chung với xe buýt, ở nhiều phố những người đi xe đạp còn có làn đường riêng
+Q0260	Vélib'
+Q0261	khuyến khích giao thông công cộng và xe đạp
+Q0262	NONE
+Q0263	Charles-de-Gaulle ở phía đông bắc và Orly
+Q0264	NONE
+Q0265	Orly
+Q0266	NONE
+Q0267	đường cao tốc, xe buýt và tuyến RER B
+Q0268	Charles-de-Gaulle
+Q0269	Paris
+Q0270	các trận bóng bầu dục quan trọng
+Q0271	NONE
+Q0272	NONE
+Q0273	Sân vận động Công viên các hoàng tử (Parc des Princes)
+Q0274	NONE
+Q0275	Sân Stade de France
+Q0276	NONE
+Q0277	nam tước Haussmann
+Q0278	37
+Q0279	Haussmann
+Q0280	NONE
+Q0281	đại lộ Winston-Churchill
+Q0282	sân giữa của Palais de Chaillot
+Q0283	các công trình quan trọng, cả cổ và hiện đại
+Q0284	NONE
+Q0285	NONE
+Q0286	La Défense với công trình Grande Arche
+Q0287	không nằm trên đường thẳng này
+Q0288	Axe historique
+Q0289	NONE
+Q0290	giấy phép đặc biệt
+Q0291	NONE
+Q0292	những quy định của thành phố, như về màu sắc, kiểu cửa sổ
+Q0293	Tour Generali
+Q0294	NONE
+Q0295	nhiều cửa hiệu thời trang cao cấp và khách sạn sang trọng Plaza Athénée
+Q0296	Đại lộ Saint-Michel
+Q0297	quảng trường Trocadéro
+Q0298	NONE
+Q0299	NONE
+Q0300	NONE
+Q0301	NONE
+Q0302	Concorde
+Q0303	Bộ Tư pháp, khách sạn Ritz danh tiếng và nhiều cửa hàng xa xỉ
+Q0304	NONE
+Q0305	tâm của Paris
+Q0306	Cầu Pont Neuf
+Q0307	đảo Île de la Cité
+Q0308	NONE
+Q0309	Gothic
+Q0310	NONE
+Q0311	NONE
+Q0312	Guimard, Plumet hay Lavirotte với phong cách Tân nghệ thuật, kế đó Mallet-Stevens, Roux-Spitz, Dudok, Henri Sauvage, Le Corbusier, Auguste Perret
+Q0313	Ieoh Ming Pei
+Q0314	nghệ thuật và văn minh châu Phi, Á, Đại Dương và Mỹ
+Q0315	NONE
+Q0316	Guimard, Plumet hay Lavirotte với phong cách Tân nghệ thuật, kế đó Mallet-Stevens, Roux-Spitz, Dudok, Henri Sauvage, Le Corbusier, Auguste Perret
+Q0317	NONE
+Q0318	tạo ra các không gian xanh
+Q0319	NONE
+Q0320	NONE
+Q0321	kỹ sư Jean-Charles Alphand và họa sĩ phong cảnh Jean-Pierre Barillet-Deschamps

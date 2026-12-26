@@ -1,0 +1,313 @@
+Q0641	tiếng Anh và tiếng Pháp
+Q0642	Nữ hoàng Elizabeth II
+Q0643	NONE
+Q0644	dân chủ đại nghị liên bang và một quốc gia quân chủ lập hiến
+Q0645	nguồn tài nguyên tự nhiên phong phú và hệ thống thương mại phát triển cao
+Q0646	tiếng Pháp
+Q0647	NONE
+Q0648	tiếp nhận người nhập cư quy mô lớn từ nhiều quốc gia
+Q0649	thứ 11
+Q0650	NONE
+Q0651	Canada
+Q0652	thành viên
+Q0653	G8, G20, Hiệp định Thương mại Tự do Bắc Mỹ, Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương
+Q0654	NONE
+Q0655	chỉ đường cho nhà thám hiểm người Pháp Jacques Cartier đến làng Stadacona
+Q0656	Donnacona
+Q0657	NONE
+Q0658	NONE
+Q0659	NONE
+Q0660	NONE
+Q0661	"làng" hay "khu định cư"
+Q0662	chỉ đường cho nhà thám hiểm người Pháp Jacques Cartier đến làng Stadacona
+Q0663	kanata trong ngôn ngữ của người Iroquois Saint Lawrence
+Q0664	NONE
+Q0665	NONE
+Q0666	năm 1841
+Q0667	Tân Pháp
+Q0668	NONE
+Q0669	NONE
+Q0670	phía bắc
+Q0671	NONE
+Q0672	bắc bộ khu vực Yukon
+Q0673	7500 TCN
+Q0674	NONE
+Q0675	các khu định cư thường xuyên, nông nghiệp, kết cấu phân tầng xã hội phức tạp, và các mạng lưới mậu dịch
+Q0676	Beringia theo đường cầu lục địa Bering
+Q0677	Beringia theo đường cầu lục địa Bering
+Q0678	NONE
+Q0679	bình nguyên Old Crow và các động Bluefish
+Q0680	các dịch bệnh truyền nhiễm mới được đưa đến bùng phát lặp lại nhiều lần
+Q0681	Các dân tộc Trước tiên (First Nations), Inuit, và Métis
+Q0682	các dân tộc Thổ dân Canada phải chịu tổn thất do các dịch bệnh truyền nhiễm mới được đưa đến bùng phát lặp lại nhiều lần
+Q0683	NONE
+Q0684	NONE
+Q0685	NONE
+Q0686	NONE
+Q0687	từ 200.000 đến hai triệu
+Q0688	ngày 24 tháng 7
+Q0689	NONE
+Q0690	John Cabot
+Q0691	John Cabot
+Q0692	Jacques Cartier
+Q0693	Ý
+Q0694	NONE
+Q0695	NONE
+Q0696	khoảng năm 1000 CN
+Q0697	NONE
+Q0698	Port Royal
+Q0699	mậu dịch da lông thú
+Q0700	Anh
+Q0701	NONE
+Q0702	Humphrey Gilbert
+Q0703	các cuộc chiến sau của giai đoạn này
+Q0704	Cupids và Ferryland
+Q0705	bốn
+Q0706	NONE
+Q0707	năm 1610
+Q0708	NONE
+Q0709	thông qua đạo luật Québec vào năm 1774, mở rộng lãnh thổ của Québec đến Ngũ Đại Hồ và thung lũng sông Ohio
+Q0710	NONE
+Q0711	tạo nên tỉnh Quebec từ Tân Pháp, và sáp nhập đảo Cape Breton vào Nova Scotia
+Q0712	NONE
+Q0713	1769
+Q0714	Anh ngữ
+Q0715	NONE
+Q0716	Pháp ngữ
+Q0717	Anh Quốc công nhận tình trạng độc lập của Hoa Kỳ và nhượng lại các lãnh thổ ở phía nam của Ngũ Đại Hồ cho Hoa Kỳ
+Q0718	NONE
+Q0719	hòa giải những người nói tiếng Anh trung thành tại Quebec
+Q0720	1791
+Q0721	626.628
+Q0722	Hoa Kỳ và Anh Quốc
+Q0723	chạy trốn Nạn đói lớn Ireland
+Q0724	các bệnh truyền nhiễm
+Q0725	NONE
+Q0726	NONE
+Q0727	năm 1815
+Q0728	Hiệp định Oregon
+Q0729	Hiệp định Oregon
+Q0730	NONE
+Q0731	NONE
+Q0732	Nguyện vọng của người Canada về việc có chính phủ chịu trách nhiệm
+Q0733	1840
+Q0734	NONE
+Q0735	nhanh chóng thất bại
+Q0736	ngày 1 tháng 7 năm 1867
+Q0737	Ontario, Québec, Nova Scotia, và New Brunswick
+Q0738	năm 1873
+Q0739	sự bất bình của người Métis bùng phát thành Nổi dậy Red River
+Q0740	NONE
+Q0741	NONE
+Q0742	thuế quan
+Q0743	NONE
+Q0744	Năm 1898
+Q0745	tài trợ việc xây dựng ba tuyến đường sắt xuyên lục địa
+Q0746	các ngành công nghiệp chế tạo
+Q0747	Quân đoàn Canada
+Q0748	Anh Quốc
+Q0749	Anh Quốc vẫn duy trì quyền kiểm soát trên lĩnh vực đối ngoại của Canada theo Đạo luật Liên minh
+Q0750	NONE
+Q0751	khoảng 60.000 bị giết và 173.000 bị thương
+Q0752	NONE
+Q0753	NONE
+Q0754	William Lyon Mackenzie King
+Q0755	kinh tế bị suy thoái, khiến toàn quốc gặp cảnh gian khổ
+Q0756	Trận Dieppe năm 1942, Đồng Minh xâm chiếm Ý, đổ bộ Normandie, trận Normandie, và trận Scheldt vào năm 1944
+Q0757	NONE
+Q0758	NONE
+Q0759	các trang thiết bị quân sự
+Q0760	tháng 12 năm 1939
+Q0761	thi hành song ngữ chính thức (tiếng Anh và tiếng Pháp)
+Q0762	chấp thuận quốc kỳ lá phong hiện nay vào năm 1965, thi hành song ngữ chính thức (tiếng Anh và tiếng Pháp) vào năm 1969, và lập thể chế đa nguyên văn hóa chính thức vào năm 1971
+Q0763	NONE
+Q0764	hình thành một bản sắc Canada mới
+Q0765	NONE
+Q0766	năm 1971
+Q0767	Mặt trận giải phóng Québec (FLQ)
+Q0768	NONE
+Q0769	Tây bộ Canada
+Q0770	NONE
+Q0771	NONE
+Q0772	Cách mạng Yên tĩnh
+Q0773	thất bại
+Q0774	Khủng hoảng Oka năm 1990
+Q0775	một phần trong lực lượng liên minh do Hoa Kỳ lãnh đạo
+Q0776	NONE
+Q0777	Chuyến bay 182 của Air India phát nổ vào năm 1985, vụ mưu sát hàng loạt lớn nhất trong lịch sử Canada; Thảm sát trường Bách khoa École vào năm 1989, một vụ xả súng đại học với mục tiêu là các nữ sinh; và Khủng hoảng Oka năm 1990
+Q0778	Chuyến bay 182 của Air India phát nổ vào năm 1985
+Q0779	NONE
+Q0780	NONE
+Q0781	Saint Pierre và Miquelon
+Q0782	NONE
+Q0783	Hoa Kỳ
+Q0784	NONE
+Q0785	Nga
+Q0786	Greenland
+Q0787	NONE
+Q0788	Đại Tây Dương ở phía đông đến Thái Bình Dương ở phía tây, phía bắc là Bắc Băng Dương
+Q0789	NONE
+Q0790	NONE
+Q0791	trạm Alert của Quân đội Canada
+Q0792	Canada-Hoa Kỳ
+Q0793	NONE
+Q0794	năm 1925
+Q0795	nằm ở mũi phía bắc của đảo Ellesmere – vĩ độ 82,5°B – cách Bắc Cực 817 kilômét (508 mi)
+Q0796	Dãy núi Rocky của Canada và Dãy núi Coast
+Q0797	sát hại 2.000 người Nisga'a và hủy diệt làng của họ tại thung lũng sông Nass ở bắc bộ British Columbia
+Q0798	NONE
+Q0799	khoảng 31.700 hồ lớn hơn 3 kilômét vuông (300 ha), nhiều hơn bất kỳ quốc gia nào khác
+Q0800	hành lang Thành phố Québec – Windsor
+Q0801	tám
+Q0802	NONE
+Q0803	NONE
+Q0804	NONE
+Q0805	dưới −40 °C (−40 °F)
+Q0806	British Columbia Duyên hải
+Q0807	NONE
+Q0808	gần −15 °C (5 °F)
+Q0809	Mùa đông
+Q0810	NONE
+Q0811	Tổ chức Hợp tác và Phát triển kinh tế (OECD) và G8
+Q0812	NONE
+Q0813	Ngân hàng Canada
+Q0814	thặng dư 46,9 tỷ CAD
+Q0815	Sở giao dịch chứng khoán Toronto
+Q0816	NONE
+Q0817	ngành công nghiệp dịch vụ
+Q0818	ngành công nghiệp dịch vụ
+Q0819	sự phát triển của các ngành chế tạo, khai mỏ, và các lĩnh vực dịch vụ
+Q0820	từ một nền kinh tế nông thôn mức độ lớn sang nền kinh tế đô thị hóa, công nghiệp
+Q0821	các mỏ khoáng sản lân cận hoặc các nguồn gỗ
+Q0822	một trong các quốc gia lớn nhất về cung cấp nông sản trên thế giới
+Q0823	thiếc và urani
+Q0824	Các mỏ cát dầu Athabasca và các tài sản khác
+Q0825	NONE
+Q0826	NONE
+Q0827	loại trừ thuế quan giữa hai quốc gia
+Q0828	NONE
+Q0829	NONE
+Q0830	từ sau Chiến tranh thế giới thứ hai
+Q0831	các mối quan tâm về sự độc lập năng lượng và sở hữu ngoại quốc trong lĩnh vực chế tạo
+Q0832	khuyến khích đầu tư nước ngoài
+Q0833	NONE
+Q0834	các tay máy robot Canadarm, Canadarm2 và Dextre
+Q0835	một nước tiên phong
+Q0836	Radarsat-1 và 2, ISIS và MOST
+Q0837	NONE
+Q0838	trạm vũ trụ quốc tế (ISS)
+Q0839	NONE
+Q0840	NONE
+Q0841	NONE
+Q0842	toàn quyền
+Q0843	Trong các tình thế khủng hoảng nhất định
+Q0844	tham gia trực tiếp vào các lĩnh vực cai trị
+Q0845	Thủ tướng Canada
+Q0846	NONE
+Q0847	đa số giản đơn
+Q0848	75
+Q0849	do toàn quyền yêu cầu, theo cố vấn của thủ tướng trong vòng bốn năm tính từ cuộc bầu cử trước đó, hoặc nếu chính phủ thất bại trong một cuộc bỏ phiếu tín nhiệm tại nghị viện
+Q0850	Đảng Bảo thủ (đảng cầm quyèn), Đảng Tân Dân chủ (đối lập chính thức), Đảng Tự do, Khối Người Québec, và Đảng Xanh
+Q0851	Hiến pháp Canada
+Q0852	khẳng định sự cai trị dựa trên tiền lệ nghị viện và phân chia quyền lực giữa các chính phủ liên bang và cấp tỉnh
+Q0853	đảm bảo các quyền lợi và quyền tự do mà theo thường lệ không thể bị chà đạp bởi bất kỳ chính phủ nào
+Q0854	Đạo luật Hiến pháp 1982
+Q0855	NONE
+Q0856	Các hiệp định Được đánh số
+Q0857	Đạo luật người Da đỏ (Indian Act), các hiệp định khác nhau và các án lệ pháp
+Q0858	NONE
+Q0859	cung cấp các dịch vụ như y tế, và miễn thuế
+Q0860	tương đối hòa bình
+Q0861	toàn quyền
+Q0862	Richard Wagner
+Q0863	giải thích các pháp luật và có quyền phủ định các đạo luật của nghị viện nếu chúng vi hiến
+Q0864	NONE
+Q0865	NONE
+Q0866	cấp cao có quyền hạn cấp tỉnh và lãnh thổ
+Q0867	NONE
+Q0868	chia sẻ đường biên giới không được bảo vệ dài nhất thế giới, hợp tác trong các chiến dịch và tập luyện quân sự, và là đối tác thương mại lớn nhất của nhau
+Q0869	NONE
+Q0870	do Canada từng góp phần giải phóng Hà Lan trong Chiến tranh thế giới thứ hai
+Q0871	tư cách viên của minh trong Thịnh vượng chung các quốc gia và Cộng đồng Pháp ngữ
+Q0872	việc duy trì quan hệ đầy đủ với Cuba và từ chối chính thức tham gia trong Cuộc xâm chiếm Iraq năm 2003
+Q0873	Anh Quốc
+Q0874	Canada gắn bó chặt chẽ với Đế quốc Anh và Thịnh vượng chung
+Q0875	Chiến tranh Boer lần thứ hai, Chiến tranh thế giới thứ nhất và Chiến tranh thế giới thứ hai
+Q0876	đa phương hóa
+Q0877	NONE
+Q0878	NONE
+Q0879	Lester B. Pearson
+Q0880	NONE
+Q0881	NONE
+Q0882	NONE
+Q0883	các tranh luận về sự dính líu của họ đến các quốc gia khác
+Q0884	NONE
+Q0885	NONE
+Q0886	Canada, Ý, Anh Quốc, Na Uy, và Nga
+Q0887	Nga tiến hành chiếm thám hiểm dưới nước đến Bắc Cực
+Q0888	NONE
+Q0889	NONE
+Q0890	NONE
+Q0891	các tỉnh
+Q0892	bảo đảm các tiêu chuẩn thống nhất hợp lý về các dịch vụ và thuế được thi hành giữa các tỉnh giàu hơn và nghèo hơn
+Q0893	Các tỉnh
+Q0894	mười tỉnh và ba lãnh thổ
+Q0895	NONE
+Q0896	NONE
+Q0897	theo hướng dân số già hơn
+Q0898	80%
+Q0899	81
+Q0900	NONE
+Q0901	NONE
+Q0902	dưới 150 kilômét (93 mi)
+Q0903	NONE
+Q0904	NONE
+Q0905	hành lang thành phố Québec –Windsor, Lower Mainland tại British Columbia, và hành lang Calgary–Edmonton tại Alberta
+Q0906	tăng trưởng 18,4%
+Q0907	NONE
+Q0908	4%
+Q0909	Trung Quốc, Philippines và Ấn Độ
+Q0910	19,8%
+Q0911	NONE
+Q0912	gần gấp hai
+Q0913	hơn 10%
+Q0914	các khu vực đô thị lớn như Toronto, Montreal và Vancouver
+Q0915	Canada
+Q0916	chính sách kinh tế và đoàn tụ gia đình
+Q0917	38,7%
+Q0918	NONE
+Q0919	Kitô giáo
+Q0920	đa tôn giáo
+Q0921	NONE
+Q0922	khoảng 23,9% cư dân Canada coi rằng mình không tôn giáo, so với 16,5% vào năm 2001
+Q0923	tốt hơn mức trung bình của OECD
+Q0924	NONE
+Q0925	tốt hơn mức trung bình của OECD
+Q0926	5–7
+Q0927	NBC
+Q0928	Độ tuổi bắt buộc đến trường có phạm vi từ 5–7 đến 16–18 tuổi
+Q0929	NONE
+Q0930	địa vị ngang nhau trong các tòa án liên bang, Nghị viện, và trong toàn bộ các cơ quan liên bang
+Q0931	Canada có hai ngôn ngữ chính thức là tiếng Anh và tiếng Pháp
+Q0932	NONE
+Q0933	đảm bảo có trường học sử dụng chúng tại tất cả các tỉnh và lãnh thổ
+Q0934	New Brunswick
+Q0935	NONE
+Q0936	NONE
+Q0937	NONE
+Q0938	Hiến chương Pháp ngữ 1977
+Q0939	11 nhóm ngôn ngữ Thổ dân
+Q0940	có số người nói thành thạo đủ lớn
+Q0941	cho phép nói cả tiếng Anh và tiếng Pháp tại các cơ quan lập pháp cấp tỉnh, và các đạo luật được ban hành bằng cả hai ngôn ngữ
+Q0942	Các Lãnh thổ Tây Bắc
+Q0943	NONE
+Q0944	NONE
+Q0945	NONE
+Q0946	một văn hóa Québec khác biệt với văn hóa Canada Anh ngữ
+Q0947	NONE
+Q0948	NONE
+Q0949	tài trợ công khai chăm sóc sức khỏe, áp thuế cao hơn để tái phân phối của cải, xóa bỏ tử hình, những nôc lự mạnh mẽ nhằm loại trừ nghèo khổ, kiểm soát súng nghiêm ngặt, và hợp pháp hóa hôn nhân đồng tính
+Q0950	NONE
+Q0951	Québec
+Q0952	những ảnh hưởng của các dân tộc thành phần
+Q0953	NONE

@@ -1,0 +1,318 @@
+Q2225	NONE
+Q2226	NONE
+Q2227	để thanh lọc tâm thức
+Q2228	NONE
+Q2229	một môi trường được ảnh hưởng bởi những người theo Kì-na giáo tại Gujarat
+Q2230	Lớn lên với một bà mẹ sùng tín Tì-thấp-nô trong một môi trường được ảnh hưởng bởi những người theo Kì-na giáo tại Gujarat
+Q2231	NONE
+Q2232	NONE
+Q2233	bốn con trai
+Q2234	phương pháp nhịn ăn
+Q2235	13
+Q2236	NONE
+Q2237	NONE
+Q2238	hiệp hội Thần Trí học (hoặc Thông Thiên học)
+Q2239	NONE
+Q2240	Đại học College Luân Đôn
+Q2241	NONE
+Q2242	giúp ông thu thập những kinh nghiệm giá trị trong việc quản lý và duy trì một tổ chức
+Q2243	ông đọc sách và đổi sang ăn chay ngay trên phương diện tri thức
+Q2244	NONE
+Q2245	NONE
+Q2246	gia đình đã giấu kín chuyện này
+Q2247	NONE
+Q2248	tháng 6 năm 1891
+Q2249	gia đình đã giấu kín chuyện này
+Q2250	NONE
+Q2251	thời đó có rất nhiều người làm nghề này và Gandhi không phải là một luật sư năng nổ tại pháp tòa
+Q2252	sống một cuộc sống khiêm tốn bằng cách soạn lời thỉnh nguyện cho những người tố tụng
+Q2253	chấp nhận một hợp đồng lâu dài của một công ty Ấn Độ
+Q2254	khi ông bắt đầu một cuộc hành trình đến Pretoria
+Q2255	từ chối chuyển từ toa xe hạng nhất đến toa hạng ba
+Q2256	Ông bị vất ra khỏi xe lửa tại Pietermaritzburg
+Q2257	NONE
+Q2258	NONE
+Q2259	ông từ chối và hùng hồn bước ra khỏi tòa
+Q2260	NONE
+Q2261	khi bước ra tòa thuyết trình
+Q2262	18
+Q2263	loại bỏ quyền bầu cử của người di dân Ấn Độ
+Q2264	NONE
+Q2265	tiếp tục đấu tranh chống sự bất công được áp dụng đối với người Ấn tại đây
+Q2266	thu xếp trở về Ấn Độ
+Q2267	NONE
+Q2268	chuyển hóa cộng đồng người Ấn tại Nam Phi thành một lực lượng chính trị hỗn tạp, làm tràn ngập chính quyền cũng như báo chí với những lời trần thuật về sự bất mãn của người Ấn và những bằng chứng của sự kì thị nơi người Anh tại Nam Phi
+Q2269	NONE
+Q2270	thu xếp trở về Ấn Độ
+Q2271	Viện Lập Pháp Natal và chính quyền Anh
+Q2272	nguyên tắc Chấp trì chân lý và đấu tranh bất bạo lực
+Q2273	đình công, từ chối không ký chứng, đốt giấy ký chứng hoặc tham gia những cuộc kháng cự bất bạo động khác
+Q2274	không khả quan hơn, vẫn tiếp tục sa đoạ
+Q2275	NONE
+Q2276	NONE
+Q2277	300 người Ấn Độ và 800 người làm mướn
+Q2278	Tại một cuộc biểu tình lớn được tổ chức tại Johannesburg vào tháng 9 ngay trong năm đó
+Q2279	NONE
+Q2280	NONE
+Q2281	NONE
+Q2282	phản bác luật mới và chịu đựng hình phạt để thực hiện việc này thay vì phản kháng bằng phương tiện bạo lực
+Q2283	để phản ứng những đồng hương Ấn Độ theo chủ nghĩa dân tộc một cách hung bạo
+Q2284	1910
+Q2285	người đã trải qua một sự chuyển biến tôn giáo sâu sắc với niềm tin vào một dạng "chủ nghĩa vô chính phủ" của Kitô giáo
+Q2286	quyển Chí Tôn ca cũng như những tác phẩm của Lev Nikolayevich Tolstoy
+Q2287	NONE
+Q2288	NONE
+Q2289	Những năm lưu trú tại Nam Phi
+Q2290	Lev Nikolayevich Tolstoy
+Q2291	NONE
+Q2292	Quốc dân Đại hội Ấn Độ
+Q2293	quyền công dân đầy đủ, tự do và quyền lợi trong Đế quốc Anh
+Q2294	Gopal Krishna Gokhale
+Q2295	NONE
+Q2296	NONE
+Q2297	những chủ đề Ấn Độ, chính trị và công chúng Ấn
+Q2298	người Anh
+Q2299	NONE
+Q2300	họ được trả công rất ít
+Q2301	1918
+Q2302	NONE
+Q2303	NONE
+Q2304	cuộc kích động tại Champaran và phong trào Chấp trì chân lý tại Kheda
+Q2305	cánh tay phải của Gandhi
+Q2306	trồng indigo và những nông sản bán được trên thị trường
+Q2307	NONE
+Q2308	Lập cơ sở trên lòng tự tin của người làng
+Q2309	người giúp cố cựu và người mới từ địa phương
+Q2310	phân biệt tiện dân, bắt phụ nữ mang khăn che và áp chế họ
+Q2311	NONE
+Q2312	để có được một tổng quan về các thôn làng
+Q2313	đòi trả tự do lại cho ông
+Q2314	NONE
+Q2315	Bapu (người cha già dân tộc) và Mahātmā (tâm hồn vĩ đại)
+Q2316	ký một hiệp định đảm bảo trả lương cao hơn và kiểm soát việc cho nông dân nghèo địa phương thuê đất, xoá bỏ việc tăng thuế cũng như việc thu thuế đến khi nạn đói chấm dứt
+Q2317	họ tạm dừng thu thuế, đảm bảo trợ cấp
+Q2318	NONE
+Q2319	NONE
+Q2320	khi ông bị cảnh sát bắt giam với lý do gây bạo động và được yêu cầu rời địa phương này
+Q2321	NONE
+Q2322	Tất cả những thành phố và thị xã lớn đều đóng cửa; các hoạt động cơ quan chính phủ đều phải được quân đội đảm nhiệm
+Q2323	cuộc đại tàn sát ở Amritsar
+Q2324	rất hòa bình
+Q2325	cho phép chính phủ bắt giam những người bị vu khống gây loạn mà không cần đưa ra tòa duyệt
+Q2326	NONE
+Q2327	đảng Quốc dân Đại hội
+Q2328	NONE
+Q2329	Một tổ chức có giai cấp của các uỷ ban
+Q2330	y phục tự dệt ở nhà
+Q2331	NONE
+Q2332	đóng một lệ phí trên danh nghĩa
+Q2333	NONE
+Q2334	tẩy chay những sản phẩm ngoại lai, đặc biệt là những sản phẩm Anh
+Q2335	được bầu làm chủ tịch hội Liên hiệp Tự trị Toàn Ấn Độ (All India Home Rule League)
+Q2336	NONE
+Q2337	NONE
+Q2338	tẩy chay các cơ quan giáo dục và pháp tòa Anh, từ chức không làm cho chính quyền, từ chối không đóng thuế và huỷ bỏ những danh hiệu, huy chương Anh
+Q2339	gây loạn
+Q2340	đạt được sức lôi cuốn và thành công rộng lớn, gia lực cho người Ấn chưa từng có từ xưa nay
+Q2341	NONE
+Q2342	một cuộc xung đột bạo lực tại thị xã Chauri Chaura, bang Uttar Pradesh
+Q2343	sau một ca mổ viêm ruột thừa
+Q2344	ủng hộ việc đảng tham dự cơ quan lập pháp
+Q2345	một cuộc tuyệt thực ba tuần mùa thu năm 1924
+Q2346	hai phái
+Q2347	NONE
+Q2348	NONE
+Q2349	Chakravarti Rajagopalachari và Sardar Vallabhbhai Patel
+Q2350	NONE
+Q2351	Không có nhân cách hùng mạnh của Gandhi để kiềm chế các người đồng sự
+Q2352	NONE
+Q2353	kêu gọi chính quyền Anh đảm bảo địa vị chủ quyền (dominion status) trong vòng một năm
+Q2354	Sir John Simon
+Q2355	giải quyết cái nêm giữa đảng Swaraj và Quốc dân Đại hội, và khai mở các phương pháp chống kì thị dân vô giai cấp, uống rượu, thiếu học và nghèo đói
+Q2356	sự tẩy chay hội đồng của các đảng Ấn Độ
+Q2357	NONE
+Q2358	NONE
+Q2359	NONE
+Q2360	cuộc Hành trình muối (Salt March) đến Dandi
+Q2361	hơn 60.000 người bị bắt giam
+Q2362	NONE
+Q2363	từ 21 tháng 3 đến 6 tháng 4 năm 1930
+Q2364	hơn 60.000
+Q2365	NONE
+Q2366	sang Anh tham dự hội nghị bàn tròn (Round Table Conference) tại Luân Đôn
+Q2367	chính quyền Anh đồng ý thả tất cả những tù nhân chính trị để bù cho việc đình chỉ cuộc vận động bất phục tòng
+Q2368	NONE
+Q2369	Hiệp ước Gandhi-Irwin được đóng dấu
+Q2370	NONE
+Q2371	nó chỉ lưu ý đến những tiểu vương cũng như những nhóm thiểu số Ấn Độ hơn là một sự phó truyền quyền lực (transfer of power)
+Q2372	NONE
+Q2373	Lord Willingdon
+Q2374	cách li hoàn toàn ông và các người đi theo ủng hộ
+Q2375	NONE
+Q2376	NONE
+Q2377	1932
+Q2378	NONE
+Q2379	đảm bảo cho dân ti tiện Dalit những khu bầu cử riêng trong hiến pháp mới
+Q2380	buộc chính quyền tiếp nhận một hệ thống công bằng hơn
+Q2381	một cuộc tuyệt thực 6 ngày
+Q2382	thành viên theo chủ nghĩa cộng sản, xã hội, công đoàn, sinh viên, tôn giáo bảo thủ, kinh doanh và quyền sở hữu
+Q2383	NONE
+Q2384	NONE
+Q2385	Khi đảng Quốc dân Đại hội Ấn Độ tranh luận về tuyển cử và chấp nhận quyền chính trị dưới kế hoạch liên bang
+Q2386	nếu ông rút lui thì hình tượng của ông đối với thường dân Ấn Độ sẽ ngưng đè nén toàn thể hội viên của đảng
+Q2387	khi lãnh đạo một đảng đã có lần tạm thời thừa nhận sự phù hợp chính trị với chính quyền Anh
+Q2388	việc ông thăng tiến, nhậm chức chủ tịch vào năm 1938
+Q2389	NONE
+Q2390	Bose không thừa nhận nguyên tắc bất bạo lực cũng như dân quyền
+Q2391	NONE
+Q2392	NONE
+Q2393	NONE
+Q2394	NONE
+Q2395	nguyên tắc bất bạo lực cũng như dân quyền
+Q2396	Subhas Chandra Bose
+Q2397	Ấn Độ không thể tham gia một cuộc chiến với mục đích bề ngoài là giành tự do dân chủ trong khi chính tự do dân chủ này bị phủ nhận tại Ấn Độ
+Q2398	NONE
+Q2399	1939
+Q2400	cho ông thấy cách áp dụng mục đích của cuộc chiến tại Ấn Độ sau chiến tranh
+Q2401	hoàn toàn phủ định
+Q2402	hoàn toàn đồng cảm
+Q2403	NONE
+Q2404	NONE
+Q2405	quyết định nhất, cực lực nhất
+Q2406	một số người trong Quốc hội và một số nhóm chính trị khác
+Q2407	NONE
+Q2408	đối lập người Anh trong thời đoạn chiến đấu sinh tử của họ là một việc phi đạo đức
+Q2409	xác nhận việc người Anh rời nước Ấn
+Q2410	một cuộc vận động đấu tranh giành độc lập Ấn Độ lớn nhất cho đến bây giờ
+Q2411	nếu Ấn Độ không được đảm bảo tự do ngay lập tức
+Q2412	duy trì kỉ luật hòa bình và "làm hay chết"
+Q2413	NONE
+Q2414	NONE
+Q2415	"vô chính phủ có tổ chức"
+Q2416	sự bắt giam số đông và bạo lực ở một mức độ chưa từng có
+Q2417	sức khoẻ sa sút và một ca mổ cần thiết
+Q2418	cái chết của vợ Kasturbai
+Q2419	NONE
+Q2420	điện Aga Khan tại Pune
+Q2421	NONE
+Q2422	đây là một sự kiện có thể làm lòng căm phẫn của công chúng vượt khỏi tầm kiểm soát
+Q2423	9 tháng 8 năm 1942
+Q2424	NONE
+Q2425	vốn có bản chất dân tộc và hiện thế hơn
+Q2426	NONE
+Q2427	những người cầm đầu không những muốn lập chính quyền nhanh như có thể khi người Anh trao quyền lại, mà còn muốn ngăn cản Mohammed Ali Jinnah và Liên minh Hồi giáo đạt vị trí ngang hàng với đảng Quốc dân Đại hội
+Q2428	từ khước những đề nghị trong kế hoạch của phái đoàn chính phủ Anh năm 1946
+Q2429	việc chia quyền với Liên minh Hồi giáo (Muslim League) cũng như sự phân chia và hạ giảm chính quyền trung ương có thể xảy ra
+Q2430	NONE
+Q2431	NONE
+Q2432	NONE
+Q2433	NONE
+Q2434	đây là con đường duy nhất để tránh cuộc nội chiến
+Q2435	NONE
+Q2436	sự hỗ trợ trong đảng và toàn quốc dành cho Gandhi rất sâu rộng
+Q2437	phản đối cực lực sự phân chia
+Q2438	NONE
+Q2439	sự thoả thuận của ông
+Q2440	NONE
+Q2441	xuôi lòng, tán đồng bước thực hiện này
+Q2442	NONE
+Q2443	NONE
+Q2444	NONE
+Q2445	NONE
+Q2446	một quốc gia Ấn Độ thống nhất
+Q2447	NONE
+Q2448	các vùng Đông và Tây Ấn Độ
+Q2449	người Ấn giáo, đạo Sikhs, Phật giáo, Kì-na giáo, đạo Parsi, Kitô giáo và đạo Do Thái
+Q2450	các cộng đồng Ấn Độ giáo và Hồi giáo tại Ấn Độ
+Q2451	thiểu số người Hồi giáo sẽ bị bức áp một cách có hệ thống bởi phần lớn môn đồ Ấn Độ giáo trong một quốc gia Ấn Độ thống nhất
+Q2452	NONE
+Q2453	NONE
+Q2454	Nathuram Godse
+Q2455	thiếu bằng chứng
+Q2456	người chịu trách nhiệm cho việc chính quyền suy nhược
+Q2457	NONE
+Q2458	NONE
+Q2459	một môn đồ Ấn giáo cực đoan
+Q2460	Narayan Apte
+Q2461	câu tôn kính hướng đến thần Rama, là một dấu hiệu gợi cảm tâm linh Gandhi cũng như lý tưởng đạt sự thống nhất với hòa bình vĩnh hằng của ông
+Q2462	ông lăn xuống đất, chắp hai tay trước ngực ở tư thế chào
+Q2463	NONE
+Q2464	NONE
+Q2465	"He Ram, He Ram" hoặc "Rama, Rama"
+Q2466	NONE
+Q2467	tính có thật của câu này
+Q2468	"Ô kìa Rama!"
+Q2469	NONE
+Q2470	một vũ khí chính trị
+Q2471	NONE
+Q2472	trở thành một người ăn chay tuyệt đối
+Q2473	NONE
+Q2474	Ấn Độ giáo, Kì-na giáo và Phật giáo
+Q2475	NONE
+Q2476	ăn chay đủ cung cấp chất dinh dưỡng tối thiểu cho thân thể
+Q2477	trong thời gian du học tại Luân Đôn
+Q2478	khái niệm Phạm hạnh (sa. brahmacarya) trong các tôn giáo Ấn Độ
+Q2479	NONE
+Q2480	Phạm hạnh (sa. brahmacarya)
+Q2481	cuộc phấn đấu chống lại sự thôi thúc tính dục và những cuộc ghen tuông vì bà Kasturba
+Q2482	để có thể phát triển lòng từ bi thay vì đam mê nhục dục
+Q2483	NONE
+Q2484	từ năm 36 tuổi
+Q2485	phú quý và thành công
+Q2486	mặc y phục phương Tây
+Q2487	cách ăn mặc được ông liên tưởng đến phú quý và thành công
+Q2488	người Ấn tự sản xuất vải
+Q2489	vải từ sợi chỉ tự se
+Q2490	NONE
+Q2491	NONE
+Q2492	vì họ không cho những kẻ ti tiện vào đền thờ
+Q2493	NONE
+Q2494	Rabindranath Tagore
+Q2495	một cơn động đất xảy ra tại Bihar
+Q2496	một cơn động đất chỉ có thể xảy ra trên cơ sở năng lực thiên nhiên, không phải vì lý do đạo đức
+Q2497	NONE
+Q2498	NONE
+Q2499	các học giả hậu thực dân
+Q2500	bộ phim Gandhi (1982)
+Q2501	Richard Attenborough
+Q2502	bộ phim miêu tả Gandhi như một người dùng một tay đưa Ấn Độ đến sự độc lập và bỏ qua những nhân vật quan trọng khác
+Q2503	NONE
+Q2504	NONE
+Q2505	The Making of the Mahatma
+Q2506	cái nhìn của ông về Adolf Hitler và Chủ nghĩa Đức Quốc Xã
+Q2507	NONE
+Q2508	"Bullshit!"
+Q2509	tính đạo đức giả
+Q2510	người Do Thái có thể đạt được tình thương của Thượng đế nếu họ sẵn lòng đi đến cái chết như những cảm tử chết vì nghĩa
+Q2511	26 tháng 9 năm 1896
+Q2512	NONE
+Q2513	NONE
+Q2514	tất cả mọi người Ấn chính là da thịt của mình, máu mủ của mình
+Q2515	Ông nói với họ bằng ngôn ngữ của họ
+Q2516	NONE
+Q2517	NONE
+Q2518	xông ngay tới một cảnh vinh quang cao quý mới
+Q2519	dân Ấn
+Q2520	NONE
+Q2521	hai lần
+Q2522	tiết kiệm tiền bằng cách cho quân sĩ sống nhờ nhà dân và buộc các nhà giàu phải cho triều đình vay tiền
+Q2523	các chính sách này vi phạm đến các tự do hiến định của nhân dân
+Q2524	cho quân sĩ sống nhờ nhà dân và buộc các nhà giàu phải cho triều đình vay tiền
+Q2525	nhà vua sẽ phục hồi Công giáo (Catholic)
+Q2526	cảm thấy bị mất thể diện
+Q2527	NONE
+Q2528	huỷ bỏ việc bắt buộc vay tiền và đóng quân tại nhà dân
+Q2529	John Hampden
+Q2530	NONE
+Q2531	1629
+Q2532	1628
+Q2533	đòi thần dân nộp "tiền đóng tàu"
+Q2534	NONE
+Q2535	kinh cầu nguyện Anh
+Q2536	triệu tập một quốc hội vào năm 1640
+Q2537	toàn thể nước Anh và Scotland
+Q2538	The Long Parliament
+Q2539	NONE
+Q2540	dân Scotland nổi lên chống đối
+Q2541	NONE
+Q2542	dân Scotland nổi lên chống đối

@@ -1,0 +1,320 @@
+Q0954	Anh Quốc, Pháp, và thổ dân
+Q0955	NONE
+Q0956	thông qua các chương trình, các đạo luật, và các thể chế như Công ty Phát thanh-Truyền hình Canada (CBC), Cục Điện ảnh Quốc gia Canada (NFB), và Ủy ban Phát thanh-Truyền hình và Viễn thông Canada (CRTC)
+Q0957	ngôn ngữ, nghệ thuật và âm nhạc
+Q0958	phong cảnh và chân dung về những người bản địa tại vùng Duyên hải Tây Bắc Thái Bình Dương
+Q0959	dân tộc chủ nghĩa và duy tâm chủ nghĩa
+Q0960	NONE
+Q0961	NONE
+Q0962	Tom Thomson – họa sĩ nổi tiếng nhất của quốc gia – hay Group of Seven
+Q0963	một thập kỷ
+Q0964	năm 1917
+Q0965	The Bold Canadian
+Q0966	Nelly Furtado, Avril Lavigne, Michael Bublé, Drake, The Weeknd và Justin Bieber
+Q0967	NONE
+Q0968	Ủy ban Phát thanh-Truyền hình và Viễn thông Canada
+Q0969	sản sinh ra những nhà soạn nhạc, nhạc sĩ, ban nhạc nổi tiếng ở tầm quốc tế
+Q0970	NONE
+Q0971	trên 200 năm
+Q0972	NONE
+Q0973	NONE
+Q0974	bi đá trên băng và bóng đá Canada
+Q0975	NONE
+Q0976	tổ chức một số sự kiện thể thao quốc tế cao cấp
+Q0977	thập niên 1770
+Q0978	năm 2026
+Q0979	NONE
+Q0980	NONE
+Q0981	trừng phạt kinh tế
+Q0982	NONE
+Q0983	NONE
+Q0984	Cuộc chiến không mở rộng ra ngoài vùng biên giới Iraq/Kuwait/Ả Rập Xê Út
+Q0985	Iraq, Kuwait và những vùng giáp biên giới Ả Rập Xê Út
+Q0986	Iraq xâm chiếm Kuwait
+Q0987	Kuwait đã "khoan nghiêng" giếng dầu của họ vào biên giới Iraq
+Q0988	Iraq xâm chiếm Kuwait ngày 2 tháng 8 năm 1990
+Q0989	Chiến dịch "Lá chắn sa mạc" (Desert Shield) và "Bão táp sa mạc" (Desert Storm)
+Q0990	ngày 22 tháng 3 năm 2003
+Q0991	Chiến tranh vịnh Ba Tư
+Q0992	Desert Storm
+Q0993	Cuộc chiến của mọi cuộc chiến
+Q0994	NONE
+Q0995	Harb Tahrir al-Kuwait
+Q0996	NONE
+Q0997	một "caza tự trị" bên trong Iraq của Đế chế Ottoman
+Q0998	Kuwait và Iraq
+Q0999	NONE
+Q1000	NONE
+Q1001	những quan chức Iraq
+Q1002	1913
+Q1003	Anh
+Q1004	chiến tranh thế giới thứ nhất
+Q1005	để xác nhận việc Kuwait từng là một phần của lãnh thổ Iraq và đã bị chủ nghĩa thực dân tách ra một cách không công bằng, và Iraq sáp nhập Kuwait để bù "phí tổn kinh tế" khi họ phải bảo vệ Kuwait trước Iran cũng như việc Kuwait đã khoan nghiêng vào các giếng dầu của họ
+Q1006	Iraq
+Q1007	vì Iraq là nước đệm chống lại Iran bảo vệ cho toàn bộ các nước Ả Rập
+Q1008	Iraq sáp nhập Kuwait để bù "phí tổn kinh tế" khi họ phải bảo vệ Kuwait trước Iran cũng như việc Kuwait đã khoan nghiêng vào các giếng dầu của họ
+Q1009	làm tăng giá dầu mỏ thông qua việc cắt giảm sản lượng khai thác của OPEC
+Q1010	NONE
+Q1011	NONE
+Q1012	để được Iraq bảo vệ khỏi những người Shi'ite ở Iran
+Q1013	NONE
+Q1014	Hoa Kỳ
+Q1015	NONE
+Q1016	NONE
+Q1017	NONE
+Q1018	NONE
+Q1019	vùng Trung Đông
+Q1020	Palestine
+Q1021	chủ nghĩa thực dân Anh
+Q1022	một cách để khôi phục Đế chế Babylon
+Q1023	ngày 29 tháng 12 năm 1979
+Q1024	Hoa Kỳ
+Q1025	NONE
+Q1026	NONE
+Q1027	hỗ trợ cho nhiều nhóm chiến binh Ả Rập và Palestine như Abu Nidal
+Q1028	444 ngày
+Q1029	nhằm mở ra khả năng về những quan hệ có thể có với Iraq
+Q1030	Iran sẽ không thể thắng trong cuộc chiến
+Q1031	Trung Quốc
+Q1032	Donald Rumsfeld
+Q1033	NONE
+Q1034	tháng 11 năm 1983
+Q1035	NONE
+Q1036	Trung Quốc
+Q1037	Liên Xô, Pháp, Ai Cập
+Q1038	NONE
+Q1039	NONE
+Q1040	sợ rằng nước Iran cách mạng sẽ đánh bại Iraq và xuất khẩu Cách mạng Hồi giáo của mình sang các nước Trung Đông khác
+Q1041	Viện hòa bình quốc tế Stockholm
+Q1042	sợ rằng nước Iran cách mạng sẽ đánh bại Iraq và xuất khẩu Cách mạng Hồi giáo của mình sang các nước Trung Đông khác
+Q1043	khoảng 200 triệu đô la Mỹ
+Q1044	máy bay trực thăng
+Q1045	NONE
+Q1046	Chủ tịch Uỷ ban thượng nghị viện
+Q1047	NONE
+Q1048	bệnh than
+Q1049	Bộ Thương mại Hoa Kỳ
+Q1050	NONE
+Q1051	Clostridium botulinum, Histoplasma capsulatum, Brucella melitensis và Clostridium perfringens
+Q1052	NONE
+Q1053	kinh tế
+Q1054	5 tỷ dollar
+Q1055	Cuộc chiến của Iraq với Iran và sự suy sụp trong sản xuất và buôn bán dầu mỏ của họ
+Q1056	xây dựng đường ống dẫn dầu qua Jordan
+Q1057	NONE
+Q1058	1983
+Q1059	NONE
+Q1060	NONE
+Q1061	George H. W. Bush
+Q1062	NONE
+Q1063	Việc tiếp cận tới nguồn dầu mỏ ở Vịnh Péc xích và an ninh của các quốc gia đồng minh chủ chốt trong vùng
+Q1064	Ngày 2 tháng 10 năm 1989
+Q1065	NONE
+Q1066	Iraq tấn công xâm chiến Kuwait
+Q1067	sẽ phục vụ cho những lợi ích lâu dài và thúc đẩy sự ổn định ở cả Vịnh Péc xích và Trung Đông
+Q1068	Saddam Hussein
+Q1069	April Glaspie
+Q1070	NONE
+Q1071	NONE
+Q1072	phác ra những bất bình của mình đối với Kuwait, trong khi hứa hẹn rằng ông sẽ không xâm chiếm Kuwait trước khi tiếp diễn những cuộc đàm phán thẳng thắn khác
+Q1073	NONE
+Q1074	NONE
+Q1075	NONE
+Q1076	NONE
+Q1077	Hai
+Q1078	những trù tính của Saddam đã bị ảnh hưởng bởi việc nhận thức được rằng Hoa Kỳ không quan tâm tới vấn đề
+Q1079	không bật đèn xanh
+Q1080	phù hợp với tính trung lập chính thức của Hoa Kỳ về vấn đề Iraq-Kuwait
+Q1081	NONE
+Q1082	NONE
+Q1083	Thiếu tướng Fahd Ahmed Al-Fahd
+Q1084	một sự giả mạo
+Q1085	Bộ trưởng Ngoại giao Kuwait
+Q1086	một âm mưu của CIA và Kuwait nhằm làm mất ổn định kinh tế và chính trị Iraq
+Q1087	1989
+Q1088	NONE
+Q1089	NONE
+Q1090	NONE
+Q1091	ngày 2 tháng 8 năm 1990
+Q1092	bộ binh và xe bọc thép
+Q1093	Alaa Hussein Ali
+Q1094	Ả Rập Xê Út
+Q1095	NONE
+Q1096	Cung Emir
+Q1097	kêu gọi tìm ra một giải pháp cho cuộc xung đột từ bên trong Liên đoàn Ả Rập, và cảnh báo chống lại sự can thiệp từ bên ngoài
+Q1098	661
+Q1099	Ngày 3 tháng 8
+Q1100	NONE
+Q1101	Hoa Kỳ
+Q1102	NONE
+Q1103	NONE
+Q1104	lên án cuộc xâm lược và yêu cầu Iraq rút quân
+Q1105	NONE
+Q1106	Ả Rập Xê Út
+Q1107	Riyadh
+Q1108	để ngăn Iraq xâm lược Ả Rập Xê Út
+Q1109	NONE
+Q1110	NONE
+Q1111	một sa mạc rộng lớn với điều kiện khí hậu khắc nghiệt
+Q1112	các giếng dầu ở Hama
+Q1113	NONE
+Q1114	là kẻ trông coi bất hợp pháp của những thành phố linh thiêng như Mecca và Medina
+Q1115	Iraq nợ Ả Rập Xê Út tới khoảng 26 tỷ đô la Mỹ
+Q1116	NONE
+Q1117	lôi kéo sự ủng hộ từ Nhóm huynh đệ Hồi giáo và chia rẽ nhóm Hồi giáo Mu-gia-hít-đin với Ả Rập Xê Út
+Q1118	Thánh Ala vĩ đại
+Q1119	những lời phát biểu
+Q1120	NONE
+Q1121	USS Wisconsin
+Q1122	NONE
+Q1123	ngăn chặn đà tiến của quân đội Iraq
+Q1124	NONE
+Q1125	48
+Q1126	USS Dwight D. Eisenhower và USS Independence
+Q1127	500.000 quân
+Q1128	NONE
+Q1129	cảm thấy rằng cuộc chiến là công việc nội bộ của Ả Rập, hay lo ngại sự tăng cường ảnh hưởng của Mỹ ở Kuwait
+Q1130	NONE
+Q1131	khi chứng khiến sự hiếu chiến của Iraq đối với các nước Ả Rập khác, và khi được hứa hẹn viện trợ kinh tế cũng như giảm nợ
+Q1132	74%
+Q1133	Afghanistan, Argentina, Úc, Bahrain, Bangladesh, Canada, Tiệp Khắc, Đan Mạch, Ai Cập, Pháp, Đức, Hy Lạp, Hungary, Honduras, Ý, Kuwait, Maroc, Hà Lan, New Zealand, Niger, Na Uy, Oman, Pakistan, Ba Lan, Bồ Đào Nha, Qatar, Ả Rập Xê Út, Sénégal, Hàn Quốc, Tây Ban Nha, Syria, Thổ Nhĩ Kỳ, Các Tiểu vương quốc Ả Rập Thống nhất, Anh
+Q1134	34
+Q1135	NONE
+Q1136	Không đổi máu lấy dầu
+Q1137	vũ khí hạt nhân hay vũ khí hủy diệt hàng loạt
+Q1138	Ả Rập Xê Út
+Q1139	sự gây hấn lộ liễu sẽ không có chỗ đứng
+Q1140	lịch sử vi phạm nhân quyền của Iraq dưới chế độ Tổng thống Saddam Hussein, nguy cơ Iraq có thể phát triển vũ khí hạt nhân hay vũ khí hủy diệt hàng loạt và rằng "sự gây hấn lộ liễu sẽ không có chỗ đứng"
+Q1141	NONE
+Q1142	NONE
+Q1143	NONE
+Q1144	NONE
+Q1145	đã lôi những đứa trẻ ra khỏi lồng ấp trong các bệnh viện Kuwait và để chúng chết dưới sàn
+Q1146	chính phủ Kuwait
+Q1147	tổ chức các công dân cho một nước Kuwait tự do
+Q1148	NONE
+Q1149	NONE
+Q1150	11 triệu dollar
+Q1151	NONE
+Q1152	Tổ chức Giải phóng Palestine dưới quyền lãnh đạo của Yasser Arafat hoàn toàn ủng hộ Saddam Hussein
+Q1153	những hứa hẹn về việc tăng cường viện trợ
+Q1154	NONE
+Q1155	việc rút quân khỏi Kuwait phải được "gắn liền với" sự rút quân đồng thời của quân đội Syria ra khỏi Liban và quân đội Israel ra khỏi Bờ Tây, Dải Gaza, Cao nguyên Golan, và Nam Liban
+Q1156	Syria, Israel và liên minh chống Iraq
+Q1157	rút quân không điều kiện ra khỏi Kuwait
+Q1158	NONE
+Q1159	Một ngày
+Q1160	NONE
+Q1161	NONE
+Q1162	Saddam Hussein
+Q1163	hơn 1.000 lần xuất kích một ngày
+Q1164	Cuộc chiến vĩ đại, cuộc chiến của mọi cuộc chiến đã bắt đầu. Bình minh thắng lợi đã rất gần khi cuộc thử thách cuối cùng đã đến.
+Q1165	NONE
+Q1166	sáng sớm ngày 17 tháng 1 năm 1991
+Q1167	một máy bay
+Q1168	NONE
+Q1169	phá hủy các cơ sở không quân và phòng không của Iraq
+Q1170	Ả Rập Xê Út và sáu nhóm tàu sân bay của liên minh ở Vịnh Péc-xích
+Q1171	một máy bay
+Q1172	các hệ thống tên lửa đất đối không SAM dày đặc của Iraq
+Q1173	các vũ khí dẫn đường chính xác (hay "bom thông minh"), bom bầy, BLU-82 "daisy cutters" và tên lửa hành trình
+Q1174	NONE
+Q1175	Iraq
+Q1176	NONE
+Q1177	NONE
+Q1178	các sở chỉ huy và thông tin
+Q1179	38
+Q1180	NONE
+Q1181	Iran
+Q1182	khoảng 115 tới 140 chiếc
+Q1183	4% so với trước chiến tranh
+Q1184	các bệ phóng tên lửa Scud, các địa điểm vũ khí hủy diệt hàng loạt, những cơ sở nghiên cứu vũ khí và các lực lượng hải quân
+Q1185	NONE
+Q1186	NONE
+Q1187	thiếu những điều kiện địa lý thích hợp để ẩn náu
+Q1188	NONE
+Q1189	Giai đoạn thứ ba
+Q1190	Khoảng một phần ba không lực liên quân
+Q1191	những cơ sở dân sự thuần tuý
+Q1192	một trung tâm thông tin quân đội
+Q1193	NONE
+Q1194	NONE
+Q1195	một trung tâm thông tin quân đội
+Q1196	bom thông minh điều khiển bằng tia laser
+Q1197	nơi tránh bom của thường dân
+Q1198	NONE
+Q1199	vô tuyến, vòi nước uống, máy phát điện riêng
+Q1200	vài chiếc limousine đen chạy ra chạy vào qua cánh cổng ngầm ở phía sau
+Q1201	NONE
+Q1202	Xát-đam
+Q1203	quân Iraq phải lùi bước trước các lực lượng Ả Rập Xê Út được các lính thủy đánh bộ và không quân Mỹ yểm trợ
+Q1204	khi tăng tầm bắn, tên lửa Scud bị giảm đi rất nhiều về độ chính xác và khả năng sát thương
+Q1205	Iraq không chỉ kiểm soát được phần lớn những nguồn cung cấp dầu ở Trung Đông mà sau đó còn đe dọa được lực lượng quân Mỹ triển khai dọc theo các đường chiến tuyến
+Q1206	28 người Mỹ đã thiệt mạng
+Q1207	NONE
+Q1208	buộc Israel tham gia cuộc chiến và các nước Ả Rập khác rút lui khỏi nó
+Q1209	NONE
+Q1210	tăng cường tập trung quân đội và giảm bớt khoảng cách tiếp tế
+Q1211	NONE
+Q1212	NONE
+Q1213	rút lui khỏi những vùng đất rộng lớn về giữ những cứ điểm mạnh của họ
+Q1214	NONE
+Q1215	phân tán các sư đoàn ra
+Q1216	NONE
+Q1217	phân tán các sư đoàn ra
+Q1218	NONE
+Q1219	Sư đoàn thiết giáp số 1 Hoàng gia Anh
+Q1220	NONE
+Q1221	Quân đoàn VII Hoa Kỳ
+Q1222	Vệ binh cộng hòa
+Q1223	NONE
+Q1224	NONE
+Q1225	NONE
+Q1226	xe bọc thép
+Q1227	lực lượng Vệ binh cộng hoà Iraq
+Q1228	NONE
+Q1229	triển khai quân và thu hẹp mặt trận chỉ ở phía nam Thành phố Kuwait và mở rộng tới vùng ngoại ô Basra
+Q1230	nguy cơ bị tấn công ồ ạt vào sườn
+Q1231	làm chậm sự di chuyển của quân địch và giao chiến dọc theo các giới tuyến không dễ dàng bị chọc thủng hay đánh ngang sườn
+Q1232	pháo binh
+Q1233	làm tăng khoảng cách tiếp tế của quân Iraq một cách không cần thiết
+Q1234	NONE
+Q1235	chiến đấu và tiêu diệt một cách hiệu quả các xe tăng Iraq từ khoảng cách xa gấp ba lần khoảng cách có thể tác chiến của xe tăng Iraq
+Q1236	chiến đấu bên trong Thành phố Kuwait
+Q1237	NONE
+Q1238	những ống nhòm hồng ngoại và loại đạn năng lượng động lực từ các xe M1 Abrams
+Q1239	NONE
+Q1240	NONE
+Q1241	NONE
+Q1242	Chiến tranh trong thành phố làm giảm tầm chiến đấu
+Q1243	Hoa Kỳ
+Q1244	vùng lãnh thổ Iraq bị chiếm đóng
+Q1245	do những thiệt hại đã phải hứng chịu của hệ thống vận chuyển công cộng
+Q1246	các tướng lĩnh Iraq còn trung thành
+Q1247	NONE
+Q1248	vì sự ủng hộ và hợp tác của họ với Saddam Hussein
+Q1249	NONE
+Q1250	NONE
+Q1251	$16 tỷ
+Q1252	vì các điều khoản trong các hiệp ước chấm dứt Chiến tranh thế giới thứ hai
+Q1253	NONE
+Q1254	$61,1 tỷ
+Q1255	các dịch vụ cung cấp cho lực lượng liên quân như thực phẩm và vận chuyển
+Q1256	NONE
+Q1257	không chính xác
+Q1258	ngày 28 tháng 1 năm 1991
+Q1259	CNN
+Q1260	NONE
+Q1261	Peter Jennings của ABC, Dan Rather của CBS và Tom Brokaw của NBC
+Q1262	NONE
+Q1263	ABC News
+Q1264	Baghdad
+Q1265	Annex Foxtrot
+Q1266	để ngăn chặn tiết lộ các thông tin gây rắc rối về chính trị
+Q1267	những cuộc họp báo ngắn của quân đội
+Q1268	NONE
+Q1269	sự cho phép của quân đội và bộ phận kiểm duyệt
+Q1270	NONE
+Q1271	NONE
+Q1272	sự chống đối từ bên trong nước Mỹ
+Q1273	NONE

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết quả hỏi đáp trích xuất UIT-ViQuAD 2.0</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1c2330; --muted: #5d6878; --line: #dfe3ea;
+    --accent: #2456c8; --row-alt: #fafbfc; --sel: #eaf0ff;
+    --good: #1a7f37; --good-bg: #dff3e4; --part: #9a5b00; --part-bg: #fdecc8; --bad: #c62828; --bad-bg: #fde0de;
+    --hl: #fff1a8; --hl-line: #c9a400;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --panel: #1b2029; --text: #e6e9ef; --muted: #9aa5b5; --line: #2f3643;
+      --accent: #7ea6ff; --row-alt: #1f2530; --sel: #26324d;
+      --good: #6fd08a; --good-bg: #173524; --part: #f0c060; --part-bg: #3d2f10; --bad: #ff7b72; --bad-bg: #45201e;
+      --hl: #5a4a00; --hl-line: #e0c040;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; font-variant-numeric: tabular-nums; width: 100%; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; text-align: left; }
+  .num { text-align: right; white-space: nowrap; }
+  td.best { font-weight: 700; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+  .controls label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  select, input[type=text], button {
+    font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 7px; padding: 6px 9px; max-width: 100%; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .info { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; color: var(--muted); font-size: 14px; margin: 10px 2px; }
+  .pager { display: flex; gap: 8px; align-items: center; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+  .card .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .card .q { font-size: 16.5px; font-weight: 600; margin: 4px 0 10px; }
+  .answers { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 6px 10px; align-items: baseline; }
+  .answers .who { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .answers .txt { overflow-wrap: anywhere; }
+  .answers .none { color: var(--muted); font-style: italic; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 5px; padding: 1px 7px; white-space: nowrap; }
+  .badge.good { background: var(--good-bg); color: var(--good); }
+  .badge.part { background: var(--part-bg); color: var(--part); }
+  .badge.bad  { background: var(--bad-bg);  color: var(--bad); }
+  .badge.gold { background: var(--sel); color: var(--accent); }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+  .ctx { margin: 8px 0 0; padding: 10px 12px; background: var(--row-alt); border-radius: 8px; font-size: 14.5px; line-height: 1.65; overflow-wrap: anywhere; }
+  mark { background: var(--hl); color: inherit; border-bottom: 2px solid var(--hl-line); border-radius: 2px; padding: 0 1px; }
+  .empty { color: var(--muted); padding: 30px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kết quả hỏi đáp trích xuất UIT-ViQuAD 2.0</h1>
+  <p class="sub" id="sub"></p>
+
+  <div class="panel scroll">
+    <h2>Các mô hình</h2>
+    <table id="stats"></table>
+    <p class="hint">EM: trùng khớp hoàn toàn với một đáp án. F1: mức trùng lặp về từ. Với câu không trả lời được, mô hình chỉ đúng khi trả lời rỗng. Cách chấm giống metric <code>squad_v2</code>.</p>
+  </div>
+
+  <div class="panel">
+    <div class="controls">
+      <label>Hiển thị
+        <select id="mode"></select>
+      </label>
+      <label>Loại câu hỏi
+        <select id="kind">
+          <option value="">Tất cả</option>
+          <option value="has">Trả lời được</option>
+          <option value="no">Không trả lời được</option>
+        </select>
+      </label>
+      <label>Bài Wikipedia
+        <select id="title"><option value="">Tất cả</option></select>
+      </label>
+      <label>Sắp xếp
+        <select id="sort">
+          <option value="id">Theo thứ tự câu</option>
+          <option value="hard">Câu nhiều mô hình sai trước</option>
+        </select>
+      </label>
+      <label>Tô trong đoạn văn
+        <select id="hl"></select>
+      </label>
+      <label>Tìm trong câu hỏi
+        <input type="text" id="q" placeholder="vd. năm nào" size="16">
+      </label>
+      <button id="clear">Bỏ lọc</button>
+    </div>
+  </div>
+
+  <div class="info"><span id="info"></span>
+    <span class="pager"><button id="prev">← Trước</button><span id="page"></span><button id="next">Sau →</button></span>
+  </div>
+  <div id="list"></div>
+  <div class="empty" id="empty" hidden>Không có câu nào khớp với bộ lọc.</div>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const N = DATA.q.length, PAGE = 20;
+const f1d = x => x.toFixed(1);
+
+// ---- chấm điểm, theo đúng cách của metric squad_v2
+const PUNCT = new Set("!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~");
+function normalize(s) {
+  s = Array.from(s.toLowerCase()).filter(ch => !PUNCT.has(ch)).join("");
+  s = s.replace(/\b(a|an|the)\b/g, " ");
+  return s.split(/\s+/).filter(Boolean).join(" ");
+}
+function f1(gold, pred) {
+  const g = normalize(gold).split(" ").filter(Boolean), p = normalize(pred).split(" ").filter(Boolean);
+  if (!g.length || !p.length) return g.length === p.length ? 1 : 0;
+  const cnt = {}; for (const t of g) cnt[t] = (cnt[t] || 0) + 1;
+  let same = 0; for (const t of p) if (cnt[t] > 0) { cnt[t]--; same++; }
+  if (!same) return 0;
+  const P = same / p.length, R = same / g.length;
+  return 2 * P * R / (P + R);
+}
+function scoreOne(i, pred) {   // -> [em, f1] của một dự đoán cho câu i
+  const golds = DATA.gold[i].length ? DATA.gold[i] : [""];
+  let em = 0, f = 0;
+  for (const g of golds) { em = Math.max(em, normalize(g) === normalize(pred) ? 1 : 0); f = Math.max(f, f1(g, pred)); }
+  return [em, f];
+}
+const impossible = i => DATA.gold[i].length === 0;
+const nHas = DATA.gold.filter(g => g.length).length, nNo = N - nHas;
+for (const m of DATA.models) {
+  m.em = new Array(N); m.f1 = new Array(N);
+  let em = 0, f = 0, hEm = 0, hF = 0, nEm = 0;
+  for (let i = 0; i < N; i++) {
+    const [e, x] = scoreOne(i, m.pred[i]); m.em[i] = e; m.f1[i] = x; em += e; f += x;
+    if (impossible(i)) nEm += e; else { hEm += e; hF += x; }
+  }
+  m.s = { em: 100 * em / N, f1: 100 * f / N, hEm: 100 * hEm / nHas, hF: 100 * hF / nHas, nEm: 100 * nEm / nNo, empty: 100 * m.pred.filter(p => !p).length / N };
+}
+DATA.models.sort((a, b) => b.s.f1 - a.s.f1);
+const nWrongOf = i => DATA.models.reduce((a, m) => a + (m.em[i] ? 0 : 1), 0);
+const state = { page: 0 };
+
+function stats() {
+  const t = $("stats"), head = el("tr");
+  const cols = [["Mô hình", ""], ["Loại", ""], ["EM", "num"], ["F1", "num"], [`EM trả lời được (${nHas})`, "num"], [`F1 trả lời được (${nHas})`, "num"],
+                [`EM không trả lời được (${nNo})`, "num"], ["% trả lời rỗng", "num"]];
+  for (const [h, c] of cols) head.append(el("th", c, h));
+  const thead = el("thead"); thead.append(head);
+  const body = el("tbody"), keys = ["em", "f1", "hEm", "hF", "nEm"];
+  const best = {}; for (const k of keys) best[k] = Math.max(...DATA.models.map(m => m.s[k]));
+  for (const m of DATA.models) {
+    const tr = el("tr"); tr.title = "File: " + m.file;
+    tr.append(el("td", "", m.model), el("td", "", m.type));
+    for (const k of keys) tr.append(el("td", "num" + (m.s[k] === best[k] ? " best" : ""), f1d(m.s[k])));
+    tr.append(el("td", "num", f1d(m.s.empty)));
+    body.append(tr);
+  }
+  t.append(thead, body);
+}
+
+(function controls() {
+  const mode = $("mode");
+  mode.append(new Option("Tất cả các câu", "all"));
+  mode.append(new Option("Câu có ít nhất một mô hình sai", "anyerr"));
+  mode.append(new Option("Câu mọi mô hình đều sai", "allerr"));
+  DATA.models.forEach((m, i) => mode.append(new Option(`${m.short} sai (không trùng khớp hoàn toàn)`, "err:" + i)));
+  DATA.models.forEach((m, i) => mode.append(new Option(`${m.short} sai hẳn (F1 = 0)`, "zero:" + i)));
+  DATA.models.forEach((m, i) => mode.append(new Option(`${m.short} bịa đáp án cho câu không trả lời được`, "fa:" + i)));
+  DATA.models.forEach((m, i) => mode.append(new Option(`${m.short} trả lời rỗng cho câu trả lời được`, "miss:" + i)));
+  for (const t of DATA.titles) $("title").append(new Option(t, t));
+  $("hl").append(new Option("Đáp án đúng", "gold"));
+  DATA.models.forEach((m, i) => $("hl").append(new Option("Đáp án của " + m.short, String(i))));
+  for (const id of ["mode", "kind", "title", "sort", "hl"]) $(id).onchange = () => { state.page = 0; refresh(); };
+  $("q").oninput = () => { state.page = 0; refresh(); };
+  $("clear").onclick = () => { $("mode").value = "all"; $("kind").value = ""; $("title").value = ""; $("q").value = ""; state.page = 0; refresh(); };
+  $("prev").onclick = () => { state.page--; refresh(); window.scrollTo(0, $("list").offsetTop - 60); };
+  $("next").onclick = () => { state.page++; refresh(); window.scrollTo(0, $("list").offsetTop - 60); };
+})();
+
+function matches(i) {
+  const mode = $("mode").value, kind = $("kind").value, title = $("title").value, q = $("q").value.trim().toLowerCase();
+  const imp = impossible(i);
+  if (kind === "has" && imp) return false;
+  if (kind === "no" && !imp) return false;
+  if (title && DATA.titles[DATA.title[i]] !== title) return false;
+  if (q && !DATA.q[i].toLowerCase().includes(q)) return false;
+  if (mode === "anyerr" && !DATA.models.some(m => !m.em[i])) return false;
+  if (mode === "allerr" && !DATA.models.every(m => !m.em[i])) return false;
+  const k = mode.includes(":") ? +mode.split(":")[1] : -1, m = DATA.models[k];
+  if (mode.startsWith("err:") && m.em[i]) return false;
+  if (mode.startsWith("zero:") && m.f1[i] > 0) return false;
+  if (mode.startsWith("fa:") && !(imp && m.pred[i])) return false;
+  if (mode.startsWith("miss:") && !(!imp && !m.pred[i])) return false;
+  return true;
+}
+
+function spansToMark(i) {   // các đoạn [đầu, cuối) cần tô trong đoạn văn, đã gộp chồng lấn
+  const ctx = DATA.ctx[DATA.cid[i]], src = $("hl").value, spans = [];
+  if (src === "gold") DATA.gold[i].forEach((g, k) => { const s = DATA.start[i][k]; if (ctx.slice(s, s + g.length) === g) spans.push([s, s + g.length]); else { const j = ctx.indexOf(g); if (j >= 0) spans.push([j, j + g.length]); } });
+  else { const p = DATA.models[+src].pred[i]; if (p) { const j = ctx.indexOf(p); if (j >= 0) spans.push([j, j + p.length]); } }
+  spans.sort((a, b) => a[0] - b[0]);
+  const out = [];
+  for (const s of spans) { const last = out[out.length - 1]; if (last && s[0] <= last[1]) last[1] = Math.max(last[1], s[1]); else out.push(s.slice()); }
+  return out;
+}
+
+function card(i) {
+  const c = el("div", "card"), imp = impossible(i);
+  const meta = el("div", "meta");
+  meta.append(el("span", "", "#" + i), el("span", "", DATA.titles[DATA.title[i]]), el("span", "", imp ? "không trả lời được" : "trả lời được"));
+  c.append(meta, el("div", "q", DATA.q[i]));
+  const a = el("div", "answers");
+  a.append(el("span", "who", "Đáp án"), el("span", "badge gold", "đúng"));
+  a.append(imp ? el("span", "txt none", "(đoạn văn không có đáp án)") : el("span", "txt", Array.from(new Set(DATA.gold[i])).join("  ·  ")));
+  for (const m of DATA.models) {
+    const p = m.pred[i], em = m.em[i], f = m.f1[i];
+    const b = em ? el("span", "badge good", "✓ đúng") : f > 0 ? el("span", "badge part", "≈ F1 " + f.toFixed(2)) : el("span", "badge bad", "✗ sai");
+    a.append(el("span", "who", m.short), b, p ? el("span", "txt", p) : el("span", "txt none", "(trả lời rỗng)"));
+  }
+  c.append(a);
+  const d = el("details"), s = el("summary", "", "Xem đoạn văn");
+  d.append(s);
+  d.ontoggle = () => {
+    if (!d.open || d.querySelector(".ctx")) return;
+    const ctx = DATA.ctx[DATA.cid[i]], box = el("p", "ctx"); let pos = 0;
+    for (const [x, y] of spansToMark(i)) { box.append(ctx.slice(pos, x), el("mark", "", ctx.slice(x, y))); pos = y; }
+    box.append(ctx.slice(pos));
+    d.append(box);
+  };
+  c.append(d);
+  return c;
+}
+
+function refresh() {
+  const ids = [];
+  for (let i = 0; i < N; i++) if (matches(i)) ids.push(i);
+  if ($("sort").value === "hard") ids.sort((a, b) => nWrongOf(b) - nWrongOf(a) || a - b);
+  const pages = Math.max(1, Math.ceil(ids.length / PAGE));
+  state.page = Math.min(Math.max(0, state.page), pages - 1);
+  const list = $("list"); list.textContent = "";
+  for (const i of ids.slice(state.page * PAGE, (state.page + 1) * PAGE)) list.append(card(i));
+  $("empty").hidden = ids.length > 0;
+  $("info").textContent = `${ids.length}/${N} câu khớp`;
+  $("page").textContent = `Trang ${state.page + 1}/${pages}`;
+  $("prev").disabled = state.page === 0; $("next").disabled = state.page >= pages - 1;
+  return ids;
+}
+
+$("sub").textContent = `Tập validation: ${N} câu hỏi (${nHas} trả lời được, ${nNo} không trả lời được) trên ${DATA.ctx.length} đoạn văn của ${DATA.titles.length} bài Wikipedia, ` +
+  `${DATA.models.length} mô hình. Dữ liệu lấy từ results/viquad2_predictions/, tạo lúc ${DATA.built}.`;
+stats(); refresh();
+</script>
+</body>
+</html>

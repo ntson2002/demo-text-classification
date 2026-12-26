@@ -1,0 +1,310 @@
+Q3187	Một phần tư lực lượng lao động mất việc làm
+Q3188	NONE
+Q3189	nước Mỹ đang ở thời điểm tồi tệ nhất của cuộc khủng hoảng lớn nhất trong lịch sử
+Q3190	tất cả ngân hàng tại 32 trên 48 tiểu bang cũng như Đặc khu Columbia đều đóng cửa
+Q3191	Hitler được bổ nhiệm làm Thủ tướng Đức
+Q3192	tất cả ngân hàng tại 32 trên 48 tiểu bang cũng như Đặc khu Columbia đều đóng cửa
+Q3193	các tổ chức tội phạm và giới sống ngoài pháp luật ngày càng gia tăng
+Q3194	vấn đề cấp bách vì có đến hàng chục triệu người thất nghiệp
+Q3195	Trong 30 lần nói chuyện buổi tối trên sóng phát thanh
+Q3196	sửa chữa dài hạn những gì sai trái, đặc biệt là với hệ thống ngân hàng và tài chính
+Q3197	NONE
+Q3198	NONE
+Q3199	vấn đề cấp bách vì có đến hàng chục triệu người thất nghiệp
+Q3200	cứu nguy, hồi phục và cải cách
+Q3201	NONE
+Q3202	để thiết kế các chương trình hành động
+Q3203	một phần là do khủng hoảng niềm tin vì người dân cảm thấy e ngại khi quyết định chi tiêu hoặc đầu tư
+Q3204	NONE
+Q3205	những thượng nghị sĩ như George Norris, Robert F. Wagner và Hugo Black cũng như nhóm cố vấn chuyên môn được tuyển chọn từ giới trí thức khoa bảng
+Q3206	NONE
+Q3207	ông đệ trình Quốc hội con số kỷ lục các dự luật, và tất cả đều được thông qua
+Q3208	tập trung vào phần đầu của chiến lược: cứu trợ khẩn cấp
+Q3209	khi nước Mỹ đang trong tình trạng hốt hoảng vì sự sụp đổ của hệ thống ngân hàng
+Q3210	ngày 4 tháng 3 năm 1933
+Q3211	thông qua Đạo luật Ngân hàng Khẩn cấp (Emergency Banking Act)
+Q3212	NONE
+Q3213	Điều duy nhất mà chúng ta nên sợ hãi là nỗi sợ của chính mình
+Q3214	NONE
+Q3215	NONE
+Q3216	vì sức ép của các cựu chiến binh
+Q3217	cắt giảm ngân sách liên bang
+Q3218	giảm chi tiêu về nghiên cứu và giáo dục
+Q3219	cắt giảm tiền lương chính phủ và ngân sách dành cho lục quân và hải quân
+Q3220	NONE
+Q3221	Ông cắt khỏi danh sách hưu bổng khoảng 500.000 cựu chiến binh và quả phụ cũng như cắt giảm phúc lợi đối với những người còn lại
+Q3222	NONE
+Q3223	việc thành lập ra Cơ quan Quản trị Tiến trình Xây dựng Công chánh (Works Progress Administration)
+Q3224	thiết lập nên hệ thống an sinh xã hội và hứa hẹn nền an ninh kinh tế cho người già, người nghèo và người bệnh
+Q3225	Đạo luật Wagner
+Q3226	thiết lập quyền liên bang của công nhân được quyền thành lập công đoàn, quyền thương thuyết tập thể và quyền tham gia đình công
+Q3227	thiết lập ban cứu nguy quốc gia để thuê mướn 2 triệu gia trưởng trên toàn quốc
+Q3228	NONE
+Q3229	cộng đồng thương mại
+Q3230	thành lập Liên đoàn Tự do Mỹ (American Liberty League)
+Q3231	NONE
+Q3232	NONE
+Q3233	nhờ vào Đạo luật Wagner
+Q3234	NONE
+Q3235	NONE
+Q3236	các công đoàn
+Q3237	NONE
+Q3238	tấn công Roosevelt một cách điên cuồng và so sánh ông với Marx và Lênin
+Q3239	quân bình ngân sách "thường lệ"
+Q3240	NONE
+Q3241	tăng gấp đôi dưới thời Hoover từ 16% lên đến 33,6% tổng sản lượng quốc gia năm 1932
+Q3242	tăng từ 8,0% tổng sản lượng quốc gia dưới thời Tổng thống Hoover năm 1932 lên 10,2% tổng sản lượng quốc gia năm 1936
+Q3243	NONE
+Q3244	Chi tiêu thâm thủng
+Q3245	Thất nghiệp giảm đáng kể trong nhiệm kỳ đầu của Roosevelt từ 25% khi ông nhậm chức xuống còn 14,3% năm 1937
+Q3246	NONE
+Q3247	khi những người thất nghiệp trước đây được tuyển mộ quân dịch
+Q3248	năm 1936 là 34% cao hơn so với năm 1932 và 58% cao hơn trong năm 1940
+Q3249	nền kinh tế phát triển 58% từ năm 1932 đến năm 1940
+Q3250	NONE
+Q3251	5,3%
+Q3252	NONE
+Q3253	NONE
+Q3254	khoảng 18,31 triệu
+Q3255	13%
+Q3256	Nền kinh tế phát triển nhanh
+Q3257	NONE
+Q3258	tình trạng thất nghiệp liên tục ở mức độ cao
+Q3259	gây quỹ cho chương trình mới là An sinh Xã hội
+Q3260	dưới sức ép tài chính do Đại suy thoái gây ra
+Q3261	mở rộng thu thuế đối với hầu hết những ai đi làm đều phải trả thuế thu nhập liên bang
+Q3262	tăng tỉ lệ thuế cận biên lên đến 100% đối với những ai có tiền lương vượt trên 25.000 đô la (sau thuế)
+Q3263	thúc ép tăng tỉ lệ thuế thu nhập thậm chí cao hơn đối với cá nhân (lên đến một tỉ lệ thuế cận biên là 91%) và đại công ty
+Q3264	NONE
+Q3265	rảnh tay thực hiện chính sách kinh tế riêng của Hoa Kỳ
+Q3266	Việc không ký vào hiệp ước tham gia Hội Quốc Liên năm 1919
+Q3267	NONE
+Q3268	kết thúc tất cả những nỗ lực lớn của các cường quốc nhằm hợp tác trong công cuộc kết thúc cuộc khủng hoảng thế giới
+Q3269	không tham gia vào các tổ chức thế giới
+Q3270	NONE
+Q3271	NONE
+Q3272	NONE
+Q3273	Sáng kiến chính về chính sách ngoại giao trong nhiệm kỳ đầu tiên của Roosevelt
+Q3274	Roosevelt ký văn kiện Hội nghị Montevideo về quyền lợi và nghĩa vụ của các quốc gia
+Q3275	một vùng ảnh hưởng của Hoa Kỳ
+Q3276	NONE
+Q3277	từ bỏ quyền can thiệp đơn phương vào công việc nội bộ của các quốc gia châu Mỹ La Tinh
+Q3278	NONE
+Q3279	một sự tái định lượng chính sách của Hoa Kỳ đối với châu Mỹ La Tinh
+Q3280	NONE
+Q3281	phần lớn không thay đổi sự hậu thuẫn cho đảng Dân chủ cho đến thập niên 1960
+Q3282	NONE
+Q3283	Roosevelt và Garner chiến thắng với tỉ lệ 60,8% phiếu bầu phổ thông
+Q3284	chấp nhận phần lớn chương trình New Deal nhưng phản bác rằng nó không có lợi cho doanh nghiệp và quá nhiều lãng phí
+Q3285	NONE
+Q3286	các chương trình New Deal của ông
+Q3287	một liên minh cử tri gồm các đảng viên Dân chủ truyền thống trên toàn quốc, các nông gia nhỏ, cư dân miền Nam Hoa Kỳ, người công giáo La Mã, các cỗ máy thành phố lớn, các liên đoàn lao động, người Mỹ gốc châu Phi ở miền bắc, người Do Thái, giới trí thức và người theo chủ nghĩa tự do chính trị
+Q3288	giúp tạo ra đỉnh điểm 3,3 triệu việc làm do WPA quản lý vào năm 1938
+Q3289	Hoa Kỳ có được một Cơ quan đặc trách Gia cư Hoa Kỳ, một Đạo luật Điều chỉnh Nông nghiệp thứ hai và Đạo luật Tiêu chuẩn Lao động Công bằng năm 1938
+Q3290	NONE
+Q3291	đưa ra một chương trình kích cầu cấp tiến, xin Quốc hội chi 5 tỷ đô la cho công chánh và giải cứu Cơ quan Quản trị Tiến trình Xây dựng Công chánh (WPA)
+Q3292	đề nghị một luật mới cho phép ông bổ nhiệm 5 thẩm phán tối cao pháp viện mới
+Q3293	Tối cao Pháp viện Hoa Kỳ
+Q3294	vì nó dường như làm đảo lộn tam quyền phân lập và trao cho tổng thống cả quyền kiểm soát ngành tư pháp
+Q3295	đồng thanh phán quyết rằng Đạo luật Phục hồi Quốc gia (NRA) là một sự ủy thác quyền lực một cách vi hiến của ngành lập pháp trao cho tổng thống
+Q3296	Vì quyết tâm vượt qua sự chống đối của các đảng viên Dân chủ bảo thủ
+Q3297	tích cực vận động cho các ứng viên có thái độ ủng hộ hơn dành cho chương trình cải cách New Deal
+Q3298	tìm cách thâu tóm đảng Dân chủ
+Q3299	chỉ đánh gục được một mục tiêu
+Q3300	NONE
+Q3301	NONE
+Q3302	tự dấn thân vào các cuộc bầu cử sơ bộ đảng Dân chủ năm 1938
+Q3303	NONE
+Q3304	Luật lương tối thiểu năm 1938
+Q3305	đảng Cộng hòa dưới sự lãnh đạo của Thượng nghị sĩ Robert Taft lập ra một liên minh Bảo thủ cùng với các đảng viên Dân chủ miền Nam Hoa Kỳ
+Q3306	gần như kết thúc khả năng của Roosevelt đưa các đề nghị của mình lên quốc hội để được thông qua thành luật
+Q3307	NONE
+Q3308	các đảng viên Dân chủ ủng hộ New Deal
+Q3309	mất 6 ghế thượng viện và 71 ghế hạ viện
+Q3310	NONE
+Q3311	chống đối đạo luật
+Q3312	đạo luật đang trừng phạt nạn nhân của sự xâm lược, trong trường hợp này là Ethiopia, đạo luật cũng hạn chế quyền hạn tổng thống trong nỗ lực trợ giúp các quốc gia thân thiện
+Q3313	nỗi e sợ bùng nổ một cuộc thế chiến mới
+Q3314	NONE
+Q3315	cấm vận chuyển vũ khí từ Mỹ đến các nước tham chiến
+Q3316	sự ủng hộ của công chúng dành cho đạo luật quá lớn
+Q3317	một cuộc đảo chính bất thành nổ ra do phong trào phát xít Integralista tại Brasil thực hiện
+Q3318	Sự việc Brasil tố cáo Đức hậu thuẫn cho cuộc đảo chính Integralista
+Q3319	có một ảnh hưởng khích động
+Q3320	vì nó gây hoang mang rằng tham vọng của người Đức không chỉ giới hạn trong khu vực châu Âu mà trên toàn thế giới
+Q3321	NONE
+Q3322	thay đổi cách nhìn trước đây về chế độ Đức Quốc xã
+Q3323	nếu chiến tranh bùng nổ vì Tiệp Khắc thì Hoa Kỳ sẽ tham chiến bên cạnh phe Đồng minh
+Q3324	Hoa Kỳ vẫn giữ lập trường trung lập
+Q3325	NONE
+Q3326	Phần đông ý kiến cho rằng bức điện tín mang ý nghĩa chúc mừng trong khi nhóm thiểu số thì phản bác lời giải nghĩa đó
+Q3327	NONE
+Q3328	Pháp và Hoa Kỳ đoàn kết với nhau trong chiến tranh và hòa bình
+Q3329	bác bỏ lời đồn đoán
+Q3330	NONE
+Q3331	dấy lên một làn sóng lớn của chủ nghĩa biệt lập chống lại Roosevelt và dẫn đến việc Ủy ban Quân vụ Thượng viện Hoa Kỳ tiến hành điều tra các cuộc hội đàm Pháp-Mỹ
+Q3332	NONE
+Q3333	cấm cho các quốc gia vỡ nợ tiền mượn trong thời Chiến tranh thế giới thứ nhất mượn thêm tiền
+Q3334	để xem có cách nào khắc phục được các luật lệ trung lập của Mỹ và cho phép Pháp mua các phi cơ Mỹ để lấp khoảng trống sản xuất trong ngành công nghiệp chế tạo phi cơ Pháp
+Q3335	đặt mua 1.000 phi cơ chiến đấu Mỹ cho Không quân Pháp
+Q3336	NONE
+Q3337	Nếu tôi có ba hoặc bốn ngàn phi cơ thì Hội nghị München đã không bao giờ xảy ra
+Q3338	NONE
+Q3339	NONE
+Q3340	Ủy ban Phòng vệ Mỹ bằng cách Trợ giúp Đồng minh
+Q3341	trở nên suy yếu, dễ bị xâm chiếm
+Q3342	bổ nhiệm hai lãnh tụ theo chủ nghĩa can thiệp thuộc Đảng Cộng hòa, Henry L. Stimson và Frank Knox, làm bộ trưởng chiến tranh và bộ trưởng hải quân
+Q3343	Đức xâm chiếm Đan Mạch và Na Uy, theo sau là xâm chiếm Hà Lan, Bỉ, Luxembourg, và Pháp
+Q3344	Cả hai đảng ủng hộ các chương trình của ông
+Q3345	Harry Hopkins
+Q3346	Kho thuốc đạn dân chủ
+Q3347	việc kết thúc chủ nghĩa thuộc địa của châu Âu
+Q3348	NONE
+Q3349	đã cạn kiệt
+Q3350	ký hiệp ước trao 50 chiếc khu trục hạm cho Anh Quốc để đổi lấy quyền sử dụng các căn cứ hải quân của Anh Quốc tại các đảo thuộc Anh Quốc trong vùng biển Caribe và Newfoundland
+Q3351	NONE
+Q3352	946 - 147
+Q3353	giám đốc điều hành chiến dịch vận động tranh cử
+Q3354	từ khi tổng thống George Washington từ chối ra tranh cử nhiệm kỳ thứ ba vào năm 1796
+Q3355	NONE
+Q3356	NONE
+Q3357	Bộ trưởng Ngoại giao Cordell Hull và hai là James Farley
+Q3358	mỗi tổng thống chỉ được phục vụ hai nhiệm kỳ
+Q3359	NONE
+Q3360	sẽ làm mọi việc như có thể để giữ Hoa Kỳ ngoài cuộc chiến
+Q3361	với tỉ lệ 55% phiếu bầu phổ thông, thắng 38 trong số 48 tiểu bang
+Q3362	John Nance Garner
+Q3363	NONE
+Q3364	Wendell Willkie
+Q3365	một mặt nới rộng và tái vũ trang Lục quân Hoa Kỳ và Hải quân Hoa Kỳ, một mặt trở thành "kho thuốc súng của dân chủ"
+Q3366	NONE
+Q3367	Chiến tranh thế giới thứ hai tại châu Âu và tại Thái Bình Dương
+Q3368	vì đang phải đối mặt với sự phản đối mạnh mẽ của chủ nghĩa biệt lập
+Q3369	NONE
+Q3370	kích thích sự phát triển kinh tế
+Q3371	có sự thay đổi xã hội rất năng động
+Q3372	có những dòng di dân lớn gồm những người Mỹ gốc châu Phi từ các nông trại ở miền Nam cũng như các nông gia nhỏ và các công nhân từ các vùng nông thôn và thị trấn nhỏ khắp nơi trên toàn quốc
+Q3373	Vì khan hiếm nhân công lao động tại các khu vực trung tâm sản xuất chính trên toàn quốc
+Q3374	NONE
+Q3375	NONE
+Q3376	NONE
+Q3377	thất nghiệp rơi xuống dưới 1 triệu người
+Q3378	để phác thảo ra Hiến chương Đại Tây Dương
+Q3379	gia tăng viện trợ cho các quốc gia Đồng minh và cần đến 10 triệu binh sĩ phục vụ
+Q3380	bắt đầu lập kế hoạch cho sự tham chiến hoàn toàn của Hoa Kỳ
+Q3381	tất cả là viện trợ, không tham chiến
+Q3382	cung cấp cho tổng thống ước tính cần thiết về con số tổng động viên nhân lực, công nghiệp và tiếp vận để đánh bại "kẻ thù tiềm năng" của Hoa Kỳ
+Q3383	để phác thảo ra Hiến chương Đại Tây Dương
+Q3384	NONE
+Q3385	vì lỗi của bộ máy hành chính
+Q3386	NONE
+Q3387	NONE
+Q3388	để cảnh báo cho lục quân và hải quân tại Hawaii để họ giăng sẵn bẫy đối phó với một cuộc tấn công của người Nhật
+Q3389	vì họ cho rằng nếu thông điệp được đánh dấu "khẩn cấp" và được gởi đến các vị tư lệnh tại Hawaii thì có thể gây sự chú ý của các điệp viên Nhật Bản ở Tây Duyên hải
+Q3390	qua dịch vụ điện tín "Western Union Telegram" đến Tây Duyên hải Hoa Kỳ và sau đó qua dịch vụ vô tuyến "RCA Radio" đến thành phố Honolulu
+Q3391	thông điệp này không được đánh dấu "khẩn cấp" nào vì thế nó được gửi đi theo thứ tự nhận được như các thông điệp khác
+Q3392	vì tránh đợt bom nổ đầu tiên
+Q3393	Đại tá French
+Q3394	NONE
+Q3395	dùng dịch vụ điện tín "Western Union" đến San Francisco, và từ đó dùng sóng vô tuyến thương mại đến Honolulu
+Q3396	giao bằng xe đạp
+Q3397	NONE
+Q3398	NONE
+Q3399	các phương tiện dịch vụ thương mại
+Q3400	NONE
+Q3401	NONE
+Q3402	Thái độ phản chiến tại Hoa Kỳ biến mất trong đêm và Hoa Kỳ đoàn kết đằng sau Roosevelt
+Q3403	NONE
+Q3404	Ngày hôm qua, 7 tháng 12 năm 1941 — một ngày mà đáng ghê tởm (vì hành động bất ngờ và tàn bạo của Nhật) — Hoa Kỳ bị lực lượng hải quân và không lực Đế quốc Nhật Bản cố ý và bất ngờ tấn công.
+Q3405	vì hành động bất ngờ và tàn bạo của Nhật
+Q3406	phá hủy hoặc làm hư hại 16 chiến hạm trong đó phần lớn là các thiết giáp hạm của hạm đội, giết chết gần 3000 binh sĩ và nhân viên dân sự Mỹ
+Q3407	người Nhật chiếm Philippines và các thuộc địa của Hà Lan và Anh Quốc ở Đông Nam Á
+Q3408	việc đánh bại Đức Quốc xã là ưu tiên hàng đầu của Hoa Kỳ
+Q3409	NONE
+Q3410	NONE
+Q3411	NONE
+Q3412	NONE
+Q3413	ngăn chặn sự tiến công của Đức vào Liên Xô và Bắc Phi, mở một cuộc xâm nhập vào Tây Âu với mục tiêu đè bẹp Đức Quốc xã giữa hai mặt trận, và cứu Trung Hoa rồi đánh bại Nhật Bản
+Q3414	hoạch định ra một liên minh không chính thức rộng lớn hơn giữa Hoa Kỳ, Anh Quốc, Trung Hoa và Liên Xô
+Q3415	gởi $50 tỷ đô-la hàng viện trợ theo Đạo luật Lend Lease, chủ yếu đến Anh Quốc sau đó là Liên Xô, Trung Hoa và các lực lượng Đồng minh khác
+Q3416	Roosevelt, Churchill, và Joseph Stalin
+Q3417	bằng một loạt các hội nghị cấp cao cũng như liên lạc qua các kênh quân sự và ngoại giao
+Q3418	NONE
+Q3419	quân Mỹ và Anh Quốc tập trung lực lượng tại phía Tây, quân Liên Xô chiến đấu ở mặt trận phía Đông, và quân Trung Hoa, Anh Quốc, Mỹ chiến đấu tại vùng Thái Bình Dương
+Q3420	Đặc cấp Thượng tướng Tưởng Giới Thạch
+Q3421	NONE
+Q3422	quân Đức phản kích đánh Ardennes và Alsace tháng 12 năm 1944 – tháng 1 năm 1945
+Q3423	tiến hành xâm chiếm Maroc và Algérie thuộc Pháp (Chiến dịch Torch) vào tháng 11 năm 1942, xâm chiếm Sicilia (Chiến dịch Husky) vào tháng 7 năm 1943, và xâm chiếm lục địa Ý (Chiến dịch Avalanche) vào tháng 9 năm 1943
+Q3424	Dwight D. Eisenhower
+Q3425	NONE
+Q3426	Roosevelt qua đời
+Q3427	đã cày nát tất cả các thành phố chính của Đức và cắt đứt các nguồn tiếp tế dầu
+Q3428	giành lấy các căn cứ mà từ đó không lực chiến lược có thể được đưa vào phục vụ để oanh tạc đất Nhật Bản, và từ đó có thể tiến công xâm chiếm Nhật Bản sau này
+Q3429	NONE
+Q3430	NONE
+Q3431	bắt đầu có tiến bộ tuy đắt giá và chậm chạp bằng chiến thuật được gọi là "nhảy đảo"
+Q3432	Hải quân Hoa Kỳ đã ghi được một chiến thắng mang tính định đoạt trong Trận Midway
+Q3433	phải tận lực hơn trong việc chống Nhật Bản
+Q3434	đánh bại Đức trước
+Q3435	Tôi thì có một linh cảm rằng Stalin không phải là hạng người như thế.... Tôi nghĩ rằng nếu tôi cho ông ta mọi thứ mà tôi có thể cho và không đòi hỏi ông ta cho lại cái gì, theo nghĩa vụ quý phái, ông ta sẽ không tìm cách thôn tính bất cứ mọi thứ và sẽ làm việc với tôi vì một thế giới dân chủ và hòa bình.
+Q3436	NONE
+Q3437	NONE
+Q3438	NONE
+Q3439	một bạo chúa
+Q3440	ủng hộ kế hoạch của Roosevelt về việc thành lập Liên Hiệp Quốc và hứa tham chiến chống Nhật Bản 90 ngày sau khi Đức bị đánh bại
+Q3441	Roosevelt họp mặt với Churchill và lãnh tụ Trung Quốc Quốc dân đảng Tưởng Giới Thạch
+Q3442	NONE
+Q3443	NONE
+Q3444	kế hoạch xâm chiếm nước Pháp năm 1944
+Q3445	NONE
+Q3446	sức khỏe sa sút trầm trọng
+Q3447	vì đã thất bại trong việc ngăn chặn sự thành lập Khối Đông Âu
+Q3448	chúng ta phải thừa nhận rõ ràng rằng chương trinh của Liên Xô là thiết lập chủ nghĩa toàn trị, chấm dứt tự do cá nhân và dân chủ như chúng ta đã biết.
+Q3449	NONE
+Q3450	quân đội Đồng minh tiến vào Đức và lực lượng Xô Viết kiểm soát được Ba Lan
+Q3451	Không cần biết Roosevelt có được tái đắc cử hay không thì ông cũng sẽ chết vì chảy máu vỏ não trong vòng 6 tháng
+Q3452	bệnh cao máu, phổi thủng, xơ vữa động mạch và các bệnh về tim mạch
+Q3453	ít nhất là từ năm 1940
+Q3454	NONE
+Q3455	ông cũng bị mổ để lấy khối u ác tính phía trên mắt trái
+Q3456	Trạng thái căng thẳng của bệnh bại liệt và sự gắng sức chịu đựng của ông trong suốt trên 20 năm cộng thêm những năm làm việc căng thẳng và cả đời hút thuốc
+Q3457	NONE
+Q3458	cứ một mực muốn bỏ Phó Tổng thống Henry A. Wallace
+Q3459	Harry S. Truman
+Q3460	NONE
+Q3461	vì ông được cho là thân Liên Xô
+Q3462	Thomas E. Dewey
+Q3463	NONE
+Q3464	thắng 53% phiếu bầu phổ thông và thắng tại 36 tiểu bang
+Q3465	lên chiếc tuần dương hạm USS Quincy
+Q3466	NONE
+Q3467	một cuộc họp mang ý nghĩa trọng đại trong quan hệ ngoại giao giữa Hoa Kỳ và Ả Rập Xê Út
+Q3468	Bệnh tình của ông rất là nặng. Ông có tất cả triệu chứng của bệnh xơ cứng mạch máu não trong thời kỳ cuối, vì vậy tôi cho rằng ông chỉ còn sống vài tháng
+Q3469	NONE
+Q3470	Ai Cập
+Q3471	Bệnh tình của ông rất là nặng. Ông có tất cả triệu chứng của bệnh xơ cứng mạch máu não trong thời kỳ cuối, vì vậy tôi cho rằng ông chỉ còn sống vài tháng
+Q3472	các đại sứ Mỹ đặc trách Anh Quốc, Pháp và Ý
+Q3473	NONE
+Q3474	phải nêu rõ mục tiêu kết thúc một hệ thống hành động đơn phương, những liên minh biệt lập, những khu vực ảnh hưởng, những cán cân quyền lực, và tất cả những mưu mô khác đã được thử nghiệm hàng thế kỷ qua – và luôn bị thất bại
+Q3475	Ông phải ngồi để đọc diễn văn trong Quốc hội
+Q3476	NONE
+Q3477	phải ngồi để đọc diễn văn
+Q3478	ông trông rất già và ốm yếu
+Q3479	đang mưu toan tìm kiếm hòa bình riêng với Hitler phía sau lưng vị lãnh tụ này
+Q3480	NONE
+Q3481	phá vỡ những thỏa thuận thực thi của vị lãnh tụ Liên Xô tại Hội nghị Yalta về Ba Lan, Đức, tù binh, và các vấn đề khác
+Q3482	Tôi không thể nào mà không có một cảm giác tức giận đối với những người chỉ điểm cho ông, bất cứ họ là ai, vì đã diễn đạt lại sai một cách đê hèn như thế về những hành động của tôi hay hành động của những thuộc cấp đáng tin của tôi.
+Q3483	để nghỉ ngơi trước khi ông xuất hiện tại hội nghị thành lập Liên Hiệp Quốc
+Q3484	NONE
+Q3485	như thế là kết thúc một thời đại, vì thế bắt đầu một thời đại mới
+Q3486	NONE
+Q3487	NONE
+Q3488	Con người sẽ quỳ gối để cảm ơn Thượng đế một trăm năm kể từ bây giờ vì Franklin D. Roosevelt đã ở trong Nhà Trắng
+Q3489	NONE
+Q3490	ngồi sụp xuống chiếc ghế của mình, bất tỉnh
+Q3491	chứng chảy máu não (đột quy)
+Q3492	Anna đã sắp xếp các cuộc gặp gỡ cho Roosevelt gặp Mercer và rằng Mercer đã ở bên cạnh ông lúc ông mất
+Q3493	phải dọn vào ở gần bên ông để hỗ trợ
+Q3494	người tình cũ
+Q3495	NONE
+Q3496	NONE

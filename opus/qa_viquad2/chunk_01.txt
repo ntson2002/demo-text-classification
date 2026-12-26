@@ -1,0 +1,319 @@
+Q0322	những khu vườn gia đình hoặc giáo dục
+Q0323	NONE
+Q0324	Bernard Tschumi
+Q0325	một khu vực lò mổ cũ
+Q0326	trung tâm của hội họa đầu thế kỷ 20
+Q0327	NONE
+Q0328	Quận La Tinh
+Q0329	NONE
+Q0330	NONE
+Q0331	Chợ Tàu Paris
+Q0332	khu phố sinh viên
+Q0333	bảo tàng Picasso, Không gian Dalí, bảo tàng Rodin, bảo tàng Eugène Delacroix
+Q0334	Louvre
+Q0335	NONE
+Q0336	NONE
+Q0337	cung điện của các vị vua nước Pháp
+Q0338	viện bảo tàng Louvre
+Q0339	nghệ thuật và văn minh châu Phi, châu Á, châu Đại Dương, châu Mỹ
+Q0340	triều vua François Đệ nhất
+Q0341	" Richelieu " là thư viện cổ, nhỏ hơn, nằm ở trung tâm, còn " François-Mitterrand " là một công trình kiến trúc hiện đại gồm bốn tòa nhà cao tầng
+Q0342	nơi lưu trữ tư liệu quan trọng bậc nhất thế giới
+Q0343	55 thư viện phổ thông và khoảng 10 thư viện chuyên đề
+Q0344	NONE
+Q0345	NONE
+Q0346	một triệu cuốn sách, ảnh, bản đồ liên quan tới lịch sử thành phố
+Q0347	Những sách, tạp chí, truyện tranh... được mượn tự do, còn các đĩa nhạc, video thì cần trả một số tiền trung bình hàng năm
+Q0348	tháng 1 năm 2015
+Q0349	NONE
+Q0350	Bobino, Olympia, La Cigale hoặc Le Splendid
+Q0351	NONE
+Q0352	luôn dành cho jazz
+Q0353	quán Moulin de la galette và cà phê hòa nhạc Élysée Montmartre cùng Château-Rouge
+Q0354	một chiếc thuyền được cải tạo thành hộp đêm
+Q0355	NONE
+Q0356	NONE
+Q0357	hộp đêm Queen, vũ trường L'Étoile, Le Cab
+Q0358	Le Grand Rex
+Q0359	nhỏ hơn 1.000 chỗ
+Q0360	chiếm một thị phần lớn
+Q0361	NONE
+Q0362	UGC, Gaumont
+Q0363	việc quy hoạch lại thành phố cùng sự xuất hiện các đại lộ lớn với vỉa hè
+Q0364	Montmartre, Champs-Élysées
+Q0365	bên tả ngạn sông Seine
+Q0366	NONE
+Q0367	NONE
+Q0368	Antoine Beauvilliers
+Q0369	NONE
+Q0370	La Taverne Anglaise
+Q0371	thức ăn được chuẩn bị rất tỉ mỉ và trình bày rất khéo léo
+Q0372	NONE
+Q0373	Ý, Ấn Độ, Trung Quốc, Việt Nam, Thái Lan
+Q0374	giao thông đường sắt vào giữa thế kỷ 19 và cách mạng công nghiệp
+Q0375	NONE
+Q0376	được trang trí theo phong cách Tân nghệ thuật
+Q0377	NONE
+Q0378	NONE
+Q0379	NONE
+Q0380	quảng trường Concorde
+Q0381	NONE
+Q0382	NONE
+Q0383	duyệt binh truyền thống
+Q0384	thay đổi một phần bờ sông Seine thành bãi biển nhân tạo với cát và các ghế vải gập
+Q0385	Tháng mười
+Q0386	cuối tháng này
+Q0387	NONE
+Q0388	Zurban và Le Pariscope
+Q0389	Paris
+Q0390	hai nhật báo miễn phí, không có nguồn gốc ở Paris
+Q0391	NONE
+Q0392	NONE
+Q0393	thế kỷ 20
+Q0394	Rousseau, Voltaire
+Q0395	thủ đô của hội họa
+Q0396	buổi chiếu phim đầu tiên của anh em Auguste và Louis Lumière
+Q0397	Vincent van Gogh, Paul Cézanne, Auguste Rodin, Alfred Sisley, Paul Gauguin, Auguste Renoir, Camille Pissarro
+Q0398	NONE
+Q0399	NONE
+Q0400	Ấn tượng mặt trời mọc
+Q0401	NONE
+Q0402	NONE
+Q0403	đầu thế kỷ 20
+Q0404	Georges Braque và Pablo Picasso
+Q0405	Marcel Proust
+Q0406	NONE
+Q0407	nước Pháp
+Q0408	Pháp
+Q0409	NONE
+Q0410	Những du khách tới Paris và mang về các bộ quần áo rồi lại được những nhà may địa phương bắt chước
+Q0411	NONE
+Q0412	NONE
+Q0413	NONE
+Q0414	Yves Saint Laurent, Pierre Cardin, Givenchy
+Q0415	chuẩn mực cho tất cả phụ nữ ở các thành phố lớn trên thế giới
+Q0416	NONE
+Q0417	Anh
+Q0418	Galeries Lafayette, Printemps, Le Bon Marché, La Samaritaine và BHV
+Q0419	một ý tưởng cách mạng
+Q0420	Le Bon Marché
+Q0421	NONE
+Q0422	hơn 100 tác phẩm
+Q0423	NONE
+Q0424	NONE
+Q0425	Quân chủ tháng bảy
+Q0426	Honoré de Balzac
+Q0427	cuộc sống nhiều mặt của thành phố
+Q0428	NONE
+Q0429	tầng lớn dưới đáy xã hội
+Q0430	NONE
+Q0431	NONE
+Q0432	Andrew Lloyd Webber
+Q0433	một thành phố hoang đường, đôi khi khôi hài và nực cười
+Q0434	Le Ventre de Paris, Nana, Au Bonheur des Dames
+Q0435	thế kỷ 19
+Q0436	Tân nghệ thuật
+Q0437	Palais-Royal với các cây cột của nhà điêu khắc Daniel Buren hay ở Trung tâm Pompidou
+Q0438	NONE
+Q0439	NONE
+Q0440	Jean-Baptiste Carpeaux
+Q0441	NONE
+Q0442	thời Phục Hưng
+Q0443	công nghệ in ấn
+Q0444	ca khúc biểu tượng cho những người cách mạng
+Q0445	Sarah Bernhardt
+Q0446	NONE
+Q0447	NONE
+Q0448	NONE
+Q0449	Âm nhạc cho khiêu vũ
+Q0450	Paul Dukas, Camille Saint-Saëns hay Georges Bizet
+Q0451	hiện thực về thời gian thành phố bị Đức Quốc xã chiếm đóng năm 1943
+Q0452	NONE
+Q0453	Montmartre
+Q0454	Atmosphère, atmosphère, est-ce que j'ai une gueule d'atmosphère?
+Q0455	NONE
+Q0456	một họa sĩ trẻ ở Paris
+Q0457	các phim khoa học viễn tưởng
+Q0458	thời Belle Époque
+Q0459	Mỹ
+Q0460	Nicole Kidman
+Q0461	NONE
+Q0462	ngày 4 tháng 9 năm 1774
+Q0463	mối quan tâm đến gỗ đàn hương từ Nouvelle-Calédonie
+Q0464	1796
+Q0465	James Cook
+Q0466	NONE
+Q0467	James Cook
+Q0468	phần đông bắc của đảo khiến ông nhớ đến Scotland
+Q0469	40
+Q0470	Nouvelle-Calédonie
+Q0471	1879 và 1880
+Q0472	Đô đốc Febvrier Despointes
+Q0473	Từ năm 1873 đến năm 1876
+Q0474	NONE
+Q0475	22.000
+Q0476	60.000
+Q0477	NONE
+Q0478	Atal
+Q0479	200
+Q0480	NONE
+Q0481	đậu mùa và sởi
+Q0482	27.100
+Q0483	các bệnh mới như đậu mùa và sởi
+Q0484	bị loại trừ
+Q0485	trận chiến biển Coral
+Q0486	50.000
+Q0487	đại bản quan của lực lượng hải quân và lục quân của Hoa Kỳ tại Nam Thái Bình Dương
+Q0488	NONE
+Q0489	Hội đồng toàn thể Nouvelle-Calédonie nhất trí ủng hộ chính phủ Pháp quốc Tự do
+Q0490	Đông Dương
+Q0491	50.000
+Q0492	bất mãn và hỗn loạn nghiêm trọng
+Q0493	NONE
+Q0494	cuộc bắt cóc con tin đẫm máu tại Ouvéa
+Q0495	đảm bảo một thập niên ổn định
+Q0496	NONE
+Q0497	năm
+Q0498	đảm bảo một thập niên ổn định
+Q0499	NONE
+Q0500	dần chuyển giao thẩm quyền cho chính quyền địa phương
+Q0501	NONE
+Q0502	NONE
+Q0503	tù bang tục lệ
+Q0504	NONE
+Q0505	quyền hạ về đề xuất luật liên quan đến bản sắc Kanak
+Q0506	các vấn đề hình sự
+Q0507	các vấn đề hình sự
+Q0508	tù trưởng thị tộc
+Q0509	NONE
+Q0510	NONE
+Q0511	NONE
+Q0512	NONE
+Q0513	Koumac, Nandaï, Tontouta, Plum, và Nouméa
+Q0514	760
+Q0515	hai tàu tuần tra lớp P400, một tàu đổ bộ lớp BATRAL, và một tàu tuần tra của Hiến binh Hàng hải
+Q0516	bốn
+Q0517	Không quân
+Q0518	khoảng 2.000
+Q0519	NONE
+Q0520	hiệu kỳ Kanak
+Q0521	số ít quốc gia và lãnh thổ có hai hiệu kỳ chính thức
+Q0522	cờ tam tài Pháp
+Q0523	tháng 7 năm 2010
+Q0524	Galarino
+Q0525	100 km/h
+Q0526	từ 27 °C đến 30 °C
+Q0527	ảnh hưởng từ đại dương và gió mậu dịch
+Q0528	mùa mát khô
+Q0529	39,1 °C
+Q0530	NONE
+Q0531	Nouvelle-Calédonie
+Q0532	13
+Q0533	khi quần đảo tách khỏi Gondwana hàng chục triệu năm trước
+Q0534	loài thực vật có hoa phân kỳ sớm nhất của thế giới
+Q0535	43
+Q0536	44
+Q0537	NONE
+Q0538	tại đó có độc và hàm lượng khoáng không phù hợp với hầu hết thực vật ngoại lai
+Q0539	đất có tính a xít
+Q0540	có các loài gỗ sồi phương nam (Nothofagus) bản địa
+Q0541	Loài dương xỉ lớn nhất thế giới
+Q0542	các vùng đất có chứa kim loại
+Q0543	NONE
+Q0544	1,7% mỗi năm
+Q0545	15%
+Q0546	NONE
+Q0547	2,2 trẻ
+Q0548	268.767
+Q0549	NONE
+Q0550	17.436
+Q0551	tỉnh Nam
+Q0552	94%
+Q0553	Melanesia
+Q0554	NONE
+Q0555	vị trí quê hương và phạm vi chiếm đóng của tổ tiên họ
+Q0556	ở vị thế kinh tế-xã hội thấp hơn so với người gốc Âu và những người định cư khác
+Q0557	NONE
+Q0558	32.354
+Q0559	khi Pháp lập một thuộc địa hình sự trên quần đảo
+Q0560	người sinh tại Nouvelle-Calédonie có quan hệ tổ tiên từ những người Pháp định cư ban đầu
+Q0561	được cấp đất để định cư
+Q0562	NONE
+Q0563	các khu vực nông thôn thuộc duyên hải phía tây đảo chính
+Q0564	NONE
+Q0565	tiếng Wallis và tiếng Java
+Q0566	1,1%
+Q0567	khi các khu định cư của người Pháp hình thành
+Q0568	thiếu tiếp cận phổ thông đối với giáo dục công lập trước năm 1953, song cũng là do nhập cư và đa dạng dân tộc
+Q0569	97,3%
+Q0570	NONE
+Q0571	ngữ hệ Nam Đảo
+Q0572	phần phía bắc của Grande Terre
+Q0573	Drehu
+Q0574	mầm non
+Q0575	họ không có kiến thức gì về chúng
+Q0576	Giáo hội Phúc Âm Tự do và Giáo hội Phúc Âm
+Q0577	NONE
+Q0578	người gốc Âu, Ouvéa, Việt và một nửa cộng đồng thiểu số Melanesia và Polynesia
+Q0579	Cơ Đốc giáo
+Q0580	những người thực dân Pháp đưa đến
+Q0581	người Melanesia
+Q0582	8,38 euro
+Q0583	9,89 tỷ USD
+Q0584	tồn tại bất bình đẳng đáng kể về phân phối thu nhập, và mất cân bằng cấu trúc kéo dài giữa tỉnh Nam chi phối về kinh tế với tỉnh Bắc và Quần đảo Loyauté kém phát triển
+Q0585	franc CFP
+Q0586	một trong các nền kinh tế lớn nhất tại Nam Thái Bình Dương
+Q0587	NONE
+Q0588	3,2%
+Q0589	NONE
+Q0590	giá niken trên thế giới tăng lên và nhu cầu nội địa gia tăng khiến số việc làm tăng, cũng như dầu tư kinh doanh mạnh
+Q0591	chính quốc Pháp và các tỉnh hải ngoại
+Q0592	3,11 tỷ USD
+Q0593	2,11 tỷ USD
+Q0594	400.000
+Q0595	khoảng 20%
+Q0596	1,4 triệu km²
+Q0597	NONE
+Q0598	hơn 15%
+Q0599	khoai lang; khoai môn; chuối táo quạ; dừa
+Q0600	NONE
+Q0601	NONE
+Q0602	thập niên 1980
+Q0603	đức tin của xã hội bộ lạc truyền thống
+Q0604	việc Pháp sáp nhập Nouvelle-Calédonie
+Q0605	Đan rổ
+Q0606	Renzo Piano
+Q0607	NONE
+Q0608	NONE
+Q0609	các nhóm người Kanak
+Q0610	RFO radio Nouvelle-Calédonie, Océane FM, NRJ, Radio Djiido, và Radio Rythmes Bleus
+Q0611	NONE
+Q0612	tháng 9 năm 2011
+Q0613	NONE
+Q0614	France 2, France 3, France 4, France 5, France Ô, France 24 và Arte
+Q0615	NONE
+Q0616	France Télévision
+Q0617	Đội tuyển bóng ném Nouvelle-Calédonie từng vô địch châu Đại Dương
+Q0618	NONE
+Q0619	1950
+Q0620	một vòng của giải vô địch đua xe châu Á Thái Bình Dương FIA (APRC)
+Q0621	NONE
+Q0622	quan sát viên của Liên đoàn bóng đá châu Đại Dương
+Q0623	2004
+Q0624	NONE
+Q0625	NONE
+Q0626	NONE
+Q0627	NONE
+Q0628	Biên giới chung của Canada với Hoa Kỳ
+Q0629	Canada
+Q0630	gồm mười tỉnh bang và ba vùng lãnh thổ liên bang
+Q0631	cực bắc của Bắc Mỹ
+Q0632	NONE
+Q0633	cuối thế kỷ XV
+Q0634	người Anh và người Pháp
+Q0635	NONE
+Q0636	NONE
+Q0637	NONE
+Q0638	1982
+Q0639	Anh Quốc
+Q0640	ngày 1 tháng 7 năm 1867
